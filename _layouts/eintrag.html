@@ -9,7 +9,8 @@ layout: default
       {% if page.rubrik %}<p class="rubrik">{{ page.rubrik }}</p>{% endif %}
       {% assign at = "" %}{% if page.artikel_titel and page.artikel_titel != "" %}{% assign at = page.artikel_titel %}{% endif %}
       {% if album %}
-        <h1>{{ page.kuenstler }} – {{ page.title }}</h1>
+        <p class="dachzeile">{{ page.kuenstler }}</p>
+        <h1>{{ page.title }}</h1>
         {% if at != "" %}<p class="album">{{ at }}</p>{% endif %}
         <p class="meta">{% if page.label %}{{ page.label }}{% endif %}{% if page.label and page.vo %} · {% endif %}{% if page.vo %}VÖ: {{ page.vo | date: "%d.%m.%Y" }}{% endif %}</p>
       {% elsif at != "" %}

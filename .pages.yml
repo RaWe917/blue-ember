@@ -23,7 +23,7 @@ content:
       - { name: date, label: Datum des Artikels, type: date, required: true }
       - { name: bild, label: Bild bzw. Cover (eigenes Foto oder eigenes Bild), type: image }
       - { name: kurztext, label: Kurztext für die Karte, type: text }
-      - { name: artikel_titel, label: "Überschrift im Artikel (optional; bei Alben Unterzeile unter Künstler – Album)", type: string }
+      - { name: artikel_titel, label: "Überschrift im Artikel (optional; bei Alben unter dem Albumtitel)", type: string }
       - { name: artikel_einleitung, label: "Einleitung im Artikel (optional)", type: text }
       - { name: body, label: Text, type: rich-text }
       - { name: kuenstler, label: "Nur bei Alben: Künstler / Band", type: string }
