@@ -2,7 +2,6 @@
 layout: seite
 title: Impressum
 permalink: /impressum/
-entwurf: true
 ---
 
 ## Angaben gemäß § 5 DDG

@@ -2,7 +2,6 @@
 layout: seite
 title: Datenschutzerklärung
 permalink: /datenschutz/
-entwurf: true
 ---
 
 ## 1. Verantwortlicher
