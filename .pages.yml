@@ -13,31 +13,32 @@ content:
       fields: [title, rubrik, date]
       primary: title
     fields:
-      - { name: title, label: Überschrift bzw. Albumtitel, type: string, required: true }
+      # Reihenfolge wie auf der Artikelseite
       - name: rubrik
         label: Rubrik
         type: select
         required: true
         options:
           values: [Neuerscheinung, Rezension, Wissenswertes, Anderes]
-      - { name: date, label: Datum des Artikels, type: date, required: true }
-      - { name: bild, label: Bild bzw. Cover (eigenes Foto oder eigenes Bild), type: image }
-      - { name: kurztext, label: Kurztext für die Karte, type: text }
-      - { name: artikel_titel, label: "Überschrift im Artikel (optional; bei Alben unter dem Albumtitel)", type: string }
-      - { name: artikel_einleitung, label: "Einleitung im Artikel (optional)", type: text }
-      - { name: body, label: Text, type: rich-text }
-      - { name: kuenstler, label: "Nur bei Alben: Künstler / Band", type: string }
-      - { name: label, label: "Nur bei Alben: Plattenfirma", type: string }
-      - { name: vo, label: "Nur bei Alben: Veröffentlichung (VÖ)", type: date }
-      - { name: youtube, label: YouTube-Video (Link, optional), type: string }
-      - { name: youtube_vorschau, label: Vorschaubild für das Video (optional), type: image }
+      - { name: kuenstler, label: "Interpret (nur bei Alben, steht kursiv über dem Titel)", type: string }
+      - { name: title, label: "Titel (Albumtitel bzw. Überschrift, steht groß)", type: string, required: true }
+      - { name: label, label: "Label / Plattenfirma (nur bei Alben)", type: string }
+      - { name: vo, label: "Veröffentlichungsdatum (nur bei Alben)", type: date }
+      - { name: artikel_titel, label: "Überschrift über dem Bericht", type: string }
+      - { name: body, label: Ausführlicher Bericht, type: rich-text }
       - name: links
-        label: Links (z. B. Rezensionen)
+        label: Links (unter dem Bericht)
         type: object
         list: true
         fields:
           - { name: titel, label: Linktext, type: string }
           - { name: url, label: Adresse (https://…), type: string }
+      - { name: youtube, label: "YouTube-Video unter dem Bericht (Link, optional)", type: string }
+      - { name: youtube_vorschau, label: "Vorschaubild für das Video (optional)", type: image }
+      # Nur für die Vorschau-Karte und die Sortierung
+      - { name: bild, label: "Bild / Cover (Vorschau-Karte; bei Alben auch links neben dem Artikel)", type: image }
+      - { name: kurztext, label: "Kurztext (nur Vorschau-Karte)", type: text }
+      - { name: date, label: "Datum des Artikels (für die Reihenfolge, wird nicht angezeigt)", type: date, required: true }
 
   - name: termine
     label: Termine
