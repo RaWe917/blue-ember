@@ -36,6 +36,8 @@ Rechtsgrundlage ist Ihre Einwilligung durch den Klick (Art. 6 Abs. 1 lit. a DSGV
 
 Beiträge können Links zu anderen Webseiten enthalten, etwa zu Rezensionen. Erst wenn Sie einen solchen Link anklicken, werden Daten an den Betreiber der jeweiligen Seite übertragen. Dort gilt dessen Datenschutzerklärung.
 
+**Haftung für Links:** Für die Inhalte verlinkter Seiten sind ausschließlich deren Betreiber verantwortlich. Zum Zeitpunkt der Verlinkung waren keine Rechtsverstöße erkennbar. Werden uns Rechtsverletzungen bekannt, entfernen wir den betreffenden Link umgehend.
+
 ## 6. Kontakt per E-Mail
 
 Wenn Sie uns per E-Mail schreiben, verarbeiten wir Ihre Angaben, um Ihre Anfrage zu beantworten (Art. 6 Abs. 1 lit. b oder f DSGVO). Die Daten werden gelöscht, sobald sie dafür nicht mehr benötigt werden und keine gesetzlichen Aufbewahrungspflichten bestehen.
