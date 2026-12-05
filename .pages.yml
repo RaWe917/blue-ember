@@ -61,6 +61,42 @@ content:
       - { name: title, label: Überschrift, type: string }
       - { name: body, label: Text, type: rich-text }
 
+  - name: seiten
+    label: Seitentitel
+    type: file
+    path: _data/seiten.yml
+    fields:
+      - name: neuerscheinungen
+        label: "Neuerscheinungen (Menü „Neuheiten“)"
+        type: object
+        fields:
+          - { name: titel, label: Überschrift, type: string }
+          - { name: untertitel, label: Unterzeile (leer = keine), type: string }
+      - name: wissenswertes
+        label: "Wissenswertes"
+        type: object
+        fields:
+          - { name: titel, label: Überschrift, type: string }
+          - { name: untertitel, label: Unterzeile (leer = keine), type: string }
+      - name: termine
+        label: "Termine"
+        type: object
+        fields:
+          - { name: titel, label: Überschrift, type: string }
+          - { name: untertitel, label: Unterzeile (leer = keine), type: string }
+      - name: anderes
+        label: "Anderes (auch Startseite)"
+        type: object
+        fields:
+          - { name: titel, label: Überschrift, type: string }
+          - { name: untertitel, label: Unterzeile (leer = keine), type: string }
+      - name: aktuelles
+        label: "Aktuelles (auch Startseite)"
+        type: object
+        fields:
+          - { name: titel, label: Überschrift, type: string }
+          - { name: untertitel, label: Unterzeile (leer = keine), type: string }
+
   - name: startseite
     label: Startseite
     type: file
@@ -85,7 +121,6 @@ content:
           - { name: untertitel, label: Untertitel, type: string }
           - { name: bild, label: Bild, type: image }
           - { name: link, label: Link, type: string }
-      - { name: anderes_einleitung, label: Einleitung „Anderes“, type: string }
       - { name: facebook, label: Facebook-Adresse (leer = kein Symbol), type: string }
       - { name: instagram, label: Instagram-Adresse (leer = kein Symbol), type: string }
       - { name: youtube, label: YouTube-Kanal (leer = kein Symbol), type: string }

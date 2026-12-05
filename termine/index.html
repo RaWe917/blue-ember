@@ -5,8 +5,7 @@ title: Termine
 {%- assign heute = site.time | date: "%Y-%m-%d" -%}
 {%- assign liste = site.termine | sort: "datum" -%}
 <div class="wrap page">
-  <h1>Termine</h1>
-  <p class="lead" style="margin:0">Konzerte &amp; Events</p>
+  {% include seitenkopf.html seite="termine" %}
   <ul class="dates" id="dates">
     {% for t in liste %}{% assign tag = t.datum | date: "%Y-%m-%d" %}{% if tag >= heute %}
     <li class="date" data-tag="{{ tag }}">

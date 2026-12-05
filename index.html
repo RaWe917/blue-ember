@@ -22,7 +22,7 @@ title: Startseite
 
   <section id="aktuelles">
     <div class="head">
-      <h2>Aktuelles</h2><span class="line"></span>
+      <h2>{{ site.data.seiten.aktuelles.titel }}</h2><span class="line"></span>
       <a href="{{ '/aktuelles/' | relative_url }}">Alle Artikel {% include pfeil.html %}</a>
     </div>
     <ul class="cards recs">
@@ -35,10 +35,10 @@ title: Startseite
 <section class="sand" id="anderes">
   <div class="wrap">
     <div class="head">
-      <h2>Anderes</h2><span class="line"></span>
+      <h2>{{ site.data.seiten.anderes.titel }}</h2><span class="line"></span>
       <a href="{{ '/anderes/' | relative_url }}">Mehr entdecken {% include pfeil.html %}</a>
     </div>
-    {% if s.anderes_einleitung != "" %}<p class="lead">{{ s.anderes_einleitung }}</p>{% endif %}
+    {% if site.data.seiten.anderes.untertitel != "" %}<p class="lead">{{ site.data.seiten.anderes.untertitel }}</p>{% endif %}
     <ul class="cards others">
       {% assign liste = site.artikel | where: "rubrik", "Anderes" | sort: "date" | reverse %}
       {% for e in liste limit: 3 %}{% include karte-artikel.html e=e %}{% endfor %}
