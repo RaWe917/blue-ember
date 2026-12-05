@@ -7,14 +7,14 @@ layout: default
     {% if album and page.bild %}<img src="{{ page.bild | relative_url }}" alt="Cover: {{ page.kuenstler | escape }} – {{ page.title | escape }}">{% endif %}
     <div class="text">
       {% if page.rubrik %}<p class="rubrik">{{ page.rubrik }}</p>{% endif %}
-      {% if page.artikel_titel and page.artikel_titel != "" %}
-        <h1>{{ page.artikel_titel }}</h1>
-        {% if album %}<p class="meta">{{ page.kuenstler }} – <em>{{ page.title }}</em>{% if page.label and page.label != "" %} · {{ page.label }}{% endif %}{% if page.vo %} · VÖ: {{ page.vo | date: "%d.%m.%Y" }}{% endif %}</p>{% endif %}
-        {% if page.bild and album == false %}<img src="{{ page.bild | relative_url }}" alt="" style="width:100%;height:auto;margin:16px 0">{% endif %}
-      {% elsif album %}
-        <h1>{{ page.kuenstler }}</h1>
-        <p class="album">{{ page.title }}</p>
+      {% assign at = "" %}{% if page.artikel_titel and page.artikel_titel != "" %}{% assign at = page.artikel_titel %}{% endif %}
+      {% if album %}
+        <h1>{{ page.kuenstler }} – {{ page.title }}</h1>
+        {% if at != "" %}<p class="album">{{ at }}</p>{% endif %}
         <p class="meta">{% if page.label %}{{ page.label }}{% endif %}{% if page.label and page.vo %} · {% endif %}{% if page.vo %}VÖ: {{ page.vo | date: "%d.%m.%Y" }}{% endif %}</p>
+      {% elsif at != "" %}
+        <h1>{{ at }}</h1>
+        {% if page.bild %}<img src="{{ page.bild | relative_url }}" alt="" style="width:100%;height:auto;margin:16px 0">{% endif %}
       {% else %}
         <h1>{{ page.title }}</h1>
         {% if page.bild %}<img src="{{ page.bild | relative_url }}" alt="" style="width:100%;height:auto;margin:16px 0">{% endif %}
