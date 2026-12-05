@@ -1,10 +1,9 @@
 ---
 title: Über uns
 ---
-
 Blue Ember ist eine Seite für alle, die den Blues lieben – vom klassischen Blues über Bluesrock und Soul-Blues bis zum Slow-Blues.
 
-Wir stellen Neuerscheinungen vor, schreiben Rezensionen und erzählen Wissenswertes rund um die Geschichte des Blues, dazu gibt es Konzerttermine.
+Wir stellen Neuerscheinungen vor, schreiben kurzgehaltene Rezensionen und erzählen Wissenswertes rund um die Geschichte des Blues, dazu gibt es Konzerttermine.
 
 Über Neuveröffentlichungen möchten wir möglichst jede Woche informieren.
 
