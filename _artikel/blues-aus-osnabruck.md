@@ -1,5 +1,5 @@
 ---
-title: Blues aus Osnabrück
+title: Caught Up In The Blues - Blues aus Osnabrück
 rubrik: Neuerscheinung
 date: 2026-12-05
 bild: /assets/img/Schallplatte mit Gitarre im Bokeh.png
@@ -15,7 +15,7 @@ links:
   - titel: "Homepage: Jimmy Reiter"
     url: https://www.jimmyreiter.de/de/
 ---
-Der Osnabrücker Gitarrist zeigt sich vielseitig: zehn Titel von zeitgemäßem elektrischem Blues bis funkigem R&amp;B, die meisten selbst geschrieben und stark beeinflusst von persönlichen Erfahrungen der letzten Jahre. Bläser-Rock im Titelsong, düsterer Groove in „Thief In The Night“, Soul-Blues in „Cold Comfort“ und Funk zum Abschluss. Trotzdem klingt das Album wie aus einem Guss. Flyctory vergibt 4,8 von 5 Punkten, RockTimes empfiehlt es uneingeschränkt. 
+Der Osnabrücker Gitarrist zeigt sich vielseitig: zehn Titel von zeitgemäßem elektrischem Blues bis funkigem R&amp;B, die meisten selbst geschrieben und stark beeinflusst von persönlichen Erfahrungen der letzten Jahre. Bläser-Rock im Titelsong, düsterer Groove in „Thief In The Night“, Soul-Blues in „Cold Comfort“ und Funk zum Abschluss. 
 
 Über zehn Jahre tourte Reiter als Gitarrist des US-Bluessängers und Mundharmonikaspielers Doug Jay sowie verschiedener anderer internationaler Blues-Künstler, bevor er 2011 sein Debüt veröffentlichte.
 
