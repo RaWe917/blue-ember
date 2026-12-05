@@ -1,4 +1,4 @@
-# Blue Ember Records – Webseite
+# Blue Ember – Webseite
 
 Jekyll-Seite für GitHub Pages, Inhalte werden mit Pages CMS (https://app.pagescms.org) gepflegt.
 
