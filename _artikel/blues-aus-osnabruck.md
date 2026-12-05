@@ -12,6 +12,6 @@ vo: 2026-12-04
 ---
 Der Osnabrücker Gitarrist zeigt sich vielseitig: zehn Titel von zeitgemäßem elektrischem Blues bis funkigem R&amp;B, die meisten selbst geschrieben. Bläser-Rock im Titelsong, düsterer Groove in „Thief In The Night“, Soul-Blues in „Cold Comfort“ und Funk zum Abschluss. Trotzdem klingt das Album wie aus einem Guss. Flyctory vergibt 4,8 von 5 Punkten, RockTimes empfiehlt es uneingeschränkt. 
 
-Über zehn Jahre tourte Reiter als Gitarrist des US-Bluessängers und Mundharmonikaspielers Doug Jay sowie verschiedener anderer internationaler Blues-Künstler, bevor er 2011 sein Debüt veröffentlichte. [eventim](https://www.eventim.de/artist/jimmy-reiter/)
+Über zehn Jahre tourte Reiter als Gitarrist des US-Bluessängers und Mundharmonikaspielers Doug Jay sowie verschiedener anderer internationaler Blues-Künstler, bevor er 2011 sein Debüt veröffentlichte.
 
 Dazu ist es fast ein Heimspiel: Aufgenommen wurde in der Mühle der Freundschaft in Bad Iburg, vor den Toren Osnabrücks. Großstadt-Blues von nebenan, auch als LP mit 180 g.
