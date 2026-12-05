@@ -1,0 +1,15 @@
+{%- assign e = include.e -%}
+{%- assign album = false -%}{%- if e.kuenstler and e.kuenstler != "" -%}{%- assign album = true -%}{%- endif -%}
+<li class="card">
+  <a href="{{ e.url | relative_url }}"><img src="{{ e.bild | relative_url }}" alt="{% if album %}Cover: {{ e.kuenstler | escape }} – {{ e.title | escape }}{% endif %}" loading="lazy" width="342" height="342"></a>
+  {% if e.rubrik %}<p class="rubrik">{{ e.rubrik }}</p>{% endif %}
+  {% if album %}
+  <h3>{{ e.kuenstler }}</h3>
+  <p class="album">{{ e.title }}</p>
+  <p class="meta">{% if e.label and e.label != "" %}{{ e.label }}<br>{% endif %}{% if e.vo %}VÖ: {{ e.vo | date: "%d.%m.%Y" }}{% endif %}</p>
+  {% else %}
+  <h3>{{ e.title }}</h3>
+  {% endif %}
+  {% if e.kurztext %}<p class="desc">{{ e.kurztext }}</p>{% endif %}
+  <a class="more" href="{{ e.url | relative_url }}">Mehr lesen {% include pfeil.html %}</a>
+</li>

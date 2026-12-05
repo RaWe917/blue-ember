@@ -1,0 +1,24 @@
+# Grundeinstellungen der Webseite
+title: Blue Ember Records
+lang: de
+# Wird die Seite unter https://NAME.github.io/REPO-NAME/ veröffentlicht,
+# hier "/REPO-NAME" eintragen. Bei eigener Domain (z. B. blue-ember.de) leer lassen.
+baseurl: ""
+url: "https://blue-ember.de"
+
+collections:
+  artikel:
+    output: true
+    permalink: /artikel/:name/
+  termine:
+    output: false
+
+defaults:
+  - scope: { type: artikel }
+    values: { layout: eintrag }
+  - scope: { path: ueber-uns.md }
+    values: { layout: seite, permalink: /ueber-uns/ }
+
+exclude:
+  - README.md
+  - .pages.yml

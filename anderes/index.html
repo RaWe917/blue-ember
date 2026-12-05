@@ -1,0 +1,9 @@
+---
+layout: default
+title: Anderes
+---
+<div class="wrap page">
+  <h1>Anderes</h1>
+  {% if site.data.startseite.anderes_einleitung != "" %}<p class="lead" style="margin:0">{{ site.data.startseite.anderes_einleitung }}</p>{% endif %}
+  {% include artikelliste.html rubrik="Anderes" klasse="others" %}
+</div>

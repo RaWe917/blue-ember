@@ -1,0 +1,24 @@
+---
+layout: default
+title: Termine
+---
+{%- assign heute = site.time | date: "%Y-%m-%d" -%}
+{%- assign liste = site.termine | sort: "datum" -%}
+<div class="wrap page">
+  <h1>Termine</h1>
+  <p class="lead" style="margin:0">Konzerte &amp; Events</p>
+  <ul class="dates" id="dates">
+    {% for t in liste %}{% assign tag = t.datum | date: "%Y-%m-%d" %}{% if tag >= heute %}
+    <li class="date" data-tag="{{ tag }}">
+      <time datetime="{{ tag }}">{{ t.datum | date: "%d.%m.%Y" }}{% if t.uhrzeit and t.uhrzeit != "" %}<span>{{ t.uhrzeit }}</span>{% endif %}</time>
+      <div>
+        <h2>{{ t.title }}</h2>
+        {% if t.ort and t.ort != "" %}<p>{{ t.ort }}</p>{% endif %}
+        {% if t.text and t.text != "" %}<p>{{ t.text }}</p>{% endif %}
+        {% if t.link and t.link != "" %}<a class="more" href="{{ t.link }}" rel="noopener">Mehr Infos {% include pfeil.html %}</a>{% endif %}
+      </div>
+    </li>
+    {% endif %}{% endfor %}
+  </ul>
+  <p id="nodates" hidden>Zurzeit keine Termine.</p>
+</div>

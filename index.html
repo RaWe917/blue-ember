@@ -1,0 +1,47 @@
+---
+layout: default
+title: Startseite
+---
+{%- assign s = site.data.startseite -%}
+<section class="hero" id="neuheiten">
+  {%- comment -%} Das Startbild wird nie beschnitten: volle Breite, Höhe automatisch {%- endcomment -%}
+  <img src="{{ s.hero.bild | relative_url }}" alt="{{ s.hero.bildbeschreibung | escape }}">
+  <div class="hero-text">
+    <h1>{{ s.hero.titel }}</h1>
+    <p>{{ s.hero.text | escape | newline_to_br }}</p>
+    {% if s.hero.button != "" %}<a class="btn" href="{% include link.html url=s.hero.button_link %}">{{ s.hero.button }} {% include pfeil.html %}</a>{% endif %}
+  </div>
+</section>
+
+<div class="wrap">
+  <div class="tiles">
+    {% for k in s.kacheln %}
+    <a class="tile" href="{% include link.html url=k.link %}"><img src="{{ k.bild | relative_url }}" alt=""><span><strong>{{ k.titel }}</strong><em>{{ k.untertitel }}</em></span></a>
+    {% endfor %}
+  </div>
+
+  <section id="aktuelles">
+    <div class="head">
+      <h2>Aktuelles</h2><span class="line"></span>
+      <a href="{{ '/aktuelles/' | relative_url }}">Alle Artikel {% include pfeil.html %}</a>
+    </div>
+    <ul class="cards recs">
+      {% assign liste = site.artikel | where_exp: "a", "a.rubrik != 'Anderes'" | sort: "date" | reverse %}
+      {% for e in liste limit: 5 %}{% include karte-artikel.html e=e %}{% endfor %}
+    </ul>
+  </section>
+</div>
+
+<section class="sand" id="anderes">
+  <div class="wrap">
+    <div class="head">
+      <h2>Anderes</h2><span class="line"></span>
+      <a href="{{ '/anderes/' | relative_url }}">Mehr entdecken {% include pfeil.html %}</a>
+    </div>
+    {% if s.anderes_einleitung != "" %}<p class="lead">{{ s.anderes_einleitung }}</p>{% endif %}
+    <ul class="cards others">
+      {% assign liste = site.artikel | where: "rubrik", "Anderes" | sort: "date" | reverse %}
+      {% for e in liste limit: 3 %}{% include karte-artikel.html e=e %}{% endfor %}
+    </ul>
+  </div>
+</section>

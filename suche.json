@@ -1,0 +1,5 @@
+---
+layout: null
+---
+{%- assign alle = site.artikel -%}
+[{% for i in alle %}{% if i.kuenstler and i.kuenstler != "" %}{% assign t = i.kuenstler | append: " – " | append: i.title %}{% else %}{% assign t = i.title %}{% endif %}{"t":{{ t | jsonify }},"x":{{ i.kurztext | append: " " | append: i.label | jsonify }},"u":{{ i.url | relative_url | jsonify }}}{% unless forloop.last %},{% endunless %}{% endfor %}]

@@ -1,0 +1,2 @@
+{%- comment -%} Gibt einen Link aus: interne Pfade mit relative_url, externe unverändert, leer = "#" {%- endcomment -%}
+{%- if include.url == nil or include.url == "" -%}#{%- elsif include.url contains "://" -%}{{ include.url }}{%- else -%}{{ include.url | relative_url }}{%- endif -%}

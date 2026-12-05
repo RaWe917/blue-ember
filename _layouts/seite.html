@@ -1,0 +1,10 @@
+---
+layout: default
+---
+<div class="wrap page">
+  <div class="text">
+    {% if page.entwurf %}<p class="draft"><strong>Entwurf – keine Rechtsberatung.</strong> Bitte vor der Veröffentlichung prüfen (lassen) und diesen Hinweis dann entfernen.</p>{% endif %}
+    <h1>{{ page.title }}</h1>
+    {{ content }}
+  </div>
+</div>

@@ -1,0 +1,54 @@
+{
+  const $ = id => document.getElementById(id);
+  const toggle = (btn, el, after) => btn.addEventListener('click', () => {
+    const o = el.classList.toggle('open');
+    btn.setAttribute('aria-expanded', o);
+    if (o && after) after();
+  });
+  toggle($('mbtn'), $('menu'));
+  toggle($('sbtn'), $('search'), () => $('sq').focus());
+  document.querySelectorAll('#menu a').forEach(a => a.addEventListener('click', () => {
+    $('menu').classList.remove('open'); $('mbtn').setAttribute('aria-expanded', false);
+  }));
+
+  // Suche über alle Empfehlungen und Beiträge (Liste wird von der eigenen Seite geladen)
+  let index = null;
+  const form = $('sform'), res = $('sres');
+  const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  form.addEventListener('submit', async ev => {
+    ev.preventDefault();
+    const q = $('sq').value.trim().toLowerCase();
+    if (!q) { res.innerHTML = ''; return; }
+    try { index = index || await (await fetch(form.dataset.index)).json(); } catch (e) { index = []; }
+    const hits = index.filter(i => (i.t + ' ' + i.x).toLowerCase().includes(q));
+    res.innerHTML = hits.length
+      ? hits.map(h => `<li><a href="${esc(h.u)}">${esc(h.t)}</a></li>`).join('')
+      : '<li class="none">Nichts gefunden.</li>';
+  });
+
+  // Vergangene Termine ausblenden (auch wenn die Seite länger nicht neu gebaut wurde)
+  const heute = new Date(); heute.setHours(0, 0, 0, 0);
+  const dates = document.querySelectorAll('.date[data-tag]');
+  dates.forEach(li => { const [y, m, d] = li.dataset.tag.split('-').map(Number); if (new Date(y, m - 1, d) < heute) li.remove(); });
+  const dl = $('dates');
+  if (dl && !dl.querySelector('.date')) { dl.remove(); $('nodates').hidden = false; }
+
+  // YouTube-Zwei-Klick: Video wird erst nach Klick von youtube-nocookie.com geladen
+  const ytId = v => {
+    const m = String(v).match(/(?:v=|youtu\.be\/|embed\/|shorts\/)([\w-]{11})/);
+    return m ? m[1] : (/^[\w-]{11}$/.test(v) ? v : null);
+  };
+  document.querySelectorAll('.yt').forEach(box => {
+    const id = ytId(box.dataset.yt);
+    if (!id) { box.remove(); return; }
+    box.querySelector('button').addEventListener('click', ev => {
+      if (ev.target.closest('a')) return;
+      const f = document.createElement('iframe');
+      f.src = 'https://www.youtube-nocookie.com/embed/' + id + '?autoplay=1';
+      f.title = 'YouTube-Video';
+      f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+      f.allowFullscreen = true;
+      box.replaceChildren(f);
+    });
+  });
+}

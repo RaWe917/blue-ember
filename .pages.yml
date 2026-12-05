@@ -1,0 +1,92 @@
+# Einstellungen für Pages CMS (https://pagescms.org)
+media:
+  input: assets/img
+  output: /assets/img
+
+content:
+  - name: artikel
+    label: Artikel
+    type: collection
+    path: _artikel
+    filename: "{primary}.md"
+    view:
+      fields: [title, rubrik, date]
+      primary: title
+    fields:
+      - { name: title, label: Überschrift bzw. Albumtitel, type: string, required: true }
+      - name: rubrik
+        label: Rubrik
+        type: select
+        required: true
+        options:
+          values: [Neuerscheinung, Rezension, Wissenswertes, Anderes]
+      - { name: date, label: Datum des Artikels, type: date, required: true }
+      - { name: bild, label: Bild bzw. Cover (eigenes Foto oder eigenes Bild), type: image }
+      - { name: kurztext, label: Kurztext für die Karte, type: text }
+      - { name: body, label: Text, type: rich-text }
+      - { name: kuenstler, label: "Nur bei Alben: Künstler / Band", type: string }
+      - { name: label, label: "Nur bei Alben: Plattenfirma", type: string }
+      - { name: vo, label: "Nur bei Alben: Veröffentlichung (VÖ)", type: date }
+      - { name: youtube, label: YouTube-Video (Link, optional), type: string }
+      - { name: youtube_vorschau, label: Vorschaubild für das Video (optional), type: image }
+      - name: links
+        label: Links (z. B. Rezensionen)
+        type: object
+        list: true
+        fields:
+          - { name: titel, label: Linktext, type: string }
+          - { name: url, label: Adresse (https://…), type: string }
+
+  - name: termine
+    label: Termine
+    type: collection
+    path: _termine
+    filename: "{year}-{month}-{day}-{primary}.md"
+    view:
+      fields: [title, datum, ort]
+      primary: title
+    fields:
+      - { name: title, label: Künstler / Veranstaltung, type: string, required: true }
+      - { name: datum, label: Datum, type: date, required: true }
+      - { name: uhrzeit, label: Uhrzeit (z. B. 20:00 Uhr), type: string }
+      - { name: ort, label: Ort (Club, Stadt), type: string }
+      - { name: text, label: Kurze Beschreibung, type: text }
+      - { name: link, label: Link (z. B. Tickets, https://…), type: string }
+
+  - name: ueber_uns
+    label: Über uns
+    type: file
+    path: ueber-uns.md
+    fields:
+      - { name: title, label: Überschrift, type: string }
+      - { name: body, label: Text, type: rich-text }
+
+  - name: startseite
+    label: Startseite
+    type: file
+    path: _data/startseite.yml
+    fields:
+      - name: hero
+        label: Startbild
+        type: object
+        fields:
+          - { name: bild, label: Bild, type: image }
+          - { name: bildbeschreibung, label: Bildbeschreibung, type: string }
+          - { name: titel, label: Überschrift, type: string }
+          - { name: text, label: Text, type: text }
+          - { name: button, label: Button-Text, type: string }
+          - { name: button_link, label: Button-Link, type: string }
+      - name: kacheln
+        label: Kacheln
+        type: object
+        list: true
+        fields:
+          - { name: titel, label: Titel, type: string }
+          - { name: untertitel, label: Untertitel, type: string }
+          - { name: bild, label: Bild, type: image }
+          - { name: link, label: Link, type: string }
+      - { name: anderes_einleitung, label: Einleitung „Anderes“, type: string }
+      - { name: facebook, label: Facebook-Adresse (leer = kein Symbol), type: string }
+      - { name: instagram, label: Instagram-Adresse (leer = kein Symbol), type: string }
+      - { name: youtube, label: YouTube-Kanal (leer = kein Symbol), type: string }
+

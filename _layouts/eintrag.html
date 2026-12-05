@@ -1,0 +1,44 @@
+---
+layout: default
+---
+{%- assign album = false -%}{%- if page.collection == "artikel" and page.kuenstler and page.kuenstler != "" -%}{%- assign album = true -%}{%- endif -%}
+<div class="wrap page">
+  <article class="entry{% unless album and page.bild %} wide{% endunless %}">
+    {% if album and page.bild %}<img src="{{ page.bild | relative_url }}" alt="Cover: {{ page.kuenstler | escape }} – {{ page.title | escape }}">{% endif %}
+    <div class="text">
+      {% if page.rubrik %}<p class="rubrik">{{ page.rubrik }}</p>{% endif %}
+      {% if album %}
+        <h1>{{ page.kuenstler }}</h1>
+        <p class="album">{{ page.title }}</p>
+        <p class="meta">{% if page.label %}{{ page.label }}{% endif %}{% if page.label and page.vo %} · {% endif %}{% if page.vo %}VÖ: {{ page.vo | date: "%d.%m.%Y" }}{% endif %}</p>
+      {% else %}
+        <h1>{{ page.title }}</h1>
+        {% if page.bild %}<img src="{{ page.bild | relative_url }}" alt="" style="width:100%;height:auto;margin:16px 0">{% endif %}
+      {% endif %}
+
+      {{ content }}
+
+      {% if page.youtube and page.youtube != "" %}
+      <div class="yt" data-yt="{{ page.youtube | escape }}"{% if page.youtube_vorschau and page.youtube_vorschau != "" %} style="background-image:url('{{ page.youtube_vorschau | relative_url }}')"{% endif %}>
+        <button type="button"><span class="play" aria-hidden="true"></span>
+          <span>Video abspielen</span>
+          <small>Erst mit diesem Klick wird das Video von YouTube (Google) geladen. Dabei werden Daten wie deine IP-Adresse an YouTube übertragen. Mehr in der <a href="{{ '/datenschutz/' | relative_url }}" style="color:#fff">Datenschutzerklärung</a>.</small>
+        </button>
+      </div>
+      {% endif %}
+
+      {% if page.links and page.links.size > 0 %}
+      <h2>Weiterlesen</h2>
+      <ul class="links">
+        {% for l in page.links %}<li><a href="{{ l.url }}" rel="noopener">{{ l.titel | default: l.url }}</a></li>{% endfor %}
+      </ul>
+      {% endif %}
+
+      {% if page.rubrik == "Anderes" %}
+        <a class="back" href="{{ '/anderes/' | relative_url }}">← Mehr entdecken</a>
+      {% else %}
+        <a class="back" href="{{ '/aktuelles/' | relative_url }}">← Alle Artikel</a>
+      {% endif %}
+    </div>
+  </article>
+</div>

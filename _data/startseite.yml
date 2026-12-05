@@ -1,0 +1,26 @@
+hero:
+  bild: /assets/img/hero.jpg
+  bildbeschreibung: Schallplatte auf einem Plattenspieler im warmen Licht
+  titel: Blues entdecken.
+  text: |-
+    Neuerscheinungen, Empfehlungen
+    und ausgewählte Schallplatten.
+  button: Neuheiten entdecken
+  button_link: /neuerscheinungen/
+kacheln:
+  - titel: Neu
+    untertitel: Neue Alben
+    bild: /assets/img/neu.jpg
+    link: /neuerscheinungen/
+  - titel: Termine
+    untertitel: Konzerte & Events
+    bild: /assets/img/termine.jpg
+    link: /termine/
+  - titel: Blues
+    untertitel: Wissenswertes
+    bild: /assets/img/blues.jpg
+    link: /wissenswertes/
+anderes_einleitung: Interessante Einblicke, besondere Platten und mehr – über den Blues hinaus.
+facebook: ""
+instagram: ""
+youtube: ""

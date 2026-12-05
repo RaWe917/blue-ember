@@ -1,0 +1,9 @@
+{%- assign liste = site.artikel | sort: "date" | reverse -%}
+{%- if include.rubrik -%}{%- assign liste = liste | where: "rubrik", include.rubrik -%}{%- else -%}{%- assign liste = liste | where_exp: "a", "a.rubrik != 'Anderes'" -%}{%- endif -%}
+{% if liste.size > 0 %}
+<ul class="cards {{ include.klasse | default: 'recs' }}" style="margin-top:24px">
+  {% for e in liste %}{% include karte-artikel.html e=e %}{% endfor %}
+</ul>
+{% else %}
+<p>Noch keine Artikel.</p>
+{% endif %}

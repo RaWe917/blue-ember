@@ -1,0 +1,66 @@
+{%- assign s = site.data.startseite -%}
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% if page.title and page.url != "/" %}{{ page.title }} – {% endif %}{{ site.title }}</title>
+<link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="arr" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+</svg>
+
+<header class="top">
+  <div class="wrap">
+    {% include logo.html %}
+    <nav id="menu" aria-label="Hauptmenü">
+      <ul>
+        <li><a href="{{ '/neuerscheinungen/' | relative_url }}">Neuheiten</a></li>
+        <li><a href="{{ '/wissenswertes/' | relative_url }}">Wissenswertes</a></li>
+        <li><a href="{{ '/termine/' | relative_url }}">Termine</a></li>
+        <li><a href="{{ '/ueber-uns/' | relative_url }}">Über uns</a></li>
+      </ul>
+    </nav>
+    <div class="icons">
+      <button class="ib" id="sbtn" aria-label="Suche" aria-expanded="false" aria-controls="search"><svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg></button>
+      <a class="ib" href="#" aria-label="Warenkorb"><svg viewBox="0 0 24 24"><path d="M2 3h3l2.4 11.2a1.5 1.5 0 0 0 1.5 1.3h9.2a1.5 1.5 0 0 0 1.5-1.2L21 7H6"/><circle cx="9.5" cy="20" r="1.3"/><circle cx="17.5" cy="20" r="1.3"/></svg></a>
+      <button class="ib burger" id="mbtn" aria-label="Menü" aria-expanded="false" aria-controls="menu"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    </div>
+  </div>
+  <div class="search" id="search">
+    <div class="wrap">
+      <form role="search" id="sform" data-index="{{ '/suche.json' | relative_url }}">
+        <input type="search" id="sq" placeholder="Suchen …" aria-label="Suchbegriff">
+        <button type="submit">Suchen</button>
+      </form>
+      <ul class="results" id="sres" aria-live="polite"></ul>
+    </div>
+  </div>
+</header>
+
+<main>
+{{ content }}
+</main>
+
+<footer>
+  <div class="wrap">
+    {% include logo.html %}
+    <ul>
+      <li><a href="mailto:nc.saitenwechsel@gmail.com">Kontakt</a></li>
+      <li><a href="{{ '/impressum/' | relative_url }}">Impressum</a></li>
+      <li><a href="{{ '/datenschutz/' | relative_url }}">Datenschutz</a></li>
+    </ul>
+    {% if s.facebook != "" or s.instagram != "" or s.youtube != "" %}
+    <div class="social">
+      {% if s.facebook != "" %}<a class="ib" href="{{ s.facebook }}" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-1.6 19.9v-7h-2.5V12h2.5V9.8c0-2.5 1.5-3.9 3.8-3.9 1.1 0 2.2.2 2.2.2v2.5h-1.3c-1.2 0-1.6.8-1.6 1.6V12h2.8l-.4 2.9h-2.4v7A10 10 0 0 0 12 2z"/></svg></a>{% endif %}
+      {% if s.instagram != "" %}<a class="ib" href="{{ s.instagram }}" aria-label="Instagram"><svg viewBox="0 0 24 24"><path d="M12 7.3a4.7 4.7 0 1 0 0 9.4 4.7 4.7 0 0 0 0-9.4zm0 7.7a3 3 0 1 1 0-6 3 3 0 0 1 0 6zm4.9-8.9a1.1 1.1 0 1 0 0 2.2 1.1 1.1 0 0 0 0-2.2zM21.9 8c-.1-1.6-.4-3-1.6-4.2S17.6 2.2 16 2.1C14.4 2 9.6 2 8 2.1 6.4 2.2 5 2.5 3.7 3.7S2.2 6.4 2.1 8C2 9.6 2 14.4 2.1 16c.1 1.6.4 3 1.6 4.2s2.6 1.5 4.2 1.6c1.6.1 6.4.1 8 0 1.6-.1 3-.4 4.2-1.6s1.5-2.6 1.6-4.2c.1-1.6.1-6.4 0-8zm-2.1 9.7a3.3 3.3 0 0 1-1.9 1.9c-1.3.5-4.4.4-5.9.4s-4.6.1-5.9-.4a3.3 3.3 0 0 1-1.9-1.9c-.5-1.3-.4-4.4-.4-5.9s-.1-4.6.4-5.9a3.3 3.3 0 0 1 1.9-1.9C7.4 3.5 10.5 3.6 12 3.6s4.6-.1 5.9.4a3.3 3.3 0 0 1 1.9 1.9c.5 1.3.4 4.4.4 5.9s.1 4.6-.4 5.9z"/></svg></a>{% endif %}
+      {% if s.youtube != "" %}<a class="ib" href="{{ s.youtube }}" aria-label="YouTube"><svg viewBox="0 0 24 24"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12a31 31 0 0 0 .5 4.8 3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8zM9.7 15V9l5.8 3-5.8 3z"/></svg></a>{% endif %}
+    </div>
+    {% endif %}
+  </div>
+</footer>
+<script src="{{ '/assets/js/main.js' | relative_url }}"></script>
+</body>
+</html>
