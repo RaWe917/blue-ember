@@ -6,6 +6,8 @@ bild: /assets/img/Schallplatte mit Gitarre im Bokeh.png
 kurztext: |-
   Jimmy Reiter: Caught Up In The Blues (2026) -
   Das vielseitige neue Album des erfahrenen Gitarristen!
+artikel_titel: "Jimmy Reiter: Caught Up In The Blues"
+artikel_einleitung: Deutscher Blues aus Osnabrück
 kuenstler: Jimmy Reiter
 label: Timezone Records
 vo: 2026-12-04
