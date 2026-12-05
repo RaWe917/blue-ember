@@ -10,7 +10,7 @@ kuenstler: Jimmy Reiter
 label: Timezone Records
 vo: 2026-12-04
 ---
-Der Osnabrücker Gitarrist zeigt sich vielseitig: zehn Titel von zeitgemäßem elektrischem Blues bis funkigem R&amp;B, die meisten selbst geschrieben. Stark beeinflusst von persönlichen Erfahrungen der letzten Jahre. Bläser-Rock im Titelsong, düsterer Groove in „Thief In The Night“, Soul-Blues in „Cold Comfort“ und Funk zum Abschluss. Trotzdem klingt das Album wie aus einem Guss. Flyctory vergibt 4,8 von 5 Punkten, RockTimes empfiehlt es uneingeschränkt. 
+Der Osnabrücker Gitarrist zeigt sich vielseitig: zehn Titel von zeitgemäßem elektrischem Blues bis funkigem R&amp;B, die meisten selbst geschrieben und stark beeinflusst von persönlichen Erfahrungen der letzten Jahre. Bläser-Rock im Titelsong, düsterer Groove in „Thief In The Night“, Soul-Blues in „Cold Comfort“ und Funk zum Abschluss. Trotzdem klingt das Album wie aus einem Guss. Flyctory vergibt 4,8 von 5 Punkten, RockTimes empfiehlt es uneingeschränkt. 
 
 Über zehn Jahre tourte Reiter als Gitarrist des US-Bluessängers und Mundharmonikaspielers Doug Jay sowie verschiedener anderer internationaler Blues-Künstler, bevor er 2011 sein Debüt veröffentlichte.
 
