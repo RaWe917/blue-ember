@@ -32,6 +32,7 @@ title: Startseite
       {%- assign termine = site.termine | sort: "datum" -%}
       <li class="card tkarte" id="tkarte">
         <a class="tbox" href="{{ '/termine/' | relative_url }}">
+          <span class="tkurz">In Kürze</span>
           <span class="tlabel">Blues erleben</span>
           {% for t in termine %}{% assign tag = t.datum | date: "%Y-%m-%d" %}{% if tag >= heute %}
           <span class="tnext" data-tag="{{ tag }}" hidden>
