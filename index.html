@@ -41,6 +41,7 @@ title: Startseite
             {% if t.ort and t.ort != "" %}<span class="tort">{{ t.ort }}{% if t.uhrzeit and t.uhrzeit != "" %} · {{ t.uhrzeit }}{% endif %}</span>{% endif %}
           </span>
           {% endif %}{% endfor %}
+          <span class="tweitere" hidden></span>
           <span class="more">Alle Termine {% include pfeil.html %}</span>
         </a>
       </li>

@@ -37,7 +37,16 @@
   const tk = $('tkarte');
   if (tk) {
     const next = [...tk.querySelectorAll('.tnext')].find(el => { const [y, m, d] = el.dataset.tag.split('-').map(Number); return new Date(y, m - 1, d) >= heute; });
-    if (next) next.hidden = false; else tk.remove();
+    if (next) {
+      next.hidden = false;
+      // Weitere Konzerte am selben Tag: nur Hinweis anzeigen
+      const n = tk.querySelectorAll(`.tnext[data-tag="${next.dataset.tag}"]`).length - 1;
+      if (n > 0) {
+        const w = tk.querySelector('.tweitere');
+        w.textContent = `+ ${n} ${n === 1 ? 'weiteres Konzert' : 'weitere Konzerte'} am ${next.querySelector('.tdatum').textContent.slice(0, 6)}`;
+        w.hidden = false;
+      }
+    } else tk.remove();
   }
 
   // YouTube-Zwei-Klick: Video wird erst nach Klick von youtube-nocookie.com geladen
