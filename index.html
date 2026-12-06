@@ -27,7 +27,23 @@ title: Startseite
     </div>
     <ul class="cards recs">
       {% assign liste = site.artikel | where_exp: "a", "a.rubrik != 'Anderes'" | sort: "date" | reverse %}
-      {% for e in liste limit: 5 %}{% include karte-artikel.html e=e %}{% endfor %}
+      {% for e in liste limit: 4 %}{% include karte-artikel.html e=e %}{% endfor %}
+      {%- assign heute = site.time | date: "%Y-%m-%d" -%}
+      {%- assign termine = site.termine | sort: "datum" -%}
+      <li class="card tkarte" id="tkarte">
+        <a class="tbox" href="{{ '/termine/' | relative_url }}">
+          <span class="tlabel">Blues erleben</span>
+          {% for t in termine %}{% assign tag = t.datum | date: "%Y-%m-%d" %}{% if tag >= heute %}
+          <span class="tnext" data-tag="{{ tag }}" hidden>
+            <span class="tdatum">{{ t.datum | date: "%d.%m.%Y" }}</span>
+            {% if t.stadt and t.stadt != "" %}<span class="tstadt">{{ t.stadt }}</span>{% endif %}
+            <span class="tname">{{ t.title }}</span>
+            {% if t.ort and t.ort != "" %}<span class="tort">{{ t.ort }}{% if t.uhrzeit and t.uhrzeit != "" %} · {{ t.uhrzeit }}{% endif %}</span>{% endif %}
+          </span>
+          {% endif %}{% endfor %}
+          <span class="more">Alle Termine {% include pfeil.html %}</span>
+        </a>
+      </li>
     </ul>
   </section>
 </div>

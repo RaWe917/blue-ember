@@ -33,6 +33,13 @@
   const dl = $('dates');
   if (dl && !dl.querySelector('.date')) { dl.remove(); $('nodates').hidden = false; }
 
+  // Startseite: nächsten kommenden Termin anzeigen
+  const tk = $('tkarte');
+  if (tk) {
+    const next = [...tk.querySelectorAll('.tnext')].find(el => { const [y, m, d] = el.dataset.tag.split('-').map(Number); return new Date(y, m - 1, d) >= heute; });
+    if (next) next.hidden = false; else tk.remove();
+  }
+
   // YouTube-Zwei-Klick: Video wird erst nach Klick von youtube-nocookie.com geladen
   const ytId = v => {
     const m = String(v).match(/(?:v=|youtu\.be\/|embed\/|shorts\/)([\w-]{11})/);
