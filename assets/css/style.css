@@ -29,6 +29,7 @@ a{color:inherit}
 nav ul{display:flex;gap:clamp(14px,2.6vw,36px);list-style:none;margin:0;padding:0}
 nav a{text-decoration:none;font-size:16px;padding:8px 0;display:block}
 nav a:hover{color:var(--ember)}
+nav .extra{border-left:1px solid #ffffff59;padding-left:clamp(14px,2.6vw,36px)}
 .icons{margin-left:auto;display:flex;gap:6px}
 .ib{width:44px;height:44px;display:grid;place-items:center;background:none;border:0;color:#fff;cursor:pointer;border-radius:50%;text-decoration:none}
 .ib:hover{background:#ffffff18}
@@ -107,6 +108,7 @@ footer ul a:hover{color:var(--ember)}
   nav.open{display:block}
   nav ul{flex-direction:column;gap:0}
   nav a{padding:12px 0;font-size:17px;border-bottom:1px solid #ffffff1a}
+  nav .extra{border-left:0;padding-left:0;border-top:1px solid #ffffff59;margin-top:8px}
   .top .wrap{position:relative}
   /* Hero-Text unter das Bild, damit das Bild vollständig bleibt */
   .hero-text{position:static;max-width:none;padding:22px clamp(14px,3vw,32px) 28px}
