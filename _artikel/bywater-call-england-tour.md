@@ -9,6 +9,7 @@ links:
     url: https://gigantic.com/bywater-call-tickets
   - titel: "Blues Matters: Tour-Ankündigung"
     url: https://bluesmatters.com/news/bywater-call-announce-new-single-and-expanded-2027-uk-tour/
+youtube: https://www.youtube.com/watch?v=UKRZU-OiIz0
 bild: /assets/img/termine-konzert.jpg
 kurztext: Die kanadische Roots-, Rock- und Soul-Band geht ab 27. Januar 2027 auf Tour durch Großbritannien.
 date: 2026-12-06
