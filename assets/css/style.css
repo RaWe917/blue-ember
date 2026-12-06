@@ -166,7 +166,7 @@ footer ul a:hover{color:var(--ember)}
 @media (max-width:500px){.date{grid-template-columns:1fr;gap:6px}}
 
 /* Karte „Blues erleben“ (nächster Termin) */
-.tbox{display:flex;flex-direction:column;gap:6px;height:100%;min-height:100%;aspect-ratio:auto;background:var(--navy);color:#fff;text-decoration:none;padding:22px 20px}
+.tbox{display:flex;flex-direction:column;gap:6px;height:100%;min-height:100%;aspect-ratio:auto;background:linear-gradient(180deg,#0e1b2c00 75%,#0e1b2ccc 100%),url(../img/blues-erleben.jpg) center bottom/100% auto no-repeat,var(--navy);color:#fff;text-decoration:none;padding:22px 20px}
 .tlabel{font:700 20px/1.1 "Fira Sans",sans-serif;padding-bottom:10px;border-bottom:3px solid var(--ember);margin-bottom:10px;align-self:flex-start}
 .tnext{display:flex;flex-direction:column;gap:4px}
 .tnext[hidden]{display:none}
@@ -174,7 +174,7 @@ footer ul a:hover{color:var(--ember)}
 .tstadt{color:var(--ember);font-weight:700}
 .tname{font-weight:600;font-size:17px;margin-top:8px}
 .tort{font-size:14px;color:#ffffffc0}
-.tbox .more{margin-top:auto;padding-top:14px}
+.tbox .more{margin-top:auto;padding-top:14px;text-shadow:0 1px 4px #000}
 .tbox:hover .tname{text-decoration:underline}
 
 /* Suche */
