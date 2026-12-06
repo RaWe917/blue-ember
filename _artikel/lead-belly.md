@@ -1,5 +1,5 @@
 ---
-rubrik: Anderes
+rubrik: Wissenswertes
 title: "Lead Belly: Mit einem Lied in die Freiheit?"
 artikel_titel: Was stimmt und was Legende ist
 links:
