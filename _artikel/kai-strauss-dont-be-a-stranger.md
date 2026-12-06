@@ -10,13 +10,15 @@ links:
     url: https://www.rocktimes.info/kai-strauss-dont-be-a-stranger-digital-review/
   - titel: "Rezension bei Concertmonkey (englisch)"
     url: https://www.concertmonkey.be/albumreviews/kai-strauss-dont-be-stranger
+  - titel: "German Blues Awards 2018: Preisträger Gitarre"
+    url: https://www.kaistrauss.com/germam-blues-awards-2018-preistraeger-gitarre/
   - titel: "Kai Strauss: CD und LP im Shop"
     url: https://www.kaistrauss.com/produkt/cd-kai-strauss-dont-be-a-stranger-2026/
 bild: /assets/img/kai-strauss-dont-be-a-stranger.jpg
 kurztext: Zehn Songs zwischen elektrischem Blues, Rhythm & Blues und Soul, mit kräftigen Bläsern.
 date: 2026-12-06
 ---
-Gitarrist und Sänger Kai Strauss legt mit „Don't Be A Stranger“ ein neues Album mit zehn Songs vor. Neben seiner Band mit Paul Jobson (Orgel, Gesang), Kevin DuVernay (Bass) und Henri Jerratsch (Schlagzeug) sind Bläser um Sax Gordon und ein Background-Chor dabei.
+Gitarrist und Sänger Kai Strauss aus Osnabrück legt mit „Don't Be A Stranger“ ein neues Album mit zehn Songs vor. Bei den German Blues Awards 2018 wurde er in der Kategorie Gitarre ausgezeichnet. Neben seiner Band mit Paul Jobson (Orgel, Gesang), Kevin DuVernay (Bass) und Henri Jerratsch (Schlagzeug) sind Bläser um Sax Gordon und ein Background-Chor dabei.
 
 Der Titelsong eröffnet mit scharfer Gitarre und Bläsersatz, „Save Your Worries“ geht in Richtung Funk. Herzstück ist das fast neunminütige „Same Old Blues“, eine Ballade mit langem Gitarrensolo und Orgel. Der Song ist eine Coverversion: Geschrieben hat ihn Don Nix, bekannt wurde er 1971 als Eröffnungsstück von Freddie Kings Album „Getting Ready…“ (Shelter Records), das Nix zusammen mit Leon Russell produzierte. Auch zwei weitere Stücke sind Coverversionen: „You're Gonna Need Me“ stammt von Albert King, „I Wouldn't Treat A Dog (The Way You Treat Me)“ von Bobby „Blue“ Bland, der damit 1974 einen Hit hatte. Gesungen wird es hier von Paul Jobson. Dazwischen gibt es Rhythm & Blues, Soul und gospelartige Chöre.
 
