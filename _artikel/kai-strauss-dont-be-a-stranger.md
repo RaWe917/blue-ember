@@ -18,6 +18,6 @@ date: 2026-12-06
 ---
 Gitarrist und Sänger Kai Strauss legt mit „Don't Be A Stranger“ ein neues Album mit zehn Songs vor. Neben seiner Band mit Paul Jobson (Orgel, Gesang), Kevin DuVernay (Bass) und Henri Jerratsch (Schlagzeug) sind Bläser um Sax Gordon und ein Background-Chor dabei.
 
-Der Titelsong eröffnet mit scharfer Gitarre und Bläsersatz, „Save Your Worries“ geht in Richtung Funk. Herzstück ist das fast neunminütige „Same Old Blues“, eine Ballade mit langem Gitarrensolo und Orgel. Dazwischen gibt es Rhythm & Blues, Soul und gospelartige Chöre.
+Der Titelsong eröffnet mit scharfer Gitarre und Bläsersatz, „Save Your Worries“ geht in Richtung Funk. Herzstück ist das fast neunminütige „Same Old Blues“, eine Ballade mit langem Gitarrensolo und Orgel. Der Song ist eine Coverversion: Geschrieben hat ihn Don Nix, bekannt wurde er 1971 als Eröffnungsstück von Freddie Kings Album „Getting Ready…“ (Shelter Records), das Nix zusammen mit Leon Russell produzierte. Dazwischen gibt es Rhythm & Blues, Soul und gospelartige Chöre.
 
 Erschienen auf CD und LP.
