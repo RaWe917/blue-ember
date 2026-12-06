@@ -5,7 +5,9 @@ Blue Ember ist eine Seite für alle, die den Blues lieben – vom klassischen Bl
 
 Wir stellen Neuerscheinungen vor, schreiben kurzgehaltene Rezensionen und erzählen Wissenswertes rund um die Geschichte des Blues, dazu gibt es Konzerttermine.
 
-Unsere Konzerttipps haben einen Schwerpunkt in Ostwestfalen-Lippe und Umgebung, denn dort sind wir zu Hause.
+Da wir in der Region Ostwestfalen-Lippe beheimatet sind, haben unsere Konzerttipps einen Schwerpunkt in unserer Region und Umgebung.  So begründet sich auch die Rubrik "Region Ostwestfalen".   
+  
+Sehr gern nehmen wir aber auch Termine von Veranstaltungen mit auf, die einen erkennbaren  Wenn sie einen Termin bekannt geben möchten, dann am besten Mit Veranstaltungsort und- Datum, und vielleicht einen Link, den wir einbauen können. Sie erreichen uns über die angegeben E-Mail-Adresse. Wir freuen uns über jede Nachricht!
 
 Über Neuveröffentlichungen möchten wir möglichst jede Woche informieren.
 
