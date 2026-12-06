@@ -5,7 +5,7 @@ hero:
   text: |-
     Neuerscheinungen, Empfehlungen
     und ausgewählte Schallplatten.
-  button: Neuheiten entdecken
+  button: Zu den Neuheiten
   button_link: /neuerscheinungen/
 kacheln:
   - titel: Neu
@@ -20,6 +20,3 @@ kacheln:
     untertitel: Wissenswertes
     bild: /assets/img/blues.jpg
     link: /wissenswertes/
-facebook: ""
-instagram: ""
-youtube: ""
