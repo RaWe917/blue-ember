@@ -58,4 +58,12 @@
       box.replaceChildren(f);
     });
   });
+
+  // Links zu anderen Seiten im neuen Tab öffnen, ohne Herkunftsangabe
+  document.querySelectorAll('a[href^="http"]').forEach(a => {
+    if (a.host !== location.host) {
+      a.target = '_blank';
+      a.rel = 'noopener noreferrer';
+    }
+  });
 }
