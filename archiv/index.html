@@ -1,0 +1,24 @@
+---
+layout: default
+title: Archiv
+---
+{%- assign monate = "Januar,Februar,März,April,Mai,Juni,Juli,August,September,Oktober,November,Dezember" | split: "," -%}
+{%- assign liste = site.artikel | sort: "date" | reverse -%}
+<div class="wrap page archiv">
+  <h1>Archiv</h1>
+  <p class="lead">Alle Beiträge, nach Monaten geordnet.</p>
+  {%- assign aktuell = "" -%}
+  {%- for e in liste -%}
+    {%- assign m = e.date | date: "%-m" | minus: 1 -%}
+    {%- capture monat -%}{{ monate[m] }} {{ e.date | date: "%Y" }}{%- endcapture -%}
+    {%- if monat != aktuell -%}
+      {%- unless forloop.first %}</ul>{% endunless %}
+  <h2>{{ monat }}</h2>
+  <ul>
+      {%- assign aktuell = monat -%}
+    {%- endif %}
+    <li><a href="{{ e.url | relative_url }}">{% if e.kuenstler and e.kuenstler != "" %}{{ e.kuenstler }} – {% endif %}{{ e.title }}</a> <span class="rubrik-klein">{{ e.rubrik }}</span></li>
+    {%- if forloop.last %}
+  </ul>{% endif -%}
+  {%- endfor %}
+</div>

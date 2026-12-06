@@ -190,3 +190,8 @@ footer ul a:hover{color:var(--ember)}
 
 @media (max-width:700px){.entry{grid-template-columns:1fr}.entry>img{max-width:360px}}
 .others .rubrik{display:none}
+/* Archiv */
+.archiv h2{margin:28px 0 8px;font-size:20px}
+.archiv ul{list-style:none;margin:0;padding:0}
+.archiv li{padding:7px 0;border-bottom:1px solid #0e1b2c1a}
+.archiv .rubrik-klein{font-size:13px;color:var(--ember);font-weight:600;margin-left:6px;white-space:nowrap}
