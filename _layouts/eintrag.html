@@ -13,7 +13,8 @@ layout: default
         <p class="meta">{% if page.label %}{{ page.label }}{% endif %}{% if page.label and page.vo %} · {% endif %}{% if page.vo %}VÖ: {{ page.vo | date: "%d.%m.%Y" }}{% endif %}</p>
       {% else %}
         <h1>{{ page.title }}</h1>
-        {% if page.bild %}<img src="{{ page.bild | relative_url }}" alt="" style="width:100%;height:auto;margin:16px 0">{% endif %}
+        {%- comment -%} Mit Video-Vorschau kein zusätzliches großes Bild, sonst steht es doppelt da {%- endcomment -%}
+        {% if page.bild and page.bild != "" %}{% unless page.youtube_vorschau and page.youtube_vorschau != "" %}<img src="{{ page.bild | relative_url }}" alt="" style="width:100%;height:auto;margin:16px 0">{% endunless %}{% endif %}
       {% endif %}
 
       {% if page.artikel_titel and page.artikel_titel != "" %}<h2 class="textkopf">{{ page.artikel_titel }}</h2>{% endif %}
