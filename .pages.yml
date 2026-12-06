@@ -51,6 +51,7 @@ content:
     fields:
       - { name: title, label: Künstler / Veranstaltung, type: string, required: true }
       - { name: datum, label: Datum, type: date, required: true }
+      - { name: stadt, label: "Stadt (steht links unter dem Datum)", type: string }
       - { name: uhrzeit, label: Uhrzeit (z. B. 20:00 Uhr), type: string }
       - { name: ort, label: Ort (Club, Stadt), type: string }
       - { name: text, label: Kurze Beschreibung, type: text }

@@ -9,7 +9,7 @@ title: Termine
   <ul class="dates" id="dates">
     {% for t in liste %}{% assign tag = t.datum | date: "%Y-%m-%d" %}{% if tag >= heute %}
     <li class="date" data-tag="{{ tag }}">
-      <time datetime="{{ tag }}">{{ t.datum | date: "%d.%m.%Y" }}{% if t.uhrzeit and t.uhrzeit != "" %}<span>{{ t.uhrzeit }}</span>{% endif %}</time>
+      <time datetime="{{ tag }}">{{ t.datum | date: "%d.%m.%Y" }}{% if t.stadt and t.stadt != "" %}<b class="stadt">{{ t.stadt }}</b>{% endif %}{% if t.uhrzeit and t.uhrzeit != "" %}<span>{{ t.uhrzeit }}</span>{% endif %}</time>
       <div>
         <h2>{{ t.title }}</h2>
         {% if t.ort and t.ort != "" %}<p>{{ t.ort }}</p>{% endif %}

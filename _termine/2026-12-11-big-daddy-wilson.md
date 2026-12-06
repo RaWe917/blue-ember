@@ -1,6 +1,7 @@
 ---
 title: "Big Daddy Wilson"
 datum: 2026-12-11
+stadt: Isernhagen
 uhrzeit: ""
 ort: "Blues Garage, Isernhagen"
 text: ""
