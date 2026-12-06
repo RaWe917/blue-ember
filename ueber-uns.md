@@ -7,10 +7,10 @@ Wir stellen Neuerscheinungen vor, schreiben kurzgehaltene Rezensionen und erzäh
 
 Da wir in der Region Ostwestfalen-Lippe beheimatet sind, haben unsere Konzerttipps einen Schwerpunkt in unserer Region und Umgebung.  So begründet sich auch die Rubrik "Region Ostwestfalen".   
   
-Sehr gern nehmen wir aber auch Termine von Veranstaltungen mit auf, die einen erkennbaren  Wenn sie einen Termin bekannt geben möchten, dann am besten Mit Veranstaltungsort und- Datum, und vielleicht einen Link, den wir einbauen können. Sie erreichen uns über die angegeben E-Mail-Adresse. Wir freuen uns über jede Nachricht!
+Sehr gern nehmen wir aber auch Termine von Veranstaltungen aus ganz Deutschland mit auf, die einen erkennbaren  Bezug zum Blues, Jazz oder auch Soul haben. Wenn sie einen Termin bekannt geben möchten, dann am besten mit Veranstaltungsort und- Datum, und vielleicht einen Link, den wir einbauen können. Sie erreichen uns über die angegeben E-Mail-Adresse. Wir freuen uns über jede Nachricht! Bitte haben Sie aber Verständnis dafür, dass die Aufnahme in die Terminliste letztlich eine redaktionelle Entscheidung bleibt. 
 
 Über Neuveröffentlichungen möchten wir möglichst jede Woche informieren.
 
-Dabei geht es uns nicht nur um die großen Alben. Wir wollen auch den Blick auf besondere Scheiben lenken, die bisher wenig beachtet wurden und mehr Aufmerksamkeit verdienen.
-
-Du hast einen Tipp oder eine Frage? Schreib uns gern.
+Dabei geht es uns nicht nur um die großen Alben. Wir wollen auch den Blick auch auf besondere Scheiben lenken, die bisher wenig beachtet wurden und mehr Aufmerksamkeit verdienen. Sie   
+  
+Sie haben einen Tipp oder eine Frage? Schreiben uns gern!
