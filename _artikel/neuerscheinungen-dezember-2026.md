@@ -7,6 +7,6 @@ kurztext: Die Übersicht wächst jede Woche – alle neuen Alben des Monats auf 
 date: 2026-12-07
 angeheftet: true
 ---
-Diese Liste wird jeden Freitag ergänzt.
+Unsere Auswahl neuer Alben aus Blues, Bluesrock, Soul-Blues und Slow-Blues. Die Liste wird jeden Freitag ergänzt.
 
 - **Jimmy Reiter – Caught Up In The Blues** (Timezone Records, VÖ 04.12.2026) – [zur Kurzrezension](/artikel/blues-aus-osnabruck/)
