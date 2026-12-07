@@ -14,9 +14,9 @@ kacheln:
     link: /neuerscheinungen/
   - titel: Termine
     untertitel: Konzerte & Events
-    bild: /assets/img/termine-konzert-2.jpg
+    bild: /assets/img/termine-konzert.jpg
     link: /termine/
   - titel: Blues
     untertitel: Wissenswertes
-    bild: /assets/img/blues.jpg
+    bild: /assets/img/blues-gitarre.jpg
     link: /wissenswertes/
