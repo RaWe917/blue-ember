@@ -1,7 +1,7 @@
 ---
 rubrik: Wissenswertes
-title: "Platte oder Stream? Warum das analoge Hören wieder attraktiver wird"
-artikel_titel: Zwei Seiten, zwei Arten zu hören
+title: "Musik wieder erleben"
+artikel_titel: Was die Schallplatte uns zurückgibt
 links:
   - titel: "BVMI: Musikindustrie in Deutschland 2025 (Pressemitteilung, PDF)"
     url: https://www.musikindustrie.de/fileadmin/bvmi/upload/05_Presse/01_Pressemitteilungen/2026/PM_Markt_2025_final_260226.pdf
@@ -14,47 +14,73 @@ links:
   - titel: "Loudness War bei Wikipedia (englisch)"
     url: https://en.wikipedia.org/wiki/Loudness_war
 bild: /assets/img/rueckkehr-der-schallplatte.jpg
-kurztext: Schallplatten verkaufen sich seit Jahren wieder besser, obwohl Streaming fast die ganze Musikwelt für wenig Geld bietet. Wir schauen uns an, was die beiden Arten zu hören unterscheidet.
+kurztext: Schallplatten verkaufen sich seit Jahren wieder besser, obwohl Streaming nahezu die gesamte Musikwelt für wenig Geld verfügbar macht. Wir schauen uns an, was die beiden Arten des Musikhörens unterscheidet und warum Vinyl wieder so viele Menschen begeistert.
 date: 2026-12-07
 ---
-Die meisten von uns hören heute Musik per Streaming, und trotzdem greifen wieder mehr Menschen zur Schallplatte. Die Zahlen zeigen das deutlich. In Deutschland kamen 2025 rund 84 Prozent der Einnahmen der Musikindustrie aus dem Streaming. Unter den physischen Tonträgern ist Vinyl aber inzwischen das stärkste Format: Der Umsatz mit Schallplatten stieg um 2,8 Prozent, und sie machen 44 Prozent des physischen Marktes aus, während die CD um 11 Prozent verlor. In den USA wurden 2025 Platten für über eine Milliarde Dollar verkauft, zum ersten Mal seit 1983. Weltweit wächst der Vinyl-Umsatz laut dem Branchenverband IFPI seit 19 Jahren in Folge.
+Es ist schon bemerkenswert: In einer Zeit, in der uns nahezu die gesamte jemals aufgenommene Musik jederzeit und überall zur Verfügung steht, entdecken immer mehr Menschen das analoge Musikhören wieder für sich. Die Schallplatte erlebt eine Renaissance. Und das keineswegs nur bei Menschen, die mit Vinyl aufgewachsen sind und sich ein Stück ihrer Jugend zurückholen möchten. Auch eine jüngere Generation entdeckt das Medium für sich.
 
-Woran liegt das? Wir haben uns angesehen, wie die Schallplatte das Musikhören geprägt hat und was beim Streaming anders ist.
+Die Entwicklung lässt sich durchaus an Zahlen ablesen. Zwar wird der überwiegende Teil der Umsätze in der Musikindustrie inzwischen mit Streaming erzielt, doch auch die Schallplatte behauptet sich. In Deutschland legte der Vinylumsatz 2025 um 2,8 Prozent zu und erreichte einen Anteil von 44,2 Prozent am Markt für physische Tonträger. Weltweit stieg der Vinylumsatz sogar um 13,7 Prozent – das 19. Wachstumsjahr in Folge. In den USA überschritt der Vinylumsatz erstmals seit Jahrzehnten wieder die Marke von einer Milliarde Dollar.
 
-**Zwei Seiten und begrenzter Platz**
+Natürlich lässt sich Musik heute einfacher konsumieren als jemals zuvor. Ein paar Berührungen auf dem Smartphone genügen, und innerhalb von Sekunden erklingt praktisch jeder gewünschte Titel. Doch vielleicht liegt genau darin ein Teil des Problems: Wir haben den Zugang zur Musik perfektioniert, dabei aber ein Stück dessen verloren, was Musikhören ursprünglich einmal ausgemacht hat.
 
-Bevor 1948 die Langspielplatte kam, passten auf eine Schellackplatte mit 78 Umdrehungen weniger als fünf Minuten Musik pro Seite. Die neue LP bot gut 20 Minuten pro Seite. Daran hat sich bis heute wenig geändert: Presswerke empfehlen für eine 30-Zentimeter-Platte mit 33 Umdrehungen 15 bis 18 Minuten pro Seite, mehr als etwa 22 Minuten gehen auf Kosten der Lautstärke, weil die Rillen enger und flacher werden müssen.
+**Musik war einmal ein bewusstes Erlebnis.**
 
-Dieser begrenzte Platz hat das Hören geformt. Ein Album bestand aus zwei Teilen von je rund 20 Minuten. Die Musiker überlegten genau, welches Stück eine Seite eröffnet und welches sie beschließt. Nach der ersten Seite stand man auf und drehte die Platte um. So entstand eine Art Dramaturgie in zwei Akten.
+Als die Langspielplatte ihren Siegeszug antrat, war sie weit mehr als ein technischer Tonträger. Sie bestimmte auch die Art und Weise, wie Musik veröffentlicht, zusammengestellt und gehört wurde. Zwei Seiten, eine begrenzte Spieldauer und die Notwendigkeit, die Platte irgendwann umzudrehen, waren keine bloßen technischen Einschränkungen. Sie prägten die Dramaturgie eines Albums.
 
-Aus diesem Format heraus entwickelte sich das Konzeptalbum, also ein Album, das als zusammenhängendes Werk gedacht ist. Erste Ansätze gab es schon vorher, etwa Woody Guthries „Dust Bowl Ballads“ von 1940. Mit der LP wurde die Idee aber alltäglich: Frank Sinatras „In the Wee Small Hours“ (1955) gilt als frühes Beispiel, später folgten „Sgt. Pepper's Lonely Hearts Club Band“ der Beatles (1967) oder Pink Floyds „The Dark Side of the Moon“ (1973).
+Die Reihenfolge der Stücke war häufig sorgfältig durchdacht. Ein Album begann nicht einfach mit irgendeinem Titel. Es eröffnete einen musikalischen Zusammenhang, entwickelte Stimmungen, setzte Kontraste und führte den Hörer durch unterschiedliche Spannungsbögen. Der letzte Titel einer Seite konnte einen ganz anderen Charakter haben als der erste der nächsten.
 
-**Warum das im Streaming anders funktioniert**
+Gerade in den Sechziger- und Siebzigerjahren entwickelte sich daraus eine eigene Kunstform: das Konzeptalbum. Künstler verstanden ein Album zunehmend als geschlossenes Werk, in dem einzelne Stücke miteinander in Beziehung standen und gemeinsam eine Geschichte erzählten oder eine bestimmte Atmosphäre erzeugten. Man denke an Tommy von The Who, The Dark Side of the Moon von Pink Floyd oder What's Going On von Marvin Gaye. Das waren keine beliebigen Sammlungen einzelner Songs. Sie waren als musikalische Gesamterlebnisse gedacht.
 
-Beim Streaming gibt es keine Seiten und keine Laufzeitgrenze. Alben sind zwar weiterhin vorhanden, aber das Angebot ist auf einzelne Titel ausgerichtet. Playlists, Empfehlungen und Zufallswiedergabe mischen Songs verschiedener Künstler. Ein Stück muss für sich allein bestehen, denn es läuft oft ohne die Lieder, die eigentlich davor und danach kommen.
+Aber auch jenseits der großen Konzeptalben war die Zusammenstellung einer LP eine bewusste Entscheidung. Die Reihenfolge der Titel, der Wechsel zwischen ruhigen und kraftvollen Stücken, zwischen Instrumentalpassagen und Gesang – all das gehörte zur künstlerischen Aussage.
 
-Wie stark das Hören damit springt, zeigte schon 2014 eine Auswertung von Spotify-Daten durch die Firma The Echo Nest: Rund 24 Prozent der Titel wurden in den ersten fünf Sekunden übersprungen, knapp die Hälfte vor ihrem Ende. 2021 bat Adele Spotify, Alben nicht mehr standardmäßig in zufälliger Reihenfolge abzuspielen, weil die Reihenfolge der Stücke zur Aussage ihres Albums „30“ gehöre. Spotify änderte die Einstellung daraufhin. Ganz verschwunden ist das Konzeptalbum trotzdem nicht: Es erscheinen weiterhin Alben, die als Ganzes gedacht sind.
+**Die Schallplatte zwingt uns nicht zur Eile.**
 
-**Zwei verschiedene Arten zu hören**
+Wer eine LP auflegt, entscheidet sich zunächst einmal bewusst für ein Album. Man nimmt die Platte aus der Hülle, betrachtet das Cover, liest vielleicht die Liner Notes, legt die Nadel auf und lässt die Musik beginnen. Man hört nicht nur einen einzelnen Titel, um anschließend zum nächsten weiterzuspringen. Man gibt einem Album die Gelegenheit, sich zu entfalten.
 
-Eine Platte hört man meist zu Hause, an einem festen Ort, mit einem Gerät, das man bedienen muss. Nach etwa 20 Minuten ist eine Seite vorbei, und man entscheidet bewusst, ob es weitergeht. Ein Titel lässt sich zwar überspringen, aber nur, indem man aufsteht und die Nadel versetzt. Streaming dagegen läuft überall: unterwegs, beim Sport, im Auto, nebenbei bei der Arbeit. Ein Fingertipp genügt, um zum nächsten Song zu wechseln oder etwas völlig anderes zu hören.
+Das bedeutet keineswegs, dass früher jeder konzentriert vor seinen Lautsprechern saß. Auch damals lief Musik nebenbei. Aber das Medium selbst hatte eine andere Struktur. Es gab einen Anfang, einen Verlauf und ein Ende. Und spätestens beim Umdrehen der Platte wurde man daran erinnert, dass man gerade Musik hört.
 
-Der Branchenverband IFPI hat Vinyl-Käufer in 22 Ländern nach ihren Gründen gefragt. Am häufigsten genannt wurden das Sammeln, der Wunsch, die Musik physisch zu besitzen, das Ritual des Auflegens und die Freude daran, die Platten anzuschauen. Eine Umfrage des Marktforschers Luminate ergab 2023 außerdem, dass in den USA nur die Hälfte der Vinyl-Käufer überhaupt einen Plattenspieler besitzt. Für manche ist die Platte also auch ein Sammelstück oder eine Erinnerung an ihre Lieblingsband.
+Beim Streaming ist diese Struktur weitgehend verschwunden. Einzelne Titel lassen sich überspringen, Playlists stellen unterschiedliche Künstler und Alben zusammen, Algorithmen schlagen permanent neue Musik vor. Das kann durchaus inspirierend sein und den musikalischen Horizont erweitern. Gleichzeitig verändert es aber unseren Umgang mit Musik. Aus dem Album wird zunehmend eine Ansammlung verfügbarer Titel. Aus dem bewussten Zuhören wird häufig ein fortlaufender Konsum.
 
-**Die finanzielle Seite**
+**Der Preis der Musik – und ihr Wert**
 
-Hier ist der Unterschied groß. Ein Spotify-Premium-Abo kostet in Deutschland derzeit 12,99 Euro im Monat, also rund 156 Euro im Jahr. Dafür stehen viele Millionen Titel zur Verfügung. Für denselben Betrag bekommt man nur eine Handvoll neuer Schallplatten.
+Natürlich gibt es auch eine ganz nüchterne finanzielle Seite dieser Entwicklung. Eine Schallplatte kostet heute nicht selten 25, 30 Euro oder mehr. Aufwendige Editionen und Doppel-LPs können deutlich darüber liegen. Für den Preis einer einzigen Neuerscheinung lässt sich häufig ein ganzes Streaming-Abonnement für mehrere Monate bezahlen. Und während wir mit einem solchen Abo Zugriff auf Millionen von Titeln haben, erwerben wir mit einer Schallplatte gerade einmal ein einziges Album.
 
-Bei der Frage, was bei den Musikern ankommt, lohnt ein genauer Blick. Spotify zahlt nach eigenen Angaben rund zwei Drittel seiner Einnahmen aus der Musik an die Rechteinhaber, also an Plattenfirmen, Vertriebe und Verwertungsgesellschaften. Diese zahlen die Künstler dann nach ihren jeweiligen Verträgen. Einen festen Betrag pro Stream gibt es nicht. Das Geld wird nach dem Anteil an allen Streams verteilt, häufig genannt werden Werte von 0,3 bis 0,5 US-Cent pro Stream. Seit 2024 erhält ein Titel bei Spotify erst dann Geld, wenn er in den letzten zwölf Monaten mindestens 1.000 Mal gestreamt wurde. Insgesamt hat Spotify 2025 nach eigenen Angaben mehr als elf Milliarden Dollar an die Musikbranche gezahlt. Auch beim Verkauf einer Platte hängt der Anteil der Künstler von ihrem Vertrag ab.
+Rein wirtschaftlich betrachtet scheint die Sache eindeutig. Streaming ist unschlagbar günstig, zumindest gemessen an der Menge der verfügbaren Musik. Wer möglichst viel Musik für möglichst wenig Geld hören möchte, wird kaum einen vernünftigen Grund finden, sich stattdessen eine Plattensammlung aufzubauen.
 
-**Klingt Vinyl besser?**
+Und trotzdem kaufen Menschen wieder Schallplatten. Sie nehmen höhere Preise in Kauf, suchen nach besonderen Pressungen, stöbern in Plattenläden und investieren nicht selten erhebliche Beträge in ihre Sammlung.
 
-Darüber wird viel gestritten, deshalb bleiben wir bei dem, was sich belegen lässt. Technisch ist die Schallplatte der digitalen Wiedergabe in den messbaren Werten unterlegen. Sie hat Rauschen, Knistern und Abnutzung. Zur Plattenmitte hin läuft die Rille langsamer unter der Nadel hindurch, dadurch steigen die Verzerrungen, besonders bei lauten und höhenreichen Passagen. Auch der Tonarm, die Nadel und ihre Einstellung beeinflussen den Klang. CD und hochwertiges Streaming haben diese Einschränkungen nicht. Spotify bietet seit September 2025 ebenfalls verlustfreie Qualität an, andere Dienste schon länger.
+Vielleicht liegt die Erklärung darin, dass wir zunehmend zwischen dem Preis und dem Wert einer Sache unterscheiden. Streaming verschafft uns Zugang zu Musik. Eine Schallplatte gehört uns. Wir entscheiden uns für ein Album, bezahlen dafür, nehmen es mit nach Hause und geben ihm einen Platz in unserer Sammlung. Das ist eine andere Form der Wertschätzung.
 
-Trotzdem klingen viele Platten anders als die digitale Fassung desselben Albums. Der Grund liegt meist im Mastering, also der letzten Bearbeitung vor der Veröffentlichung. Seit den 1990er-Jahren wurden viele CDs immer lauter abgemischt, indem man die Unterschiede zwischen leisen und lauten Stellen stark verringerte. Man spricht vom „Loudness War“. Darunter leidet die Dynamik, im Extremfall entstehen hörbare Verzerrungen. Bei der Platte setzt die Physik Grenzen: Ist die Rille zu laut geschnitten, kann die Nadel ihr nicht mehr folgen. Vinyl-Fassungen wurden deshalb oft dynamischer gemastert. Heute gleichen die Streamingdienste die Lautstärke der Titel automatisch an, wodurch extrem laute Masterings weniger Vorteile bringen.
+Dabei geht es nicht allein um das große Cover, das gedruckte Innenleben oder das haptische Erlebnis. Es geht auch darum, Musik wieder bewusster auszuwählen. Wenn wir für ein Album Geld ausgeben, beschäftigen wir uns in der Regel intensiver mit der Frage, ob wir es wirklich hören möchten. Wir kaufen nicht einfach alles, was uns gerade angeboten wird.
 
-Für uns heißt das: Ob ein Album auf Platte besser klingt, hängt weniger vom Medium ab als davon, wie die jeweilige Fassung gemastert wurde. Eine neue Platte, die von einem stark komprimierten Digitalmaster gepresst wurde, klingt nicht automatisch dynamischer. Und eine gut gemachte digitale Fassung kann einer Platte in nichts nachstehen.
+Das mag zunächst paradox erscheinen: Gerade weil Musik heute nahezu unbegrenzt verfügbar und vergleichsweise billig geworden ist, gewinnt der bewusste Erwerb einzelner Alben offenbar wieder an Bedeutung.
 
-**Unterm Strich**
+Vielleicht ist das auch ein Grund dafür, warum eine Schallplatte für viele Menschen mehr ist als ein Tonträger. Sie ist eine persönliche Entscheidung für Musik, die man nicht nur einmal hören, sondern behalten möchte.
 
-Streaming und Schallplatte sind zwei sehr verschiedene Arten, Musik zu hören. Das eine bietet fast die ganze Musikwelt, jederzeit und überall, für einen niedrigen Monatsbeitrag. Das andere ist teurer, unpraktischer und an einen Ort gebunden, lädt aber dazu ein, ein Album als Ganzes zu hören. Das eine schließt das andere nicht aus.
+**Und dann ist da noch der Klang.**
+
+Die Diskussion darüber, ob eine Schallplatte grundsätzlich besser klingt als eine digitale Aufnahme, lässt sich nicht pauschal beantworten. Eine gut produzierte und gemasterte digitale Aufnahme kann hervorragend klingen. Umgekehrt ist längst nicht jede Vinylpressung ein klangliches Meisterwerk.
+
+Trotzdem nehmen viele Musikliebhaber beim analogen Hören etwas wahr, das sie beim Streaming vermissen. Das hat nicht zwangsläufig mit einer objektiv höheren Klangqualität zu tun, sondern auch mit der jeweiligen Produktion und Wiedergabe.
+
+Eine Schallplatte besitzt eine eigene klangliche Charakteristik. Die Wiedergabe über Tonabnehmer, Phonovorstufe und Verstärker bringt eine bestimmte Klangästhetik mit sich. Je nach Aufnahme und Pressung kann das als organisch, körperhaft und zusammenhängend empfunden werden. Gerade bei älteren Blues-, Soul- und Rockaufnahmen kann diese Art der Wiedergabe einen besonderen Reiz entfalten. Stimmen bekommen Körper, Gitarren einen greifbaren Charakter, und auch der Raum zwischen den Instrumenten kann eine ganz eigene Wirkung entfalten.
+
+Allerdings sollte man dabei eines nicht übersehen: Nicht das analoge Medium allein entscheidet über den Klang. Das Mastering spielt eine entscheidende Rolle. Manche Vinylveröffentlichungen werden von eigenen, dynamischeren Mastern geschnitten, während digitale Ausgaben stärker auf Lautheit optimiert sind. Andere wiederum verwenden dieselbe digitale Quelle. Die Unterschiede liegen also häufig weniger im Gegensatz zwischen analog und digital als in der Art, wie eine Aufnahme bearbeitet und für das jeweilige Medium aufbereitet wurde.
+
+Beim Streaming kommt noch etwas hinzu: Wir hören häufig nicht mehr die ursprüngliche Albumfassung, sondern eine Version, die je nach Anbieter, Veröffentlichung und Metadaten unterschiedlich sein kann. Unterschiedliche Masterings, Lautheitsanpassungen und die Kompression bei bestimmten Streamingformaten können den Höreindruck beeinflussen. Vor allem aber geht im alltäglichen Umgang mit Streaming oft der Zusammenhang verloren, in dem Musik ursprünglich gedacht war.
+
+Denn Musik besteht nicht nur aus einzelnen Tönen und Frequenzen. Sie lebt von Dynamik, Spannung, Pausen, Übergängen und der Beziehung zwischen den einzelnen Stücken. Ein leiser Song nach einem kraftvollen Titel kann eine ganz andere Wirkung entfalten, wenn man ihn im ursprünglichen Albumzusammenhang hört, als wenn er zwischen zwei beliebigen Titeln einer Playlist auftaucht.
+
+**Vielleicht geht es letztlich um mehr als um Vinyl.**
+
+Die Rückkehr zur Schallplatte ist nicht unbedingt eine Absage an die digitale Musikwelt. Streaming hat unbestreitbare Vorteile. Es ermöglicht uns, neue Künstler zu entdecken, in unbekannte Genres einzutauchen und Musik verfügbar zu haben, die wir uns früher vielleicht niemals hätten beschaffen können.
+
+Aber Verfügbarkeit ist nicht dasselbe wie Wertschätzung. Und die Möglichkeit, jederzeit alles hören zu können, bedeutet nicht automatisch, dass wir Musik intensiver erleben.
+
+Vielleicht ist es genau das, was viele Menschen wieder suchen: einen bewussteren Umgang mit Musik. Sich Zeit für ein Album nehmen. Sich auf eine Aufnahme einlassen, auch wenn der erste Titel nicht sofort zündet. Eine Platte nicht nach drei Songs wechseln, sondern sie zu Ende hören. Musik wieder als zusammenhängendes Werk begreifen.
+
+Wir müssen dafür nicht die digitale Welt verlassen. Aber wir dürfen uns durchaus gelegentlich aus ihrem permanenten Angebot zurückziehen.
+
+Eine Schallplatte aufzulegen ist in diesem Sinne kein nostalgischer Rückschritt. Es ist eine bewusste Entscheidung für eine andere Art des Musikhörens.
+
+Und manchmal reicht es tatsächlich, eine Platte aufzulegen, sich zurückzulehnen und einfach zuzuhören.
