@@ -2,9 +2,11 @@
 layout: default
 ---
 {%- assign album = false -%}{%- if page.collection == "artikel" and page.kuenstler and page.kuenstler != "" -%}{%- assign album = true -%}{%- endif -%}
+{%- comment -%} Angeheftete Übersichten: Bild klein links, Liste rechts (wie bei Alben) {%- endcomment -%}
+{%- assign seitlich = album -%}{%- if page.angeheftet == true -%}{%- assign seitlich = true -%}{%- endif -%}
 <div class="wrap page">
-  <article class="entry{% unless album and page.bild %} wide{% endunless %}">
-    {% if album and page.bild %}<img src="{{ page.bild | relative_url }}" alt="Cover: {{ page.kuenstler | escape }} – {{ page.title | escape }}">{% endif %}
+  <article class="entry{% unless seitlich and page.bild %} wide{% endunless %}">
+    {% if seitlich and page.bild %}<img src="{{ page.bild | relative_url }}" alt="{% if album %}Cover: {{ page.kuenstler | escape }} – {{ page.title | escape }}{% endif %}">{% endif %}
     <div class="text">
       {% if page.rubrik %}<p class="rubrik">{{ page.rubrik }}</p>{% endif %}
       {% if album %}
@@ -14,7 +16,7 @@ layout: default
       {% else %}
         <h1>{{ page.title }}</h1>
         {%- comment -%} Mit Video-Vorschau kein zusätzliches großes Bild, sonst steht es doppelt da {%- endcomment -%}
-        {% if page.bild and page.bild != "" %}{% unless page.youtube_vorschau and page.youtube_vorschau != "" %}<img src="{{ page.bild | relative_url }}" alt="" style="width:100%;height:auto;margin:16px 0">{% endunless %}{% endif %}
+        {% if page.bild and page.bild != "" and seitlich == false %}{% unless page.youtube_vorschau and page.youtube_vorschau != "" %}<img src="{{ page.bild | relative_url }}" alt="" style="width:100%;height:auto;margin:16px 0">{% endunless %}{% endif %}
       {% endif %}
 
       {% if page.artikel_titel and page.artikel_titel != "" %}<h2 class="textkopf">{{ page.artikel_titel }}</h2>{% endif %}
