@@ -26,7 +26,7 @@ title: Startseite
       <a href="{{ '/aktuelles/' | relative_url }}">Alle Artikel {% include pfeil.html %}</a>
     </div>
     <ul class="cards recs">
-      {% assign liste = site.artikel | where_exp: "a", "a.rubrik != 'Anderes'" | sort: "date" | reverse %}
+      {% assign liste = site.artikel | where_exp: "a", "a.rubrik != 'Anderes'" | sort: "date" | reverse %}{% assign oben = liste | where: "angeheftet", true %}{% assign rest = liste | where_exp: "a", "a.angeheftet != true" %}{% assign liste = oben | concat: rest %}
       {% for e in liste limit: 4 %}{% include karte-artikel.html e=e %}{% endfor %}
       {%- assign heute = site.time | date: "%Y-%m-%d" -%}
       {%- assign termine = site.termine | sort: "datum" -%}

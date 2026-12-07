@@ -1,0 +1,12 @@
+---
+rubrik: Neuerscheinung
+title: Neuerscheinungen im Dezember 2026
+artikel_titel: Neue Blues-Alben im Dezember
+bild: /assets/img/neu-platte.jpg
+kurztext: Die Übersicht wächst jede Woche – alle neuen Alben des Monats auf einen Blick.
+date: 2026-12-07
+angeheftet: true
+---
+Diese Liste wird jeden Freitag ergänzt.
+
+- **Jimmy Reiter – Caught Up In The Blues** (Timezone Records, VÖ 04.12.2026) – [zur Kurzrezension](/artikel/blues-aus-osnabruck/)
