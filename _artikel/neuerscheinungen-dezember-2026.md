@@ -2,7 +2,7 @@
 rubrik: Neuerscheinung
 title: Neuerscheinungen im Dezember 2026
 artikel_titel: Neue Blues-Alben im Dezember
-bild: /assets/img/neu-plattenkiste.jpg
+bild: /assets/img/neuerscheinungen-monat.jpg
 kurztext: Die Übersicht wächst jede Woche – alle neuen Alben des Monats auf einen Blick.
 date: 2026-12-07
 angeheftet: true
