@@ -1,6 +1,7 @@
 ---
 rubrik: Wissenswertes
-title: "Musik wieder erleben"
+title: Musik wieder erleben
+vo: 2026-12-07
 artikel_titel: Was die Schallplatte uns zurückgibt
 links:
   - titel: "BVMI: Musikindustrie in Deutschland 2025 (Pressemitteilung, PDF)"
@@ -11,10 +12,14 @@ links:
     url: https://www.ifpi.org/global-music-report-2026-global-recorded-music-revenues-grow-6-4-as-record-companies-drive-innovation/
   - titel: "Sound On Sound: Why is vinyl not the best medium? (englisch)"
     url: https://www.soundonsound.com/sound-advice/q-why-vinyl-not-best-medium
-  - titel: "Loudness War bei Wikipedia (englisch)"
+  - titel: Loudness War bei Wikipedia (englisch)
     url: https://en.wikipedia.org/wiki/Loudness_war
 bild: /assets/img/rueckkehr-der-schallplatte.jpg
-kurztext: Schallplatten verkaufen sich seit Jahren wieder besser, obwohl Streaming nahezu die gesamte Musikwelt für wenig Geld verfügbar macht. Wir schauen uns an, was die beiden Arten des Musikhörens unterscheidet und warum Vinyl wieder so viele Menschen begeistert.
+kurztext: >-
+  Schallplatten verkaufen sich seit Jahren wieder besser, obwohl Streaming
+  nahezu die gesamte Musikwelt für wenig Geld verfügbar macht. Wir schauen uns
+  an, was die beiden Arten des Musikhörens unterscheidet und warum Vinyl wieder
+  so viele Menschen begeistert.
 date: 2026-12-07
 ---
 Es ist schon bemerkenswert: In einer Zeit, in der uns nahezu die gesamte jemals aufgenommene Musik jederzeit und überall zur Verfügung steht, entdecken immer mehr Menschen das analoge Musikhören wieder für sich. Die Schallplatte erlebt eine Renaissance. Und das keineswegs nur bei Menschen, die mit Vinyl aufgewachsen sind und sich ein Stück ihrer Jugend zurückholen möchten. Auch eine jüngere Generation entdeckt das Medium für sich.
@@ -43,7 +48,7 @@ Beim Streaming ist diese Struktur weitgehend verschwunden. Einzelne Titel lassen
 
 **Der Preis der Musik – und ihr Wert**
 
-Natürlich gibt es auch eine ganz nüchterne finanzielle Seite dieser Entwicklung. Eine Schallplatte kostet heute nicht selten 25, 30 Euro oder mehr. Aufwendige Editionen und Doppel-LPs können deutlich darüber liegen. Für den Preis einer einzigen Neuerscheinung lässt sich häufig ein ganzes Streaming-Abonnement für mehrere Monate bezahlen. Und während wir mit einem solchen Abo Zugriff auf Millionen von Titeln haben, erwerben wir mit einer Schallplatte gerade einmal ein einziges Album.
+Natürlich gibt es auch eine ganz nüchterne finanzielle Seite dieser Entwicklung. Eine Schallplatte kostet heute nicht selten 25 bis 30 Euro oder mehr. Aufwendige Editionen und Doppel-LPs können deutlich darüber liegen. Für den Preis einer einzigen Neuerscheinung lässt sich häufig ein Streaming-Abonnement  für wenigstens einen Monat bezahlen. Und während wir mit einem solchen Abo Zugriff auf Millionen von Titeln haben, erwerben wir mit einer Schallplatte gerade einmal ein einziges Album.
 
 Rein wirtschaftlich betrachtet scheint die Sache eindeutig. Streaming ist unschlagbar günstig, zumindest gemessen an der Menge der verfügbaren Musik. Wer möglichst viel Musik für möglichst wenig Geld hören möchte, wird kaum einen vernünftigen Grund finden, sich stattdessen eine Plattensammlung aufzubauen.
 
@@ -63,7 +68,7 @@ Die Diskussion darüber, ob eine Schallplatte grundsätzlich besser klingt als e
 
 Trotzdem nehmen viele Musikliebhaber beim analogen Hören etwas wahr, das sie beim Streaming vermissen. Das hat nicht zwangsläufig mit einer objektiv höheren Klangqualität zu tun, sondern auch mit der jeweiligen Produktion und Wiedergabe.
 
-Eine Schallplatte besitzt eine eigene klangliche Charakteristik. Die Wiedergabe über Tonabnehmer, Phonovorstufe und Verstärker bringt eine bestimmte Klangästhetik mit sich. Je nach Aufnahme und Pressung kann das als organisch, körperhaft und zusammenhängend empfunden werden. Gerade bei älteren Blues-, Soul- und Rockaufnahmen kann diese Art der Wiedergabe einen besonderen Reiz entfalten. Stimmen bekommen Körper, Gitarren einen greifbaren Charakter, und auch der Raum zwischen den Instrumenten kann eine ganz eigene Wirkung entfalten.
+Eine Schallplatte besitzt eine eigene klangliche Charakteristik. Die Wiedergabe über Tonabnehmer, Phonovorstufe und Verstärker bringt eine bestimmte Klangästhetik mit sich. Je nach Aufnahme und Pressung kann das als angenehm warm und wohlklingend empfunden werden. Gerade bei älteren Blues-, Soul- und Rockaufnahmen kann diese Art der Wiedergabe einen besonderen Reiz entfalten. Stimmen bekommen Körper, Gitarren einen greifbaren Charakter und die Musik insgesamt wirkt nicht selten räumlicher. Vielleicht empfindet man ältere Aufnahmen daher als besonders wenig anstrengend.
 
 Allerdings sollte man dabei eines nicht übersehen: Nicht das analoge Medium allein entscheidet über den Klang. Das Mastering spielt eine entscheidende Rolle. Manche Vinylveröffentlichungen werden von eigenen, dynamischeren Mastern geschnitten, während digitale Ausgaben stärker auf Lautheit optimiert sind. Andere wiederum verwenden dieselbe digitale Quelle. Die Unterschiede liegen also häufig weniger im Gegensatz zwischen analog und digital als in der Art, wie eine Aufnahme bearbeitet und für das jeweilige Medium aufbereitet wurde.
 
