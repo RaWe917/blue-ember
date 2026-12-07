@@ -10,7 +10,7 @@ hero:
 kacheln:
   - titel: Neu
     untertitel: Neue Alben
-    bild: /assets/img/neu.jpg
+    bild: /assets/img/neu-platte.jpg
     link: /neuerscheinungen/
   - titel: Termine
     untertitel: Konzerte & Events
