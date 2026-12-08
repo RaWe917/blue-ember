@@ -1,15 +1,19 @@
 ---
 rubrik: Wissenswertes
 title: "Lead Belly: Mit einem Lied in die Freiheit?"
+vo: 2026-12-08
 artikel_titel: Was stimmt und was Legende ist
 links:
-  - titel: "Lead Belly bei Wikipedia (englisch)"
+  - titel: Lead Belly bei Wikipedia (englisch)
     url: https://en.wikipedia.org/wiki/Lead_Belly
-  - titel: "Chronik der Lomax-Stiftung (Association for Cultural Equity)"
+  - titel: Chronik der Lomax-Stiftung (Association for Cultural Equity)
     url: https://www.culturalequity.org/alan-lomax/friends/ledbetter/chronology
 bild: /assets/img/lead-belly.jpg
-kurztext: Hat sich Lead Belly zweimal aus dem Gefängnis gesungen? Heute vor 77 Jahren starb er. Was stimmt und was Legende ist.
+kurztext: >-
+  Hat sich Lead Belly zweimal aus dem Gefängnis gesungen? Heute vor 77 Jahren
+  starb er. Was stimmt und was Legende ist, lesen sie hier.
 date: 2026-12-06
+angeheftet: false
 ---
 Heute vor 77 Jahren, am 6. Dezember 1949, starb Huddie Ledbetter in New York, besser bekannt als Lead Belly. Songs wie „Goodnight, Irene“, „Midnight Special“, „Black Betty“ und „Where Did You Sleep Last Night“ gehen auf ihn zurück. Berühmt ist auch die Geschichte, er habe sich gleich zweimal aus dem Gefängnis gesungen. Doch was davon stimmt?
 
