@@ -11,7 +11,7 @@ links:
 bild: /assets/img/lead-belly.jpg
 kurztext: >-
   Hat sich Lead Belly zweimal aus dem Gefängnis gesungen? Heute vor 77 Jahren
-  starb er. Was stimmt und was Legende ist, lesen sie hier.
+  starb er. Was stimmt und was Legende ist, lesen Sie hier.
 date: 2026-12-06
 angeheftet: false
 ---
