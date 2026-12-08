@@ -33,17 +33,25 @@
   const dl = $('dates');
   if (dl && !dl.querySelector('.date')) { dl.remove(); $('nodates').hidden = false; }
 
-  // Startseite: nächsten kommenden Termin anzeigen
+  // Startseite: die nächsten zwei kommenden Termine anzeigen, Rest am selben Tag als Hinweis
   const tk = $('tkarte');
   if (tk) {
-    const next = [...tk.querySelectorAll('.tnext')].find(el => { const [y, m, d] = el.dataset.tag.split('-').map(Number); return new Date(y, m - 1, d) >= heute; });
-    if (next) {
-      next.hidden = false;
-      // Weitere Konzerte am selben Tag: nur Hinweis anzeigen
-      const n = tk.querySelectorAll(`.tnext[data-tag="${next.dataset.tag}"]`).length - 1;
+    const alle = [...tk.querySelectorAll('.tnext')].filter(el => { const [y, m, d] = el.dataset.tag.split('-').map(Number); return new Date(y, m - 1, d) >= heute; });
+    const zeigen = alle.slice(0, 2);
+    if (zeigen.length) {
+      zeigen.forEach((el, i) => {
+        el.hidden = false;
+        if (i > 0) {
+          el.classList.add('tzweit');
+          // Gleicher Tag wie der erste: Datum und Stadt nicht wiederholen
+          if (el.dataset.tag === zeigen[0].dataset.tag) el.querySelectorAll('.tdatum').forEach(x => x.hidden = true);
+        }
+      });
+      const letzter = zeigen[zeigen.length - 1];
+      const n = alle.slice(2).filter(el => el.dataset.tag === letzter.dataset.tag).length;
       if (n > 0) {
         const w = tk.querySelector('.tweitere');
-        w.textContent = `+ ${n} ${n === 1 ? 'weiteres Konzert' : 'weitere Konzerte'} am ${next.querySelector('.tdatum').textContent.slice(0, 6)}`;
+        w.textContent = `+ ${n} ${n === 1 ? 'weiteres Konzert' : 'weitere Konzerte'} am ${letzter.querySelector('.tdatum').textContent.slice(0, 6)}`;
         w.hidden = false;
       }
     } else tk.remove();

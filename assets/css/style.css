@@ -173,6 +173,9 @@ footer ul a:hover{color:var(--ember)}
 .tlabel{font:700 20px/1.1 "Fira Sans",sans-serif;padding-bottom:10px;border-bottom:3px solid var(--ember);margin-bottom:10px;align-self:flex-start}
 .tnext{display:flex;flex-direction:column;gap:4px}
 .tnext[hidden]{display:none}
+.tzweit{border-top:1px solid #ffffff40;padding-top:10px;margin-top:6px}
+.tzweit .tname{margin-top:2px}
+.tdatum[hidden]{display:none}
 .tweitere{color:var(--ember);font-weight:600;font-size:15px;margin-top:6px;text-shadow:0 1px 4px #000}
 .tweitere[hidden]{display:none}
 .tdatum{font-weight:700;font-size:22px}
