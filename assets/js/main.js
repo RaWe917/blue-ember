@@ -36,7 +36,9 @@
   // Startseite: die nächsten zwei kommenden Termine anzeigen, Rest am selben Tag als Hinweis
   const tk = $('tkarte');
   if (tk) {
-    const alle = [...tk.querySelectorAll('.tnext')].filter(el => { const [y, m, d] = el.dataset.tag.split('-').map(Number); return new Date(y, m - 1, d) >= heute; });
+    const alle = [...tk.querySelectorAll('.tnext')].filter(el => { const [y, m, d] = el.dataset.tag.split('-').map(Number); return new Date(y, m - 1, d) >= heute; })
+      // Am selben Tag: vorgezogene Termine zuerst (Feld „Auf der Startseite vorziehen“)
+      .sort((a, b) => a.dataset.tag.localeCompare(b.dataset.tag) || (b.dataset.vor ? 1 : 0) - (a.dataset.vor ? 1 : 0));
     const zeigen = alle.slice(0, 2);
     if (zeigen.length) {
       zeigen.forEach((el, i) => {

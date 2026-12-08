@@ -35,7 +35,7 @@ title: Startseite
           <span class="tkurz">In Kürze</span>
           <span class="tlabel">Blues erleben</span>
           {% for t in termine %}{% assign tag = t.datum | date: "%Y-%m-%d" %}{% if tag >= heute %}
-          <span class="tnext" data-tag="{{ tag }}" hidden>
+          <span class="tnext" data-tag="{{ tag }}"{% if t.vorziehen %} data-vor="1"{% endif %} hidden>
             <span class="tdatum">{{ t.datum | date: "%d.%m.%Y" }}</span>
             {% if t.stadt and t.stadt != "" %}<span class="tstadt">{{ t.stadt }}</span>{% endif %}
             <span class="tname">{{ t.title }}</span>

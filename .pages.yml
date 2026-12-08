@@ -57,6 +57,7 @@ content:
       - { name: ort, label: Ort (Club, Stadt), type: string }
       - { name: text, label: Kurze Beschreibung, type: text }
       - { name: link, label: Link (z. B. Tickets, https://…), type: string }
+      - { name: vorziehen, label: "Auf der Startseite vorziehen (bei mehreren Konzerten am selben Tag)", type: boolean }
 
   - name: ueber_uns
     label: Über uns
