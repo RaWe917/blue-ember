@@ -13,7 +13,7 @@ Deutschland
 
 ## Kontakt
 
-E-Mail: <a href="mailto:nc.saitenwechsel@gmail.com">nc.saitenwechsel@gmail.com</a>
+E-Mail: <a href="mailto:info@blue-ember.de">info@blue-ember.de</a>
 
 ## Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV
 

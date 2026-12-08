@@ -10,7 +10,7 @@ Ralf Weimer
 Lohweg 39  
 32791 Lage  
 Deutschland  
-E-Mail: <a href="mailto:nc.saitenwechsel@gmail.com">nc.saitenwechsel@gmail.com</a>
+E-Mail: <a href="mailto:info@blue-ember.de">info@blue-ember.de</a>
 
 ## 2. Allgemeines
 
