@@ -73,6 +73,7 @@ nav .extra{border-left:1px solid #ffffff59;padding-left:clamp(14px,2.6vw,36px)}
 /* Karten */
 .cards{display:grid;gap:clamp(16px,2.2vw,24px);list-style:none;margin:0;padding:0}
 .recs{grid-template-columns:repeat(5,1fr)}
+@media (min-width:1001px){.recs .tkarte{grid-column:5;grid-row:1 / span 2}}
 .others{grid-template-columns:repeat(3,1fr)}
 .card img{width:100%;height:auto;aspect-ratio:1;object-fit:cover}
 .others .card img{aspect-ratio:2/1;object-position:50% 8%}

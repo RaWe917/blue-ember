@@ -46,6 +46,7 @@ title: Startseite
           <span class="more">Alle Termine {% include pfeil.html %}</span>
         </a>
       </li>
+      {% for e in liste offset: 4 limit: 4 %}{% include karte-artikel.html e=e %}{% endfor %}
     </ul>
   </section>
 </div>

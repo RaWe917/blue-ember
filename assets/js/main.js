@@ -33,29 +33,39 @@
   const dl = $('dates');
   if (dl && !dl.querySelector('.date')) { dl.remove(); $('nodates').hidden = false; }
 
-  // Startseite: die nächsten zwei kommenden Termine anzeigen, Rest am selben Tag als Hinweis
+  // Startseite: die nächsten kommenden Termine anzeigen (PC: vier in der hohen Kachel, sonst zwei), Rest am selben Tag als Hinweis
   const tk = $('tkarte');
   if (tk) {
     const alle = [...tk.querySelectorAll('.tnext')].filter(el => { const [y, m, d] = el.dataset.tag.split('-').map(Number); return new Date(y, m - 1, d) >= heute; })
       // Am selben Tag: vorgezogene Termine zuerst (Feld „Auf der Startseite vorziehen“)
       .sort((a, b) => a.dataset.tag.localeCompare(b.dataset.tag) || (b.dataset.vor ? 1 : 0) - (a.dataset.vor ? 1 : 0));
-    const zeigen = alle.slice(0, 2);
-    if (zeigen.length) {
-      zeigen.forEach((el, i) => {
-        el.hidden = false;
-        if (i > 0) {
-          el.classList.add('tzweit');
-          // Gleicher Tag wie der erste: Datum und Stadt nicht wiederholen
-          if (el.dataset.tag === zeigen[0].dataset.tag) el.querySelectorAll('.tdatum').forEach(x => x.hidden = true);
-        }
-      });
-      const letzter = zeigen[zeigen.length - 1];
-      const n = alle.slice(2).filter(el => el.dataset.tag === letzter.dataset.tag).length;
-      if (n > 0) {
+    if (alle.length) {
+      const gross = window.matchMedia('(min-width:1001px)');
+      const zeige = () => {
+        const anzahl = gross.matches ? 4 : 2;
         const w = tk.querySelector('.tweitere');
-        w.textContent = `+ ${n} ${n === 1 ? 'weiteres Konzert' : 'weitere Konzerte'} am ${letzter.querySelector('.tdatum').textContent.slice(0, 6)}`;
-        w.hidden = false;
-      }
+        alle.forEach(el => { el.hidden = true; el.classList.remove('tzweit'); el.querySelectorAll('.tdatum').forEach(x => x.hidden = false); });
+        w.hidden = true;
+        const zeigen = alle.slice(0, anzahl);
+        // In sortierter Reihenfolge vor den Hinweis stellen
+        zeigen.forEach(el => tk.querySelector('.tbox').insertBefore(el, w));
+        zeigen.forEach((el, i) => {
+          el.hidden = false;
+          if (i > 0) {
+            el.classList.add('tzweit');
+            // Gleicher Tag wie der Termin davor: Datum nicht wiederholen
+            if (el.dataset.tag === zeigen[i - 1].dataset.tag) el.querySelectorAll('.tdatum').forEach(x => x.hidden = true);
+          }
+        });
+        const letzter = zeigen[zeigen.length - 1];
+        const n = alle.slice(anzahl).filter(el => el.dataset.tag === letzter.dataset.tag).length;
+        if (n > 0) {
+          w.textContent = `+ ${n} ${n === 1 ? 'weiteres Konzert' : 'weitere Konzerte'} am ${letzter.querySelector('.tdatum').textContent.slice(0, 6)}`;
+          w.hidden = false;
+        }
+      };
+      zeige();
+      gross.addEventListener('change', zeige);
     } else tk.remove();
   }
 
