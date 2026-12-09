@@ -13,7 +13,7 @@ kurztext: >-
 date: 2026-12-09
 angeheftet: false
 ---
-Nun, da die Tage kurz und die Abende lang sind, bleibt bestimmt ein wenig Zeit zum Lesen. Da hätte wir etwas für den geneigten Leser. Immerhin kann man so auch gut die Zeit bis zum kommenden Freitag überwinden, an dem wieder die Neuerscheinungen zum Blues hier vorgestellt werden.   
+Nun, da die Tage kurz und die Abende lang sind, bleibt bestimmt ein wenig Zeit zum Lesen. Da hätte wir etwas für den geneigten musikinteressierte Leser. Immerhin kann man so auch gut die Zeit bis zum kommenden Freitag überwinden, an dem wieder die Neuerscheinungen zum Blues hier vorgestellt werden.   
   
 Sandra B. Tooze' Biographie zu Buddy Guy:  
 Die Autorin ist im Blues keine Unbekannte. Die Blueshistorikerin schrieb mit „Muddy Waters: The Mojo Man“ ein Standardwerk, das die Zeitschrift Real Blues zur besten Biografie des Jahres 1997 wählte. Später folgte „LEVON“ über den Schlagzeuger Levon Helm von The Band. Tooze schreibt seit vielen Jahren Rezensionen für das Magazin Maple Blues und war Mitinhaberin eines Blues-Labels.
