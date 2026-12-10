@@ -5,7 +5,7 @@ artikel_titel: Heute vor 59 Jahren starb der große Soulsänger
 links:
   - titel: "Otis Redding bei Wikipedia (englisch)"
     url: https://en.wikipedia.org/wiki/Otis_Redding
-bild: /assets/img/otis-redding.jpg
+bild: /assets/img/otis-redding-steg.jpg
 kurztext: Am 10. Dezember 1967 starb Otis Redding mit nur 26 Jahren. Sein größter Hit erschien erst nach seinem Tod.
 date: 2026-12-10
 ---

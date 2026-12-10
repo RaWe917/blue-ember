@@ -7,7 +7,7 @@ vo: 2026-11-27
 artikel_titel: Elektrischer Blues mit Bläsern und Soul
 links:
   - titel: "Don't Be A Stranger bei Continental Record Services"
-    url: https://www.continental.nl
+    url: https://continentalrecordservices.bandcamp.com/album/dont-be-a-stranger
   - titel: Rezension bei RockTimes
     url: https://www.rocktimes.info/kai-strauss-dont-be-a-stranger-digital-review/
   - titel: Rezension bei Concertmonkey (englisch)
