@@ -142,7 +142,9 @@ footer ul a:hover{color:var(--ember)}
 .text a{color:#b8560c}
 .entry{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:clamp(20px,4vw,48px);align-items:start}
 .entry.wide{grid-template-columns:1fr}
-.entry>img{width:100%;height:auto}
+.entry>img,.entry>figure img{width:100%;height:auto;display:block}
+.entry figure.bild{margin:0}
+.entry figure.bild figcaption{font-size:12px;color:#6b6258;margin-top:6px;line-height:1.4}
 .links{list-style:none;padding:0;margin:8px 0 0}
 .links li{margin:6px 0}
 .links a{color:#b8560c;font-weight:600}
@@ -192,7 +194,7 @@ footer ul a:hover{color:var(--ember)}
 .results a:hover{color:var(--ember)}
 .results .none{color:#ffffffb0;padding:8px 0}
 
-@media (max-width:700px){.entry{grid-template-columns:1fr}.entry>img{max-width:360px}}
+@media (max-width:700px){.entry{grid-template-columns:1fr}.entry>img,.entry>figure{max-width:360px}}
 .others .rubrik{display:none}
 /* Archiv */
 .archiv h2{margin:28px 0 8px;font-size:20px}
