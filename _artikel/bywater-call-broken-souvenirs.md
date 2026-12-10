@@ -14,7 +14,7 @@ links:
     url: https://www.bywatercall.com
   - titel: Bywater Call auf England-Tour
     url: /artikel/bywater-call-england-tour/
-bild: /assets/img/bywater-call-broken-souvenirs.jpg
+bild: /assets/img/bywater-call-broken-souvenirs-cover.jpg
 bildnachweis: "Cover: Continental Record Services, mit freundlicher Genehmigung"
 kurztext: >-
   Das vierte Album der kanadischen Band um Sängerin Meghan Parnell, auch auf
