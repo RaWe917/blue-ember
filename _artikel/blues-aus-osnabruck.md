@@ -10,7 +10,8 @@ links:
     url: https://timezone-records.com/pages/jimmy-reiter
   - titel: "Homepage: Jimmy Reiter"
     url: https://www.jimmyreiter.de/de/
-bild: /assets/img/Schallplatte mit Gitarre im Bokeh.png
+bild: /assets/img/jimmy-reiter-caught-up-in-the-blues.jpg
+bildnachweis: "Cover: Timezone Records, mit freundlicher Genehmigung"
 kurztext: |-
   Jimmy Reiter: Caught Up In The Blues (2026) -
   Das vielseitige neue Album des erfahrenen Gitarristen!
