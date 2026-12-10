@@ -9,6 +9,8 @@ links:
   - titel: Chronik der Lomax-Stiftung (Association for Cultural Equity)
     url: https://www.culturalequity.org/alan-lomax/friends/ledbetter/chronology
 bild: /assets/img/lead-belly.jpg
+bild_seitlich: true
+bildnachweis: "Foto: Lead Belly mit Akkordeon, um 1942. Quelle: Wikimedia Commons (gemeinfrei)"
 kurztext: >-
   Hat sich Lead Belly zweimal aus dem Gefängnis gesungen? Heute vor 77 Jahren
   starb er. Was stimmt und was Legende ist, lesen Sie hier.
@@ -24,5 +26,3 @@ Heute vor 77 Jahren, am 6. Dezember 1949, starb Huddie Ledbetter in New York, be
 Auch der Spitzname ist nicht eindeutig geklärt. Vermutlich entstand er im Gefängnis, die Erklärungen reichen von seiner Härte bis zu einer Schrotkugel im Bauch. Er selbst stellte sich meist als Huddie Ledbetter vor.
 
 Ein Jahr nach seinem Tod wurde „Goodnight, Irene“ in der Version der Weavers zum ersten Folk-Song, der in den USA auf Platz eins der Charts kam.
-
-<small>Foto: Lead Belly mit Akkordeon, um 1942. Quelle: Wikimedia Commons (gemeinfrei).</small>
