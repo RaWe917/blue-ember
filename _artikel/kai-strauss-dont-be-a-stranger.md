@@ -19,6 +19,7 @@ links:
   - titel: "Kai Strauss: CD und LP im Shop"
     url: https://www.kaistrauss.com/produkt/cd-kai-strauss-dont-be-a-stranger-2026/
 bild: /assets/img/kai-strauss-dont-be-a-stranger.jpg
+bildnachweis: "Cover: Continental Record Services, mit freundlicher Genehmigung"
 kurztext: >-
   Zehn Songs zwischen elektrischem Blues, Rhythm & Blues und Soul, mit kräftigen
   Bläsern.
