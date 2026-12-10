@@ -6,7 +6,9 @@ artikel_titel: Sandra B. Tooze erzählt das Leben der Chicago-Blues-Legende
 links:
   - titel: Das Buch beim Verlag (Simon & Schuster)
     url: https://www.simonandschuster.com/books/Buddy-Guy/Sandra-B-Tooze/9781635768954
-bild: /assets/img/buddy-guy-buch.jpg
+bild: /assets/img/buddy-guy-tooze-cover.jpg
+bild_seitlich: true
+bildnachweis: "Cover: Sandra B. Tooze / Diversion Books, mit freundlicher Genehmigung"
 kurztext: >-
   Die Blueshistorikerin Sandra B. Tooze hat eine neue Biografie über Buddy Guy
   geschrieben. Das Vorwort stammt von Eric Clapton.

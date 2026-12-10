@@ -41,6 +41,7 @@ content:
       - { name: kurztext, label: "Kurztext (nur Vorschau-Karte)", type: text }
       - { name: date, label: "Datum des Artikels (für die Reihenfolge, wird nicht angezeigt)", type: date, required: true }
       - { name: angeheftet, label: "Oben anheften (z. B. Monatsübersicht der Neuerscheinungen)", type: boolean }
+      - { name: bild_seitlich, label: "Bild klein links neben dem Text zeigen (z. B. Buchcover)", type: boolean }
 
   - name: termine
     label: Termine
