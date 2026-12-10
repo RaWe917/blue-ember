@@ -8,6 +8,8 @@ links:
     url: https://www.bywatercall.com
   - titel: Tourdaten und Tickets (Gigantic)
     url: https://gigantic.com/bywater-call-tickets
+  - titel: "Broken Souvenirs bei Continental Record Services (Versand aus Europa)"
+    url: https://continentalrecordservices.bandcamp.com/album/broken-souvenirs
   - titel: Broken Souvenirs auf CD und Vinyl (Band-Shop)
     url: https://www.bywatercall.store/
   - titel: "Blues Matters: Tour-Ankündigung"

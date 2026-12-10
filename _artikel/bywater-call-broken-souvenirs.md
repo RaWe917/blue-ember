@@ -6,6 +6,8 @@ label: Bywater Call Records
 vo: 2026-07-29
 artikel_titel: Vintage-Soul trifft Bluesrock
 links:
+  - titel: "Broken Souvenirs bei Continental Record Services (Versand aus Europa)"
+    url: https://continentalrecordservices.bandcamp.com/album/broken-souvenirs
   - titel: "Band-Shop: Broken Souvenirs auf CD und Vinyl"
     url: https://www.bywatercall.store/
   - titel: Bywater Call (offizielle Seite)
@@ -13,6 +15,7 @@ links:
   - titel: Bywater Call auf England-Tour
     url: /artikel/bywater-call-england-tour/
 bild: /assets/img/bywater-call-broken-souvenirs.jpg
+bildnachweis: "Cover: Continental Record Services, mit freundlicher Genehmigung"
 kurztext: >-
   Das vierte Album der kanadischen Band um Sängerin Meghan Parnell, auch auf
   rotem Vinyl.
