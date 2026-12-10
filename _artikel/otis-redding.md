@@ -1,5 +1,5 @@
 ---
-rubrik: Anderes
+rubrik: Wissenswertes
 title: "Otis Redding: Der letzte Song"
 artikel_titel: Heute vor 59 Jahren starb der große Soulsänger
 links:
