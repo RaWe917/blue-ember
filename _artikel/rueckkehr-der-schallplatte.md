@@ -1,5 +1,5 @@
 ---
-rubrik: Wissenswertes
+rubrik: Anderes
 title: Musik wieder erleben
 vo: 2026-12-07
 artikel_titel: Was die Schallplatte uns zurückgibt
