@@ -35,6 +35,8 @@
   const frisch = s => { const [y, m, d] = s.split('-').map(Number); return (heute - new Date(y, m - 1, d)) < 14 * 864e5; };
   document.querySelectorAll('.neu-frisch').forEach(n => { n.hidden = !frisch(n.dataset.vo); });
   document.querySelectorAll('[data-wechsel]').forEach(li => { li.hidden = (li.dataset.wechsel === 'neu') !== frisch(li.dataset.vo); });
+  // Vorankündigungen: „DEMNÄCHST“ bis zum Erscheinungstag
+  document.querySelectorAll('.bald').forEach(n => { const [y, m, d] = n.dataset.vo.split('-').map(Number); n.hidden = new Date(y, m - 1, d) <= heute; });
   const ka = $('keinealben');
   if (ka) ka.hidden = !!document.querySelector('[data-wechsel]:not([hidden])');
   const dl = $('dates');
