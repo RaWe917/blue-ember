@@ -6,18 +6,25 @@ title: Termine
 {%- assign liste = site.termine | sort: "datum" -%}
 <div class="wrap page">
   {% include seitenkopf.html seite="termine" %}
-  <ul class="dates" id="dates">
-    {% for t in liste %}{% assign tag = t.datum | date: "%Y-%m-%d" %}{% if tag >= heute %}
+  {%- assign monate = "Januar,Februar,März,April,Mai,Juni,Juli,August,September,Oktober,November,Dezember" | split: "," -%}
+  {%- assign letzter = "" -%}
+  <div id="dates">
+    {% for t in liste %}{% assign tag = t.datum | date: "%Y-%m-%d" %}{% if tag >= heute %}{% assign monat = t.datum | date: "%Y-%m" %}
+    {% if monat != letzter %}{% unless letzter == "" %}</ul></section>{% endunless %}{% assign mi = t.datum | date: "%-m" | minus: 1 %}
+    <section class="monat">
+    <h2 class="monat-kopf">{{ monate[mi] }} {{ t.datum | date: "%Y" }}</h2>
+    <ul class="dates">{% assign letzter = monat %}{% endif %}
     <li class="date" data-tag="{{ tag }}">
       <time datetime="{{ tag }}">{{ t.datum | date: "%d.%m.%Y" }}{% if t.stadt and t.stadt != "" %}<b class="stadt">{{ t.stadt }}</b>{% endif %}{% if t.uhrzeit and t.uhrzeit != "" %}<span>{{ t.uhrzeit }}</span>{% endif %}</time>
       <div>
-        <h2>{{ t.title }}</h2>
+        <h3>{{ t.title }}</h3>
         {% if t.ort and t.ort != "" %}<p>{{ t.ort }}</p>{% endif %}
         {% if t.text and t.text != "" %}<p>{{ t.text }}</p>{% endif %}
         {% if t.link and t.link != "" %}<a class="more" href="{{ t.link }}" rel="noopener">Mehr Infos {% include pfeil.html %}</a>{% endif %}
       </div>
     </li>
     {% endif %}{% endfor %}
-  </ul>
+    {% unless letzter == "" %}</ul></section>{% endunless %}
+  </div>
   <p id="nodates" hidden>Zurzeit keine Termine.</p>
 </div>

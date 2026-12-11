@@ -30,6 +30,7 @@
   const heute = new Date(); heute.setHours(0, 0, 0, 0);
   const dates = document.querySelectorAll('.date[data-tag]');
   dates.forEach(li => { const [y, m, d] = li.dataset.tag.split('-').map(Number); if (new Date(y, m - 1, d) < heute) li.remove(); });
+  document.querySelectorAll('.monat').forEach(m => { if (!m.querySelector('.date')) m.remove(); });
   const dl = $('dates');
   if (dl && !dl.querySelector('.date')) { dl.remove(); $('nodates').hidden = false; }
 
