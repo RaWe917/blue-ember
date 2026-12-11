@@ -11,13 +11,11 @@ links:
 bild: /assets/img/lead-belly.jpg
 bild_seitlich: true
 bildnachweis: "Foto: Lead Belly mit Akkordeon, um 1942. Quelle: Wikimedia Commons (gemeinfrei)"
-kurztext: >-
-  Hat sich Lead Belly zweimal aus dem Gefängnis gesungen? Heute vor 77 Jahren
-  starb er. Was stimmt und was Legende ist, lesen Sie hier.
+kurztext: Hat sich Lead Belly zweimal aus dem Gefängnis gesungen? Was stimmt und was Legende ist, lesen Sie hier.
 date: 2026-12-06
 angeheftet: false
 ---
-Heute vor 77 Jahren, am 6. Dezember 1949, starb Huddie Ledbetter in New York, besser bekannt als Lead Belly. Songs wie „Goodnight, Irene“, „Midnight Special“, „Black Betty“ und „Where Did You Sleep Last Night“ gehen auf ihn zurück. Berühmt ist auch die Geschichte, er habe sich gleich zweimal aus dem Gefängnis gesungen. Doch was davon stimmt?
+„Goodnight, Irene“, „Midnight Special“, „Black Betty“: Diese Songs kennt fast jeder, den Mann, auf den sie zurückgehen, oft nicht. Huddie Ledbetter, genannt Lead Belly, starb am 6. Dezember 1949 in New York. Berühmt ist auch die Geschichte, er habe sich gleich zweimal aus dem Gefängnis gesungen. Doch was davon stimmt?
 
 **Texas, 1925: Hier ist etwas dran.** 1918 wurde Ledbetter in Texas wegen der Tötung eines Verwandten zu sieben bis 30 Jahren verurteilt. In der Gefängnisfarm Sugar Land unterhielt er Wärter und Mitgefangene mit seiner Musik. Gouverneur Pat Neff, der im Wahlkampf versprochen hatte, niemanden zu begnadigen, hörte ihn 1924 und kam danach mehrmals wieder, auch mit Gästen. Ledbetter sang ihm ein Lied, in dem er um seine Freiheit bat. Am 15. Januar 1925, kurz vor dem Ende von Neffs Amtszeit, verkürzte der Gouverneur seine Strafe. Belegt ist allerdings auch: Ledbetter hatte die Mindeststrafe von sieben Jahren da fast verbüßt. Ob allein das Lied den Ausschlag gab, weiß niemand genau.
 

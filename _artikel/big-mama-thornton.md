@@ -1,19 +1,17 @@
 ---
 rubrik: Wissenswertes
 title: "Big Mama Thornton: Eine Stimme, die den Rock 'n' Roll prägte"
-artikel_titel: Heute vor 100 Jahren wurde die erste Stimme von „Hound Dog“ geboren
+artikel_titel: Zum 100. Geburtstag der ersten Stimme von „Hound Dog“
 links:
   - titel: Big Mama Thornton bei Wikipedia (englisch)
     url: https://en.wikipedia.org/wiki/Big_Mama_Thornton
 bild: /assets/img/big-mama-thornton-koffer-sw.jpg
 bild_seitlich: true
-kurztext: >-
-  Heute vor 100 Jahren wurde Big Mama Thornton geboren. Zum Jubiläum gibt es
-  zwei ihrer Alben aus den 1960er Jahren neu auf Vinyl.
+kurztext: Am 11. Dezember 1926 wurde Big Mama Thornton geboren. Zum 100. Geburtstag erscheinen zwei ihrer Alben aus den 1960er Jahren neu auf Vinyl.
 date: 2026-12-11 12:00:00
 angeheftet: false
 ---
-Heute vor 100 Jahren, am 11. Dezember 1926, wurde Willie Mae Thornton in Ariton im US-Bundesstaat Alabama geboren. Ihr Vater war Baptistenprediger, ihre Mutter Sängerin. Nach dem Tod der Mutter 1939 verließ sie die Schule. Mit etwa 14 Jahren kam sie zur Wanderrevue „Hot Harlem Revue“ von Sammy Green. Gesang, Mundharmonika und Schlagzeug brachte sie sich selbst bei.
+Bevor Elvis „Hound Dog“ sang, hatte sie den Song längst zum Hit gemacht: Willie Mae Thornton, geboren am 11. Dezember 1926 in Ariton, Alabama. Ihr Vater war Baptistenprediger, ihre Mutter Sängerin. Nach dem Tod der Mutter 1939 verließ sie die Schule. Mit etwa 14 Jahren kam sie zur Wanderrevue „Hot Harlem Revue“ von Sammy Green. Gesang, Mundharmonika und Schlagzeug brachte sie sich selbst bei.
 
 1952 nahm sie mit der Band von Johnny Otis „Hound Dog“ auf, geschrieben von den jungen Jerry Leiber und Mike Stoller. Die Single erschien 1953 bei Peacock Records und stand sieben Wochen auf Platz eins der amerikanischen R&B-Charts. Nach eigener Aussage bekam Thornton dafür einen einzigen Scheck über 500 Dollar. Drei Jahre später machte Elvis Presley den Song weltberühmt. Ähnlich ging es ihr mit „Ball and Chain“: Den Song hatte sie selbst geschrieben, zum Hit wurde er 1968 mit Janis Joplin.
 

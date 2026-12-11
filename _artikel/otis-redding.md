@@ -1,7 +1,7 @@
 ---
 rubrik: Wissenswertes
 title: "Otis Redding: Der letzte Song"
-artikel_titel: Heute vor 59 Jahren starb der große Soulsänger
+artikel_titel: Ein Lied, dessen Erfolg er nicht mehr erlebte
 links:
   - titel: "Otis Redding bei Wikipedia (englisch)"
     url: https://en.wikipedia.org/wiki/Otis_Redding
