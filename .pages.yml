@@ -74,14 +74,8 @@ content:
     type: file
     path: _data/seiten.yml
     fields:
-      - name: neuerscheinungen
-        label: "Neue Alben (Monatsübersicht, Vorankündigungen, Alben der letzten 2 Wochen)"
-        type: object
-        fields:
-          - { name: titel, label: Überschrift, type: string }
-          - { name: untertitel, label: Unterzeile (leer = keine), type: string }
       - name: alben
-        label: "Alben (Albumvorstellungen, älter als 2 Wochen)"
+        label: "Alben (Menü; Reiter „Neue Alben“ und „Alben“)"
         type: object
         fields:
           - { name: titel, label: Überschrift, type: string }

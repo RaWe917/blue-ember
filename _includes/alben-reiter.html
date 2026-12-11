@@ -1,0 +1,4 @@
+<nav class="reiter" aria-label="Alben">
+  <a href="{{ '/neuerscheinungen/' | relative_url }}"{% if include.aktiv == "neu" %} aria-current="page"{% endif %}>Neue Alben</a>
+  <a href="{{ '/alben/' | relative_url }}"{% if include.aktiv == "alt" %} aria-current="page"{% endif %}>Alben</a>
+</nav>

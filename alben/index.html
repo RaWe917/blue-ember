@@ -5,6 +5,7 @@ title: Alben
 {%- assign liste = site.artikel | where: "rubrik", "Album" | sort: "date" | reverse -%}
 <div class="wrap page">
   {% include seitenkopf.html seite="alben" %}
+  {% include alben-reiter.html aktiv="alt" %}
   <ul class="cards recs" style="margin-top:24px">
     {% for e in liste %}{% include karte-artikel.html e=e wechsel="alt" %}{% endfor %}
   </ul>
