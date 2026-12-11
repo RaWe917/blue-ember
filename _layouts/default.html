@@ -4,7 +4,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{% if page.title and page.url != "/" %}{{ page.title }} – {% endif %}{{ site.title }}</title>
+<title>{% if page.title and page.url != "/" %}{{ page.title }} – {{ site.title }}{% else %}{{ site.title }} – Online-Magazin für Blues{% endif %}</title>
+<meta name="description" content="{% if page.kurztext and page.kurztext != "" %}{{ page.kurztext | strip_newlines | strip_html | escape }}{% else %}Blue Ember – Online-Magazin für Blues: Neuerscheinungen, Empfehlungen und Konzerttermine.{% endif %}">
 <link rel="icon" href="{{ '/favicon.ico' | relative_url }}" sizes="any">
 <link rel="icon" href="{{ '/favicon.svg' | relative_url }}" type="image/svg+xml">
 <link rel="apple-touch-icon" href="{{ '/apple-touch-icon.png' | relative_url }}">

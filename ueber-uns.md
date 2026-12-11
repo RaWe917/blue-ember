@@ -1,7 +1,7 @@
 ---
 title: Über uns
 ---
-Blue Ember ist eine Seite für alle, die den Blues lieben – vom klassischen Blues über Bluesrock und Soul-Blues bis zum Slow-Blues.
+Blue Ember ist ein Online-Magazin für alle, die den Blues lieben – vom klassischen Blues über Bluesrock und Soul-Blues bis zum Slow-Blues.
 
 Wir stellen Neuerscheinungen vor, schreiben kurz gehaltene Rezensionen und erzählen Wissenswertes rund um die Geschichte des Blues. Dazu gibt es Konzerttermine.
 
