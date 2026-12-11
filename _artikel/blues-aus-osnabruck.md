@@ -1,5 +1,5 @@
 ---
-rubrik: Neuerscheinung
+rubrik: Album
 kuenstler: Jimmy Reiter
 title: Caught Up In The Blues
 label: Timezone Records

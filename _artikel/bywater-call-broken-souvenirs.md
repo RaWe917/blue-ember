@@ -1,5 +1,5 @@
 ---
-rubrik: Neuerscheinung
+rubrik: Album
 kuenstler: Bywater Call
 title: Broken Souvenirs
 label: Bywater Call Records

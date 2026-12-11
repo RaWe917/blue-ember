@@ -231,3 +231,9 @@ a.tk-item:hover{text-decoration:underline}
 .rubrik .dt{color:var(--muted);font-weight:500}
 .rubrik .rk+.dt::before{content:"· ";color:var(--muted)}
 .neu{color:#c62828;font-weight:700;letter-spacing:.03em}
+.card[hidden]{display:none}
+.reiter{display:flex;gap:28px;margin:18px 0 0;border-bottom:1px solid #14243a22}
+.reiter a{padding:8px 0;color:var(--muted);font-weight:600;text-decoration:none;border-bottom:3px solid transparent;margin-bottom:-1px}
+.reiter a:hover{color:var(--ink)}
+.reiter a[aria-current]{color:var(--ink);border-bottom-color:var(--ember)}
+.bald{color:#1f5fa8;font-weight:700;letter-spacing:.03em}
