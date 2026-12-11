@@ -1,0 +1,10 @@
+---
+layout: default
+title: Partner
+---
+<div class="wrap page">
+  {% include seitenkopf.html seite="partner" %}
+  {% if site.data.partner.partner.size > 0 %}
+  {% include partnerliste.html %}
+  {% endif %}
+</div>

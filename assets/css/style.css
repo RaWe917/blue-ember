@@ -201,3 +201,12 @@ footer ul a:hover{color:var(--ember)}
 .archiv ul{list-style:none;margin:0;padding:0}
 .archiv li{padding:7px 0;border-bottom:1px solid #0e1b2c1a}
 .archiv .rubrik-klein{font-size:13px;color:var(--ember);font-weight:600;margin-left:6px;white-space:nowrap}
+.partner{list-style:none;margin:16px 0 0;padding:0}
+.partner li{display:flex;gap:20px;align-items:flex-start;padding:18px 0;border-bottom:1px solid #0e1b2c1a}
+.partner .plogo{flex:0 0 160px}
+.partner .plogo img{max-width:160px;max-height:110px;width:auto;height:auto;display:block}
+.partner h3{margin:0 0 6px}
+.partner p{margin:0 0 6px}
+.partner-owl{margin-top:44px}
+@media (max-width:600px){.partner li{flex-direction:column;gap:10px}}
+.partner-owl h2{margin-top:0}

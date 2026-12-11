@@ -104,12 +104,34 @@ content:
         fields:
           - { name: titel, label: Überschrift, type: string }
           - { name: untertitel, label: Unterzeile (leer = keine), type: string }
+      - name: partner
+        label: "Partner"
+        type: object
+        fields:
+          - { name: titel, label: Überschrift, type: string }
+          - { name: untertitel, label: Unterzeile (leer = keine), type: string }
       - name: aktuelles
         label: "Aktuelles (auch Startseite)"
         type: object
         fields:
           - { name: titel, label: Überschrift, type: string }
           - { name: untertitel, label: Unterzeile (leer = keine), type: string }
+
+  - name: partner
+    label: Partner
+    type: file
+    path: _data/partner.yml
+    fields:
+      - name: partner
+        label: "Partner (Link im Seitenfuß erscheint ab dem ersten Eintrag)"
+        type: object
+        list: true
+        fields:
+          - { name: name, label: Name, type: string, required: true }
+          - { name: logo, label: Logo, type: image }
+          - { name: text, label: "Kurzbeschreibung (2–3 Sätze)", type: text }
+          - { name: link, label: "Webseite (https://…)", type: string }
+          - { name: owl, label: "Aus OWL (erscheint zusätzlich auf der Seite Region OWL unter „Partner in OWL“)", type: boolean }
 
   - name: startseite
     label: Startseite

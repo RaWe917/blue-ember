@@ -1,0 +1,14 @@
+{%- comment -%} include.owl = true: nur Partner aus OWL {%- endcomment -%}
+<ul class="partner">
+{%- for p in site.data.partner.partner -%}
+  {%- if include.owl and p.owl != true -%}{%- continue -%}{%- endif %}
+  <li>
+    {% if p.logo and p.logo != "" %}<div class="plogo">{% if p.link and p.link != "" %}<a href="{{ p.link }}" rel="noopener">{% endif %}<img src="{{ p.logo | relative_url }}" alt="Logo {{ p.name }}" loading="lazy">{% if p.link and p.link != "" %}</a>{% endif %}</div>{% endif %}
+    <div class="ptext">
+      <h3>{{ p.name }}</h3>
+      {% if p.text and p.text != "" %}<p>{{ p.text | newline_to_br }}</p>{% endif %}
+      {% if p.link and p.link != "" %}<p><a href="{{ p.link }}" rel="noopener">{{ p.link | remove: "https://" | remove: "http://" | remove: "www." | split: "/" | first }}</a></p>{% endif %}
+    </div>
+  </li>
+{%- endfor %}
+</ul>

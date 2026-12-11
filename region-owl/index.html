@@ -5,4 +5,12 @@ title: Region OWL
 <div class="wrap page">
   {% include seitenkopf.html seite="region_owl" %}
   {% include artikelliste.html rubrik="Region OWL" %}
+  {%- assign owl = site.data.partner.partner | where: "owl", true -%}
+  {% if owl.size > 0 %}
+  <section class="partner-owl">
+    <p class="rubrik">Partner</p>
+    <h2>Partner in OWL</h2>
+    {% include partnerliste.html owl=true %}
+  </section>
+  {% endif %}
 </div>
