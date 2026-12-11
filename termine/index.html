@@ -15,7 +15,7 @@ title: Termine
     <h2 class="monat-kopf">{{ monate[mi] }} {{ t.datum | date: "%Y" }}</h2>
     <ul class="dates">{% assign letzter = monat %}{% endif %}
     <li class="date" data-tag="{{ tag }}">
-      <time datetime="{{ tag }}">{{ t.datum | date: "%d.%m.%Y" }}{% if t.stadt and t.stadt != "" %}<b class="stadt">{{ t.stadt }}</b>{% endif %}{% if t.uhrzeit and t.uhrzeit != "" %}<span>{{ t.uhrzeit }}</span>{% endif %}</time>
+      <time datetime="{{ tag }}">{{ t.datum | date: "%d.%m.%Y" }}{% if t.stadt and t.stadt != "" %}<b class="stadt">{{ t.stadt }}</b>{% if site.data.owl.staedte contains t.stadt %}<small class="owl">OWL</small>{% endif %}{% endif %}{% if t.uhrzeit and t.uhrzeit != "" %}<span>{{ t.uhrzeit }}</span>{% endif %}</time>
       <div>
         <h3>{{ t.title }}</h3>
         {% if t.ort and t.ort != "" %}<p>{{ t.ort }}</p>{% endif %}

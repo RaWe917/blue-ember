@@ -164,6 +164,7 @@ footer ul a:hover{color:var(--ember)}
 .date{display:grid;grid-template-columns:110px minmax(0,1fr);gap:20px;padding:18px 0;border-bottom:1px solid #14243a22}
 .date time{font-weight:700;color:var(--ink);line-height:1.2}
 .date time .stadt{display:block;color:var(--ember);font-weight:700;margin-top:4px}
+.date time .owl{display:block;color:#1f5fa8;font-weight:600;font-size:13px;margin-top:2px}
 .date time span{display:block;font-weight:500;font-size:14px;color:var(--muted);margin-top:4px}
 .date h2,.date h3{margin:0;font-size:19px}
 .monat-kopf{font:700 22px/1.2 "Fira Sans",sans-serif;color:var(--ink);margin:34px 0 0;padding-bottom:6px;border-bottom:2px solid var(--ember);max-width:820px}

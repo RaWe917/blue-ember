@@ -1,0 +1,82 @@
+# Städte und Gemeinden in Ostwestfalen-Lippe (Regierungsbezirk Detmold).
+# Termine in diesen Orten bekommen in der Terminliste den Hinweis „OWL“.
+staedte:
+  # Bielefeld
+  - Bielefeld
+  # Kreis Gütersloh
+  - Borgholzhausen
+  - Gütersloh
+  - Halle (Westf.)
+  - Halle
+  - Harsewinkel
+  - Herzebrock-Clarholz
+  - Langenberg
+  - Rheda-Wiedenbrück
+  - Rietberg
+  - Schloß Holte-Stukenbrock
+  - Steinhagen
+  - Verl
+  - Versmold
+  - Werther (Westf.)
+  - Werther
+  # Kreis Herford
+  - Bünde
+  - Enger
+  - Herford
+  - Hiddenhausen
+  - Kirchlengern
+  - Löhne
+  - Rödinghausen
+  - Spenge
+  - Vlotho
+  # Kreis Höxter
+  - Bad Driburg
+  - Beverungen
+  - Borgentreich
+  - Brakel
+  - Höxter
+  - Marienmünster
+  - Nieheim
+  - Steinheim
+  - Warburg
+  - Willebadessen
+  # Kreis Lippe
+  - Augustdorf
+  - Bad Salzuflen
+  - Barntrup
+  - Blomberg
+  - Detmold
+  - Dörentrup
+  - Extertal
+  - Horn-Bad Meinberg
+  - Kalletal
+  - Lage
+  - Lemgo
+  - Leopoldshöhe
+  - Lügde
+  - Oerlinghausen
+  - Schieder-Schwalenberg
+  - Schlangen
+  # Kreis Minden-Lübbecke
+  - Bad Oeynhausen
+  - Espelkamp
+  - Hille
+  - Hüllhorst
+  - Lübbecke
+  - Minden
+  - Petershagen
+  - Porta Westfalica
+  - Preußisch Oldendorf
+  - Rahden
+  - Stemwede
+  # Kreis Paderborn
+  - Altenbeken
+  - Bad Lippspringe
+  - Bad Wünnenberg
+  - Borchen
+  - Büren
+  - Delbrück
+  - Hövelhof
+  - Lichtenau
+  - Paderborn
+  - Salzkotten
