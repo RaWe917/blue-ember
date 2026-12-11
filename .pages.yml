@@ -93,7 +93,7 @@ content:
           - { name: titel, label: Überschrift, type: string }
           - { name: untertitel, label: Unterzeile (leer = keine), type: string }
       - name: anderes
-        label: "Anderes (auch Startseite)"
+        label: "Über den Blues hinaus (Rubrik Anderes, auch Startseite)"
         type: object
         fields:
           - { name: titel, label: Überschrift, type: string }
