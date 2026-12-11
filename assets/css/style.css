@@ -226,3 +226,4 @@ a.tk-item:hover{text-decoration:underline}
 @media (max-width:600px){.ticker:not(.laeuft){flex-direction:column;align-items:flex-start;gap:6px}.ticker:not(.laeuft) .tk-inner{flex-direction:column;gap:4px}.ticker:not(.laeuft) .tk-item{white-space:normal}.ticker:not(.laeuft) .tk-item+.tk-item::before{content:none}}
 .rubrik .dt{color:var(--muted);font-weight:500}
 .rubrik .rk+.dt::before{content:"· ";color:var(--muted)}
+.neu{color:#c62828;font-weight:700;letter-spacing:.03em}
