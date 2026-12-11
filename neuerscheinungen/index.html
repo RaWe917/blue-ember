@@ -1,8 +1,16 @@
 ---
 layout: default
-title: Neuerscheinungen
+title: Neue Alben
 ---
+{%- assign liste = site.artikel | where: "rubrik", "Neuerscheinung" -%}
+{%- assign oben = liste | where: "angeheftet", true | sort: "date" | reverse -%}
+{%- assign rest = liste | where_exp: "a", "a.angeheftet != true" -%}
+{%- assign alben = site.artikel | where: "rubrik", "Album" -%}
+{%- assign rest = rest | concat: alben | sort: "date" | reverse -%}
 <div class="wrap page">
   {% include seitenkopf.html seite="neuerscheinungen" %}
-  {% include artikelliste.html rubrik="Neuerscheinung" %}
+  <ul class="cards recs" style="margin-top:24px">
+    {% for e in oben %}{% include karte-artikel.html e=e %}{% endfor %}
+    {% for e in rest %}{% if e.rubrik == "Album" %}{% include karte-artikel.html e=e wechsel="neu" %}{% else %}{% include karte-artikel.html e=e %}{% endif %}{% endfor %}
+  </ul>
 </div>

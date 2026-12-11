@@ -231,3 +231,4 @@ a.tk-item:hover{text-decoration:underline}
 .rubrik .dt{color:var(--muted);font-weight:500}
 .rubrik .rk+.dt::before{content:"· ";color:var(--muted)}
 .neu{color:#c62828;font-weight:700;letter-spacing:.03em}
+.card[hidden]{display:none}

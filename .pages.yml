@@ -19,7 +19,7 @@ content:
         type: select
         required: true
         options:
-          values: [Neuerscheinung, Rezension, Wissenswertes, Anderes, Region OWL]
+          values: [Neuerscheinung, Album, Wissenswertes, Anderes, Region OWL]
       - { name: kuenstler, label: "Interpret (nur bei Alben, steht kursiv über dem Titel)", type: string }
       - { name: title, label: "Titel (Albumtitel bzw. Überschrift, steht groß)", type: string, required: true }
       - { name: label, label: "Label / Plattenfirma (nur bei Alben)", type: string }
@@ -75,7 +75,13 @@ content:
     path: _data/seiten.yml
     fields:
       - name: neuerscheinungen
-        label: "Neuerscheinungen (Menü „Neuheiten“)"
+        label: "Neue Alben (Monatsübersicht, Vorankündigungen, Alben der letzten 2 Wochen)"
+        type: object
+        fields:
+          - { name: titel, label: Überschrift, type: string }
+          - { name: untertitel, label: Unterzeile (leer = keine), type: string }
+      - name: alben
+        label: "Alben (Albumvorstellungen, älter als 2 Wochen)"
         type: object
         fields:
           - { name: titel, label: Überschrift, type: string }

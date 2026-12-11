@@ -31,6 +31,12 @@
   const dates = document.querySelectorAll('.date[data-tag]');
   dates.forEach(li => { const [y, m, d] = li.dataset.tag.split('-').map(Number); if (new Date(y, m - 1, d) < heute) li.remove(); });
   document.querySelectorAll('.monat').forEach(m => { if (!m.querySelector('.date')) m.remove(); });
+  // Albumvorstellungen: 14 Tage ab Erscheinen unter „Neue Alben“ (mit rotem NEU), danach unter „Alben“
+  const frisch = s => { const [y, m, d] = s.split('-').map(Number); return (heute - new Date(y, m - 1, d)) < 14 * 864e5; };
+  document.querySelectorAll('.neu-frisch').forEach(n => { n.hidden = !frisch(n.dataset.vo); });
+  document.querySelectorAll('[data-wechsel]').forEach(li => { li.hidden = (li.dataset.wechsel === 'neu') !== frisch(li.dataset.vo); });
+  const ka = $('keinealben');
+  if (ka) ka.hidden = !!document.querySelector('[data-wechsel]:not([hidden])');
   const dl = $('dates');
   if (dl && !dl.querySelector('.date')) { dl.remove(); $('nodates').hidden = false; }
 

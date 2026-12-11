@@ -1,5 +1,5 @@
 ---
-rubrik: Neuerscheinung
+rubrik: Album
 kuenstler: Kai Strauss
 title: Don't Be A Stranger
 label: Continental Record Services

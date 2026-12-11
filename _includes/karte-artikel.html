@@ -1,8 +1,9 @@
 {%- assign e = include.e -%}
 {%- assign album = false -%}{%- if e.kuenstler and e.kuenstler != "" -%}{%- assign album = true -%}{%- endif -%}
-<li class="card">
+{%- assign versteckt = false -%}{%- if include.wechsel -%}{%- assign alter = site.time | date: "%s" | plus: 0 -%}{%- assign vos = e.vo | date: "%s" | plus: 0 -%}{%- assign alter = alter | minus: vos -%}{%- if include.wechsel == "neu" and alter >= 1209600 -%}{%- assign versteckt = true -%}{%- elsif include.wechsel == "alt" and alter < 1209600 -%}{%- assign versteckt = true -%}{%- endif -%}{%- endif -%}
+<li class="card"{% if include.wechsel %} data-wechsel="{{ include.wechsel }}" data-vo="{{ e.vo | date: '%Y-%m-%d' }}"{% if versteckt %} hidden{% endif %}{% endif %}>
   <a href="{{ e.url | relative_url }}"><img src="{{ e.bild | relative_url }}" alt="{% if album %}Cover: {{ e.kuenstler | escape }} – {{ e.title | escape }}{% endif %}" loading="lazy" width="342" height="342"></a>
-  <p class="rubrik">{% if e.rubrik %}<span class="rk">{% if e.rubrik == "Anderes" %}{{ site.data.seiten.anderes.titel }}{% else %}{{ e.rubrik }}{% endif %}</span> {% endif %}<time class="dt" datetime="{{ e.date | date: '%Y-%m-%d' }}">{{ e.date | date: "%d.%m.%Y" }}</time></p>
+  <p class="rubrik">{% if e.rubrik == "Album" and e.vo %}<span class="neu neu-frisch" data-vo="{{ e.vo | date: '%Y-%m-%d' }}" hidden>NEU</span> {% endif %}{% if e.rubrik %}<span class="rk">{% if e.rubrik == "Anderes" %}{{ site.data.seiten.anderes.titel }}{% else %}{{ e.rubrik }}{% endif %}</span> {% endif %}<time class="dt" datetime="{{ e.date | date: '%Y-%m-%d' }}">{{ e.date | date: "%d.%m.%Y" }}</time></p>
   {% if album %}
   <h3>{{ e.kuenstler }}</h3>
   <p class="album">{{ e.title }}</p>
