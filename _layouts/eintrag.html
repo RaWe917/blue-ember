@@ -8,7 +8,7 @@ layout: default
   <article class="entry{% unless seitlich and page.bild %} wide{% endunless %}">
     {% if seitlich and page.bild %}<figure class="bild"><img src="{{ page.bild | relative_url }}" alt="{% if album %}Cover: {{ page.kuenstler | escape }} – {{ page.title | escape }}{% endif %}">{% if page.bildnachweis and page.bildnachweis != "" %}<figcaption>{{ page.bildnachweis }}</figcaption>{% endif %}</figure>{% endif %}
     <div class="text">
-      {% if page.rubrik %}<p class="rubrik">{% if page.rubrik == "Anderes" %}{{ site.data.seiten.anderes.titel }}{% else %}{{ page.rubrik }}{% endif %}</p>{% endif %}
+      <p class="rubrik">{% if page.rubrik %}<span class="rk">{% if page.rubrik == "Anderes" %}{{ site.data.seiten.anderes.titel }}{% else %}{{ page.rubrik }}{% endif %}</span> {% endif %}<time class="dt" datetime="{{ page.date | date: '%Y-%m-%d' }}">{{ page.date | date: "%d.%m.%Y" }}</time></p>
       {% if album %}
         <p class="dachzeile">{{ page.kuenstler }}</p>
         <h1>{{ page.title }}</h1>

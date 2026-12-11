@@ -10,7 +10,7 @@ bild_seitlich: true
 kurztext: >-
   Heute vor 100 Jahren wurde Big Mama Thornton geboren. Zum Jubiläum gibt es
   zwei ihrer Alben aus den 1960er Jahren neu auf Vinyl.
-date: 2026-12-11
+date: 2026-12-11 12:00:00
 angeheftet: false
 ---
 Heute vor 100 Jahren, am 11. Dezember 1926, wurde Willie Mae Thornton in Ariton im US-Bundesstaat Alabama geboren. Ihr Vater war Baptistenprediger, ihre Mutter Sängerin. Nach dem Tod der Mutter 1939 verließ sie die Schule. Mit etwa 14 Jahren kam sie zur Wanderrevue „Hot Harlem Revue“ von Sammy Green. Gesang, Mundharmonika und Schlagzeug brachte sie sich selbst bei.

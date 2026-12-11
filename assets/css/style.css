@@ -195,7 +195,7 @@ footer ul a:hover{color:var(--ember)}
 .results .none{color:#ffffffb0;padding:8px 0}
 
 @media (max-width:700px){.entry{grid-template-columns:1fr}.entry>img,.entry>figure{max-width:360px}}
-.others .rubrik{display:none}
+.others .rubrik .rk{display:none}
 /* Archiv */
 .archiv h2{margin:28px 0 8px;font-size:20px}
 .archiv ul{list-style:none;margin:0;padding:0}
@@ -224,3 +224,5 @@ a.tk-item:hover{text-decoration:underline}
 @keyframes tk-lauf{from{transform:translateX(0)}to{transform:translateX(-100%)}}
 @media (prefers-reduced-motion:reduce){.ticker .tk-inner{animation:none!important}}
 @media (max-width:600px){.ticker:not(.laeuft){flex-direction:column;align-items:flex-start;gap:6px}.ticker:not(.laeuft) .tk-inner{flex-direction:column;gap:4px}.ticker:not(.laeuft) .tk-item{white-space:normal}.ticker:not(.laeuft) .tk-item+.tk-item::before{content:none}}
+.rubrik .dt{color:var(--muted);font-weight:500}
+.rubrik .rk+.dt::before{content:"· ";color:var(--muted)}

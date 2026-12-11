@@ -13,7 +13,7 @@ links:
 bild: /assets/img/bad-temper-joe-acoustic-blues-guitar-revue-2.jpg
 bildnachweis: "Cover: Timezone Records, mit freundlicher Genehmigung"
 kurztext: "Vorankündigung: Am 18. Dezember erscheint das neue Album des gebürtigen Bielefelders, diesmal nur mit eigenen Songs."
-date: 2026-12-11
+date: 2026-12-11 16:00:00
 ---
 Am 18. Dezember erscheint bei Timezone Records das neue Album von Bad Temper Joe. Der in Bielefeld geborene Gitarrist und Sänger setzt damit seine „Acoustic Blues Guitar Revue“ fort. Während der erste Teil traditionelle Blues-Stücke versammelte, enthält Vol. II ausschließlich eigene Songs.
 

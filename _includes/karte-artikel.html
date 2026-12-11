@@ -2,7 +2,7 @@
 {%- assign album = false -%}{%- if e.kuenstler and e.kuenstler != "" -%}{%- assign album = true -%}{%- endif -%}
 <li class="card">
   <a href="{{ e.url | relative_url }}"><img src="{{ e.bild | relative_url }}" alt="{% if album %}Cover: {{ e.kuenstler | escape }} – {{ e.title | escape }}{% endif %}" loading="lazy" width="342" height="342"></a>
-  {% if e.rubrik %}<p class="rubrik">{% if e.rubrik == "Anderes" %}{{ site.data.seiten.anderes.titel }}{% else %}{{ e.rubrik }}{% endif %}</p>{% endif %}
+  <p class="rubrik">{% if e.rubrik %}<span class="rk">{% if e.rubrik == "Anderes" %}{{ site.data.seiten.anderes.titel }}{% else %}{{ e.rubrik }}{% endif %}</span> {% endif %}<time class="dt" datetime="{{ e.date | date: '%Y-%m-%d' }}">{{ e.date | date: "%d.%m.%Y" }}</time></p>
   {% if album %}
   <h3>{{ e.kuenstler }}</h3>
   <p class="album">{{ e.title }}</p>

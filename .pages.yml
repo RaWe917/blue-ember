@@ -39,7 +39,7 @@ content:
       - { name: bild, label: "Bild / Cover (Vorschau-Karte; bei Alben auch links neben dem Artikel)", type: image }
       - { name: bildnachweis, label: "Bildnachweis (optional, erscheint klein unter dem Bild, z. B. Cover: Timezone Records, mit freundlicher Genehmigung)", type: string }
       - { name: kurztext, label: "Kurztext (nur Vorschau-Karte)", type: text }
-      - { name: date, label: "Datum des Artikels (für die Reihenfolge, wird nicht angezeigt)", type: date, required: true }
+      - { name: date, label: "Datum des Artikels (wird angezeigt und bestimmt die Reihenfolge)", type: date, required: true }
       - { name: angeheftet, label: "Oben anheften (z. B. Monatsübersicht der Neuerscheinungen)", type: boolean }
       - { name: bild_seitlich, label: "Bild klein links neben dem Text zeigen (z. B. Buchcover)", type: boolean }
 
