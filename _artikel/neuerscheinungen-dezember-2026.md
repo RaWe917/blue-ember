@@ -9,8 +9,18 @@ angeheftet: true
 ---
 Unsere Auswahl aktueller Veröffentlichungen aus Blues, Bluesrock, Soul-Blues und Slow-Blues. Die Liste wird jeden Freitag ergänzt.
 
+### Aktuelle Neuerscheinungen
+
 - **Jimmy Reiter – Caught Up In The Blues** (Timezone Records, VÖ 04.12.2026) – [zur Kurzrezension](/artikel/blues-aus-osnabruck/)
+
+### Diese Woche neu (Stand: 11.12.2026)
+
 - **The Animals – Boom Boom: The Ultimate Animals 1963–1966** (VÖ 04.12.2026) – Neuauflage (Aufnahmen 1963–1966): Box mit 8 CDs und DVD, remasterte Studio-, BBC- und Archivaufnahmen
 - **Big Mama Thornton – In Europe / With Muddy Waters' Blues Band** (Arhoolie/Smithsonian Folkways, VÖ 04.12.2026) – Neuauflage auf Vinyl (Originale 1965 und 1966) – [zum Bericht](/artikel/big-mama-thornton/)
 - **Alastair Greene – Trouble at Your Door (Deluxe Remaster)** (VÖ 09.12.2026) – Neuauflage (Original 2014)
 - **B.B. King & Eric Clapton – Riding with the King** (Mobile Fidelity, VÖ 11.12.2026) – Neuauflage auf Vinyl (Original 2000)
+
+### Vorankündigungen
+
+- **Bad Temper Joe – The Acoustic Blues Guitar Revue Vol. II (Original Songs of Bad Temper Joe)** (Timezone Records, VÖ 18.12.2026) – [zur Vorankündigung](/artikel/bad-temper-joe-acoustic-blues-guitar-revue-2/)
+- **Benny Turner – My Brother's Blues: From Texas to Chicago** (Nola Blue Records, VÖ 15.01.2027) – erweiterte, neu abgemischte Neuauflage (Original 2017)
