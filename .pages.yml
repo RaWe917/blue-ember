@@ -157,6 +157,15 @@ content:
           - { name: untertitel, label: Untertitel, type: string }
           - { name: bild, label: Bild, type: image }
           - { name: link, label: Link, type: string }
+      - { name: laufband_bewegt, label: "Laufband bewegt (aus = stehende Zeile)", type: boolean }
+      - name: laufband
+        label: "Laufband über „Aktuelles“ (Konzerte von heute kommen automatisch dazu; leer und ohne Konzert = kein Band)"
+        type: object
+        list: true
+        fields:
+          - { name: text, label: "Meldung (z. B. Vorankündigung: …)", type: string }
+          - { name: link, label: "Link (optional, z. B. /artikel/…)", type: string }
+          - { name: bis, label: "Anzeigen bis einschließlich", type: date }
       - { name: facebook, label: Facebook-Adresse (leer = kein Symbol), type: string }
       - { name: instagram, label: Instagram-Adresse (leer = kein Symbol), type: string }
       - { name: youtube, label: YouTube-Kanal (leer = kein Symbol), type: string }
