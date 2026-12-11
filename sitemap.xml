@@ -1,0 +1,13 @@
+---
+layout: null
+permalink: /sitemap.xml
+---
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+{%- for p in site.pages -%}{%- if p.url contains ".xml" or p.url contains ".json" or p.url contains ".txt" or p.url contains "404" or p.sitemap == false or p.url == "/partner/" and site.data.partner.partner.size == 0 -%}{%- continue -%}{%- endif %}
+  <url><loc>{{ p.url | absolute_url }}</loc></url>
+{%- endfor -%}
+{%- for a in site.artikel %}
+  <url><loc>{{ a.url | absolute_url }}</loc><lastmod>{{ a.date | date_to_xmlschema }}</lastmod></url>
+{%- endfor %}
+</urlset>
