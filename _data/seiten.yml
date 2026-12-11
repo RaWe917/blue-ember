@@ -11,8 +11,7 @@ anderes:
   untertitel: Interessante Einblicke, besondere Platten und mehr.
 region_owl:
   titel: Region OWL
-aktuelles:
-  titel: Aktuelles
 partner:
   titel: Partner
-  untertitel: ""
+aktuelles:
+  titel: Neueste Beiträge
