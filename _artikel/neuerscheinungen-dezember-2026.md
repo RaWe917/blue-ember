@@ -14,4 +14,3 @@ Unsere Auswahl aktueller Veröffentlichungen aus Blues, Bluesrock, Soul-Blues un
 - **Big Mama Thornton – In Europe / With Muddy Waters' Blues Band** (Arhoolie/Smithsonian Folkways, VÖ 04.12.2026) – Neuauflage auf Vinyl (Originale 1965 und 1966)
 - **Alastair Greene – Trouble at Your Door (Deluxe Remaster)** (VÖ 09.12.2026) – Neuauflage (Original 2014)
 - **B.B. King & Eric Clapton – Riding with the King** (Mobile Fidelity, VÖ 11.12.2026) – Neuauflage auf Vinyl (Original 2000)
-- **Benny Turner – My Brother's Blues: From Texas to Chicago** (LP, VÖ 28.12.2026) – erweiterte, neu abgemischte Neuauflage (Original 2017)
