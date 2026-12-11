@@ -210,3 +210,17 @@ footer ul a:hover{color:var(--ember)}
 .partner-owl{margin-top:44px}
 @media (max-width:600px){.partner li{flex-direction:column;gap:10px}}
 .partner-owl h2{margin-top:0}
+.ticker{display:flex;align-items:center;gap:14px;margin:30px 0 -14px;padding:9px 14px;background:var(--navy);color:#fff;border-radius:8px;font-size:15px;overflow:hidden}
+.ticker[hidden]{display:none}
+.tk-label{flex:0 0 auto;font-weight:700;color:var(--ember);text-transform:uppercase;letter-spacing:.06em;font-size:13px}
+.tk-track{flex:1;display:flex;overflow:hidden;min-width:0}
+.tk-inner{display:flex;flex-wrap:wrap;gap:4px 0}
+.tk-item{color:#fff;text-decoration:none;white-space:nowrap}
+.tk-item+.tk-item::before{content:"·";color:var(--ember);margin:0 12px;font-weight:700}
+a.tk-item:hover{text-decoration:underline}
+.ticker.laeuft .tk-inner{flex-wrap:nowrap;flex:0 0 auto;padding-right:40px;animation:tk-lauf var(--dauer,30s) linear infinite}
+.ticker.laeuft .tk-inner+.tk-inner .tk-item:first-child::before{content:none}
+.ticker.laeuft:hover .tk-inner{animation-play-state:paused}
+@keyframes tk-lauf{from{transform:translateX(0)}to{transform:translateX(-100%)}}
+@media (prefers-reduced-motion:reduce){.ticker .tk-inner{animation:none!important}}
+@media (max-width:600px){.ticker:not(.laeuft){flex-direction:column;align-items:flex-start;gap:6px}.ticker:not(.laeuft) .tk-inner{flex-direction:column;gap:4px}.ticker:not(.laeuft) .tk-item{white-space:normal}.ticker:not(.laeuft) .tk-item+.tk-item::before{content:none}}

@@ -69,6 +69,32 @@
     } else tk.remove();
   }
 
+  // Laufband: Konzerte von heute und Meldungen bis zum Ablaufdatum zeigen
+  const tick = $('ticker');
+  if (tick) {
+    const iso = d => d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
+    const h = iso(heute);
+    const items = [...tick.querySelectorAll('.tk-item')];
+    items.forEach(el => {
+      if (el.dataset.heute) el.hidden = el.dataset.heute !== h;
+      else if (el.dataset.bis && el.dataset.bis < h) el.remove();
+    });
+    const sicht = items.filter(el => el.isConnected && !el.hidden);
+    items.forEach(el => { if (el.isConnected && el.hidden) el.remove(); });
+    if (sicht.length) {
+      tick.hidden = false;
+      const inner = tick.querySelector('.tk-inner');
+      if (tick.classList.contains('bewegt') && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        const kopie = inner.cloneNode(true); kopie.setAttribute('aria-hidden', 'true');
+        kopie.querySelectorAll('a').forEach(a => a.tabIndex = -1);
+        inner.parentNode.appendChild(kopie);
+        const dauer = Math.max(20, inner.scrollWidth / 40);
+        tick.style.setProperty('--dauer', dauer + 's');
+        tick.classList.add('laeuft');
+      }
+    }
+  }
+
   // YouTube-Zwei-Klick: Video wird erst nach Klick von youtube-nocookie.com geladen
   const ytId = v => {
     const m = String(v).match(/(?:v=|youtu\.be\/|embed\/|shorts\/)([\w-]{11})/);

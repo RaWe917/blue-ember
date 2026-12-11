@@ -20,3 +20,8 @@ kacheln:
     untertitel: Wissenswertes
     bild: /assets/img/blues-gitarre.jpg
     link: /wissenswertes/
+laufband_bewegt: true
+laufband:
+  - text: "Vorankündigung: Bad Temper Joe – neues Album am 18.12."
+    link: /artikel/bad-temper-joe-acoustic-blues-guitar-revue-2/
+    bis: 2026-12-18
