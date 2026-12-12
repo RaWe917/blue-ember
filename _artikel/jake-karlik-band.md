@@ -32,7 +32,7 @@ Die acht Eigenkompositionen der gut 35 Minuten langen Platte begeistern durchgeh
 Bei Americana Highways vermisst man noch jenen einen Song, der eine Band unverwechselbar macht – ihr „Ramblin’ Man“ oder „Free Bird“. Unserer Meinung nach ist das bei einem Debüt kein Makel: Auch die Allman Brothers haben dafür mehrere Alben gebraucht. Wir freuen uns jedenfalls schon jetzt auf die nächste Veröffentlichung.
 
 **Unsere Hörempfehlung:**  
-„The Mountain“ – der kraftvolle Opener begeistert sofort, weckt Neugier und lädt dazu ein, sich auf die musikalische Reise der Band einzulassen.
+„The Mountain“ – der kraftvolle Opener begeistert sofort, weckt Interesse und lädt dazu ein, sich auf die musikalische Reise der Band einzulassen.
 
 **Fazit:** Ein starkes Debüt mit einer musikalischen Vielfalt, die uns absolut überzeugt hat. Die LP wird einen Platz in unserem Plattenschrank finden.
 
