@@ -29,7 +29,7 @@ In dieser offenen Rubrik ist Platz für Gedanken, Geschichten und Entdeckungen a
 
 ## Schreiben Sie uns
 
-Sie sind Musikerin oder Musiker und möchten Ihre Band oder Ihr neues Album vorstellen? Sie haben einen Tipp, eine Frage, eine Anregung oder Kritik? Oder Sie möchten einfach Ihre Begeisterung für den Blues mit uns teilen? Ganz gleich, worum es geht: Schreiben Sie uns an [info@blue-ember.de](mailto:info@blue-ember.de). Wir sind gespannt, von Ihnen zu hören.
+Sie sind Musikerin oder Musiker und möchten Ihre Band oder Ihr neues Album vorstellen? Gerade kleinere und regionale Bands ermuntern wir ausdrücklich, sich bei uns zu melden. Schicken Sie uns gern Links zu Videos, Hörproben oder Ihrer Webseite. Sie haben einen Tipp, eine Frage, eine Anregung oder Kritik? Oder Sie möchten einfach Ihre Begeisterung für den Blues mit uns teilen? Ganz gleich, worum es geht: Schreiben Sie uns an [info@blue-ember.de](mailto:info@blue-ember.de). Wir sind gespannt, von Ihnen zu hören.
 
 ---
 
