@@ -3,7 +3,7 @@ rubrik: Album
 kuenstler: B.B. King & Eric Clapton
 title: Riding with the King
 label: Mobile Fidelity Sound Lab (Neuauflage)
-vo: 2000-06-12
+vo: 2027-01-22
 artikel_titel: "Neuauflage: Das Gipfeltreffen von 2000 auf Vinyl"
 links:
   - titel: Riding with the King bei Wikipedia (englisch, mit Kritikenübersicht)
