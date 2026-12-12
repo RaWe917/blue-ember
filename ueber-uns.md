@@ -27,4 +27,4 @@ Schicken Sie uns dafür am besten Ort, Datum und Uhrzeit der Veranstaltung und, 
 
 ## Über den Blues hinaus
 
-In dieser offenen Rubrik ist Platz für Gedanken, Geschichten und Entdeckungen aus der Welt der Musik. Unser Schwerpunkt bleibt der Blues. Aber manchmal lohnt sich auch ein Blick über ihn hinaus.
+In dieser offenen Rubrik ist Platz für Gedanken, Geschichten und Entdeckungen aus der Welt der Musik.
