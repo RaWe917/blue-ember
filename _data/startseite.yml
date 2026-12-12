@@ -8,8 +8,8 @@ hero:
   button: Zu den Neuheiten
   button_link: /neuerscheinungen/
 kacheln:
-  - titel: Neu
-    untertitel: Neue Alben
+  - titel: Alben
+    untertitel: Neuheiten, Klassiker, Entdeckungen
     bild: /assets/img/neu-plattenkiste.jpg
     link: /neuerscheinungen/
   - titel: Termine
