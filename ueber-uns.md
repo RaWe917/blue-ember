@@ -27,6 +27,10 @@ Schicken Sie uns dafür am besten Ort, Datum und Uhrzeit der Veranstaltung und, 
 
 In dieser offenen Rubrik ist Platz für Gedanken, Geschichten und Entdeckungen aus der Welt der Musik.
 
+## Schreiben Sie uns
+
+Sie sind Musikerin oder Musiker und möchten Ihre Band oder Ihr neues Album vorstellen? Sie haben einen Tipp, eine Frage, eine Anregung oder Kritik? Oder Sie möchten einfach Ihre Begeisterung für den Blues mit uns teilen? Ganz gleich, worum es geht: Schreiben Sie uns an [info@blue-ember.de](mailto:info@blue-ember.de). Wir sind gespannt, von Ihnen zu hören.
+
 ---
 
 Ihr Blue-Ember-Team
