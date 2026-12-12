@@ -98,7 +98,8 @@ content:
         type: object
         fields:
           - { name: titel, label: Überschrift, type: string }
-          - { name: untertitel, label: Unterzeile (leer = keine), type: string }
+          - { name: untertitel, label: "Unterzeile (am PC; leer = keine)", type: string }
+          - { name: untertitel_handy, label: "Unterzeile Startseite am Handy (leer = keine)", type: string }
       - name: region_owl
         label: "Region OWL"
         type: object

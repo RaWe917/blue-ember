@@ -70,7 +70,8 @@ title: Startseite
       <h2>{{ site.data.seiten.anderes.titel }}</h2><span class="line"></span>
       <a href="{{ '/anderes/' | relative_url }}">Mehr entdecken {% include pfeil.html %}</a>
     </div>
-    {% if site.data.seiten.anderes.untertitel != "" %}<p class="lead">{{ site.data.seiten.anderes.untertitel }}</p>{% endif %}
+    {% if site.data.seiten.anderes.untertitel != "" %}<p class="lead nur-pc">{{ site.data.seiten.anderes.untertitel }}</p>{% endif %}
+    {% if site.data.seiten.anderes.untertitel_handy and site.data.seiten.anderes.untertitel_handy != "" %}<p class="lead nur-handy">{{ site.data.seiten.anderes.untertitel_handy }}</p>{% endif %}
     <ul class="cards others">
       {% assign liste = site.artikel | where: "rubrik", "Anderes" | sort: "date" | reverse %}
       {% for e in liste limit: 3 %}{% include karte-artikel.html e=e %}{% endfor %}
