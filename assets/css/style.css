@@ -118,7 +118,13 @@ footer ul a:hover{color:var(--ember)}
 @media (max-width:640px){
   .top .wrap{min-height:66px}
   .top .logo{border-right:0;padding-right:0}
-  .tiles{grid-template-columns:1fr}
+  /* Kacheln klein nebeneinander, nur Überschrift */
+  .tiles{grid-template-columns:repeat(3,1fr);gap:8px;padding:16px 0 4px}
+  .tile img{aspect-ratio:1/1}
+  .tile span{bottom:10%}
+  .tile strong{font-size:17px}
+  .tile strong::after{width:30px;height:2px;margin:5px auto 0}
+  .tile em{display:none}
   .recs{grid-template-columns:repeat(2,1fr)}
   .head{flex-wrap:wrap;gap:6px 14px}
   .head .line{display:none}
