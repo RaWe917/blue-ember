@@ -248,3 +248,11 @@ a.tk-item:hover{text-decoration:underline}
 .ohne-rubrik .rubrik .rk{display:none}
 .ohne-rubrik .rubrik .rk+.dt::before{content:none}
 .rubrik .neu:not([hidden]) ~ .dt::before,.rubrik .bald:not([hidden]) ~ .dt::before{content:"· "}
+
+/* Angeheftete Karte (Monatsübersicht) */
+.rubrik .pin{color:var(--navy);display:inline-flex;align-items:center;gap:4px}
+.rubrik .pin ~ .rk{display:none}
+.rubrik .pin ~ .dt::before{content:"· "}
+.ohne-rubrik .rubrik .pin ~ .dt::before{content:"· "}
+.card.angeheftet{background:var(--sand);border-bottom:3px solid var(--ember);padding-bottom:14px}
+.card.angeheftet>*:not(:first-child){margin-left:12px;margin-right:12px}
