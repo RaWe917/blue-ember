@@ -243,3 +243,8 @@ a.tk-item:hover{text-decoration:underline}
 .reiter a:hover{color:var(--ink)}
 .reiter a[aria-current]{color:var(--ink);border-bottom-color:var(--ember)}
 .bald{color:#1f5fa8;font-weight:700;letter-spacing:.03em}
+/* Kennzeichnung: pro Karte nur ein Wort – NEU (rot) bzw. DEMNÄCHST (blau) ersetzt die Rubrik */
+.rubrik .neu:not([hidden]) ~ .rk,.rubrik .bald:not([hidden]) ~ .rk{display:none}
+.ohne-rubrik .rubrik .rk{display:none}
+.ohne-rubrik .rubrik .rk+.dt::before{content:none}
+.rubrik .neu:not([hidden]) ~ .dt::before,.rubrik .bald:not([hidden]) ~ .dt::before{content:"· "}

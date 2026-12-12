@@ -10,7 +10,7 @@ title: Neue Alben – Alben
 <div class="wrap page">
   {% include seitenkopf.html seite="alben" %}
   {% include alben-reiter.html aktiv="neu" %}
-  <ul class="cards recs" style="margin-top:24px">
+  <ul class="cards recs ohne-rubrik" style="margin-top:24px">
     {% for e in oben %}{% include karte-artikel.html e=e %}{% endfor %}
     {% for e in rest %}{% if e.rubrik == "Album" %}{% include karte-artikel.html e=e wechsel="neu" %}{% else %}{% include karte-artikel.html e=e %}{% endif %}{% endfor %}
   </ul>
