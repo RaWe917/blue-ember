@@ -19,7 +19,7 @@ kurztext: >-
   Bluesrock mit Southern-Rock-Wurzeln und einer Prise Funk: Das Debüt der
   fünfköpfigen Band aus Tulsa, Oklahoma.
 date: 2026-12-12
-published: false
+published: true
 angeheftet: false
 bild_seitlich: false
 ---
