@@ -259,3 +259,4 @@ a.tk-item:hover{text-decoration:underline}
 
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 @media (max-width:640px){#anderes .lead{display:none}}
+.others .rubrik .rk+.dt::before{content:none}
