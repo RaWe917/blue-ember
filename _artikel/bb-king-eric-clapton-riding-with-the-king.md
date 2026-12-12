@@ -4,21 +4,19 @@ kuenstler: B.B. King & Eric Clapton
 title: Riding with the King
 label: Mobile Fidelity Sound Lab (Neuauflage)
 vo: 2027-01-22
-artikel_titel: "Neuauflage: Das Gipfeltreffen von 2000 auf Vinyl"
+artikel_titel: "Vorankündigung: Das Gipfeltreffen von 2000 neu auf Vinyl"
 links:
   - titel: Riding with the King bei Wikipedia (englisch, mit Kritikenübersicht)
     url: https://en.wikipedia.org/wiki/Riding_with_the_King_(B._B._King_and_Eric_Clapton_album)
 youtube: https://www.youtube.com/watch?v=gbTz-3KI-Eg
 bild: /assets/img/schallplatte-gitarre-neuauflage.jpg
-kurztext: >-
-  Neuauflage: Das gemeinsame Album von B.B. King und Eric Clapton aus dem Jahr
-  2000 erscheint neu als Doppel-LP bei Mobile Fidelity.
+kurztext: "Vorankündigung: Das gemeinsame Album von B.B. King und Eric Clapton aus dem Jahr 2000 erscheint voraussichtlich im Januar 2027 neu als Doppel-LP bei Mobile Fidelity."
 date: 2026-12-12
 published: true
 angeheftet: false
 bild_seitlich: false
 ---
-**Neuauflage:** „Riding with the King“ erschien ursprünglich im Juni 2000. Im Dezember 2026 veröffentlicht das US-Label Mobile Fidelity Sound Lab eine Neuauflage als Doppel-LP auf. Ein guter Anlass, sie wieder hervorzuholen.
+**Vorankündigung:** „Riding with the King“ erschien ursprünglich im Juni 2000. Voraussichtlich im Januar 2027 veröffentlicht das US-Label Mobile Fidelity Sound Lab eine Neuauflage als nummerierte Doppel-LP. Ein guter Anlass, sie wieder hervorzuholen.
 
 Als musikalisches Wagnis war die Platte nie gedacht. „Riding with the King“ ist kein Experiment, sondern eine Verbeugung: Eric Clapton erfüllte sich den Wunsch, eine ganze Platte mit seinem großen Vorbild aufzunehmen. Er suchte die Songs aus, produzierte gemeinsam mit Simon Climie und stellte seinen musikalischen Mentor häufig in den Mittelpunkt. King war bei den Aufnahmen 74, Clapton 55. Kennengelernt hatten sie sich Ende der Sechziger im New Yorker Café Au Go Go, als Clapton noch bei Cream spielte.
 
