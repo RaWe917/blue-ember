@@ -23,7 +23,7 @@ published: false
 angeheftet: false
 bild_seitlich: false
 ---
-Horton Records, ein gemeinnütziges Label aus Tulsa, hat mit dem selbstbetitelten Debütalbum der Jake Karlik Band eine glänzende Bluesrock-Perle im Repertoire.
+Aus Tulsa, der Heimat von J.J. Cale und Leon Russell, kommt eines der spannendsten Bluesrock-Debüts dieses Jahres.
 
 Die fünf Musiker um Sänger und Gitarrist Jake Karlik, die zuvor als Jake &amp; the Idols unterwegs waren, stehen hörbar in der Tradition des „Tulsa Sound“ – jener Mischung aus Blues, Rock und Country, die einst von J.J. Cale und Leon Russell geprägt wurde. Dazu kommt eine ordentliche Portion Southern Rock. Aufgenommen wurde das Album in den Closet Studios in Tulsa, bewusst ohne viel Politur. „Es sollte klingen wie eine Band, die zusammen in einem Raum spielt“, sagt Karlik.
 
@@ -36,4 +36,4 @@ Bei Americana Highways vermisst man noch jenen einen Song, der eine Band unverwe
 
 **Fazit:** Ein starkes Debüt mit einer musikalischen Vielfalt, die uns absolut überzeugt hat. Die LP wird einen Platz in unserem Plattenschrank finden.
 
-Erschienen auf LP, CD und als Download. In Deutschland bisher nur als Import erhältlich.
+Erschienen bei Horton Records auf LP, CD und als Download. In Deutschland bisher nur als Import erhältlich.
