@@ -8,8 +8,6 @@ artikel_titel: Bluesrock aus Tulsa mit Southern-Rock-Wurzeln
 links:
   - titel: Jake Karlik Band bei Horton Records (LP, CD, Download)
     url: https://hortonrecords.bandcamp.com/album/jake-karlik-band
-  - titel: Rezension bei Blues Rock Review (englisch)
-    url: https://bluesrockreview.com/2026/11/jake-karlik-band-jake-karlik-band-review.html
   - titel: Rezension bei Americana Highways (englisch)
     url: https://americanahighways.org/2026/10/26/review-jake-karlik-band-self-titled/
 youtube: https://www.youtube.com/watch?v=KD1Nl0pIV4g
