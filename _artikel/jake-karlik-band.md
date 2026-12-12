@@ -27,7 +27,7 @@ Die fünf Musiker um Sänger und Gitarrist Jake Karlik, die zuvor als Jake &amp;
 
 Die acht Eigenkompositionen der gut 35 Minuten langen Platte begeistern durchgehend. Nach dem druckvollen Opener „The Mountain“ zeigt die Band, dass sie auch anders kann: mit dem souligen „Break of Day“, dem düsteren „Where Did You Sleep?“ und dem von Funk-Einflüssen geprägten Schlussstück „Arabella“. Besonders die Balladen „Wicked Love“ und „Over Now, Babe“ haben bei uns nachhaltig Eindruck hinterlassen. In dieser Abwechslung liegt eine der großen Stärken des Albums.
 
-Bei Americana Highways vermisst man noch jenen einen Song, der eine Band unverwechselbar macht – ihr „Ramblin’ Man“ oder „Free Bird“. Unserer Meinung nach ist das bei einem Debüt kein Makel: Auch die Allman Brothers haben dafür mehrere Alben gebraucht. Wir freuen uns jedenfalls schon jetzt auf die nächste Veröffentlichung.
+Bei Americana Highways vermisst man noch jenen einen Song, der eine Band unverwechselbar macht – ihr „Ramblin’ Man“ oder „Free Bird“. Unserer Meinung nach ist das bei einem Debüt kein Makel: Die Allman Brothers haben dafür jedenfalls mehrere Alben gebraucht. Und während wir dieses Album genießen, freuen wir uns schon auf die nächste Veröffentlichung.
 
 **Unsere Hörempfehlung:**  
 „The Mountain“ – der kraftvolle Opener begeistert sofort, weckt Interesse und lädt dazu ein, sich auf die musikalische Reise der Band einzulassen.
