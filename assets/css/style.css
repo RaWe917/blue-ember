@@ -261,3 +261,4 @@ a.tk-item:hover{text-decoration:underline}
 .lead.nur-handy{display:none}
 @media (max-width:640px){.lead.nur-pc{display:none}.lead.nur-handy{display:block}}
 .others .rubrik .rk+.dt::before{content:none}
+.ueber-uns h2{font-size:19px;margin:26px 0 6px}
