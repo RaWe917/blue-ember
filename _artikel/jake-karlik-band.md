@@ -6,12 +6,13 @@ label: Horton Records
 vo: 2026-10-23
 artikel_titel: Ein Debüt mit Swagger aus Tulsa
 links:
-  - titel: "Jake Karlik Band bei Horton Records (LP, CD, Download)"
+  - titel: Jake Karlik Band bei Horton Records (LP, CD, Download)
     url: https://hortonrecords.bandcamp.com/album/jake-karlik-band
   - titel: Rezension bei Blues Rock Review (englisch)
     url: https://bluesrockreview.com/2026/11/jake-karlik-band-jake-karlik-band-review.html
   - titel: Rezension bei Americana Highways (englisch)
     url: https://americanahighways.org/2026/10/26/review-jake-karlik-band-self-titled/
+youtube: https://www.youtube.com/watch?v=KD1Nl0pIV4g
 bild: /assets/img/jake-karlik-band-cover.jpg
 bildnachweis: "Cover: Horton Records, mit freundlicher Genehmigung"
 kurztext: >-
@@ -22,16 +23,15 @@ published: false
 angeheftet: false
 bild_seitlich: false
 ---
-Manchmal findet man die stärksten Platten abseits der großen Labels. Das Debüt der Jake Karlik Band ist so ein Fall: erschienen bei Horton Records, einem kleinen, gemeinnützigen Label aus Tulsa, Oklahoma, und hierzulande bisher kaum beachtet. Zu Unrecht.
+Horton Records, ein gemeinnütziges Label aus Tulsa, hat mit dem selbstbetitelten Debut-Album der Jake Karlik Band eine glänzende Blues-Rock-Perle im Repertoire.   
+  
+Die fünf Musiker um Sänger und Gitarrist Jake Karlik, früher als Jake &amp; the Idols unterwegs, stehen hörbar in der Tradition des „Tulsa Sound“, jener Mischung aus Blues, Rock und Country, die einst J.J. Cale und Leon Russell prägten. Dazu kommt ordentlich Southern Rock. Aufgenommen wurde in den Closet Studios in Tulsa, bewusst ohne viel Politur. „Es sollte klingen wie eine Band, die zusammen in einem Raum spielt“, sagt Karlik.
 
-Die fünf Musiker um Sänger und Gitarrist Jake Karlik, früher als Jake & the Idols unterwegs, stehen hörbar in der Tradition des „Tulsa Sound“, jener Mischung aus Blues, Rock und Country, die einst J.J. Cale und Leon Russell prägten. Dazu kommt viel Southern Rock: Die Allman Brothers, Lynyrd Skynyrd und Gov't Mule sind nie weit weg. Aufgenommen wurde in den Closet Studios in Tulsa, bewusst ohne viel Politur. „Es sollte klingen wie eine Band, die zusammen in einem Raum spielt“, sagt Karlik.
-
-Acht eigene Songs, gut 35 Minuten, und keiner gleicht dem anderen. Gleich der Opener „The Mountain“ zeigt, wohin die Reise geht: Bluesrock mit Wucht, getragen von zwei Gitarren und Orgel, dazu eine Geschichte über die Lasten, die man im Leben mit sich herumträgt. Danach wechselt die Platte immer wieder die Farbe. Mal wird es hell und soulig wie in „Break of Day“, mal schwer und düster wie im langsamen „Where Did You Sleep?“, in dem ein Klavier wie aus einer alten Kneipe für Atmosphäre sorgt. Mit „Take Me Back“ und dem Schlussstück „Arabella“ kommt der Funk ins Spiel, „All I Need“ dagegen ist eine Hommage an den Southern Rock samt Slide-Gitarre. Und dann sind da die Balladen: das ausgedehnte „Wicked Love“, mit über sechs Minuten das längste Stück, und vor allem das ruhige „Over Now, Babe“, das als vorletzter Song lange nachklingt.
-
-**Unser Anspieltipp:** „Over Now, Babe“ – [BAFFI: ein, zwei Sätze, warum der Song so hängen bleibt].
-
-Ein Kritiker in den USA vermisst noch den einen großen Song, der die Band unverwechselbar macht, ihr „Ramblin' Man“ oder „Free Bird“. Das stimmt, ist aber kein Makel: Auch die Allman Brothers brauchten dafür mehr als ein Album.
-
-**Fazit:** Ein starkes, abwechslungsreiches Debüt mit kraftvollem Einstieg und einem Ende, das nachklingt. Guter Bluesrock, ehrlich gespielt. Eine Band, die man im Auge behalten sollte.
-
-Erschienen auf LP, CD und als Download. In Deutschland bisher nur als Import erhältlich.
+Die acht eigenen Songs der gut 35 Minuten langen Scheibe begeistern fast durchgehend. Gleich der druckvolle  Opener „The Mountain“ lässt aufhorchen und zieht unmittelbar in den Bann. Dass die Band auch anders kann zeigt das soulige "Break of Day", das düstere "Where Did You Sleep" und Stücke die auch Einflüsse des Funk zeigen wie das Schlussstück "Arabella". Bei uns haben ganz besonders auch die Balladen "Wicked Love" und "Over Now, Babe" nachhaltig gewirkt. In der Abwechslung liegt die Stärke dieses Albums. Bei Americana Highways vermisst man noch den einen Song, der die Band unverwechselbar macht, ihr „Ramblin' Man“ oder „Free Bird“. Unserer Meinung nach ist das bei einem Debüt kein Makel. Auch die Allman Brothers brauchten dafür mehr als ein Album. Man wird sehen, wohin die musikalische Reise der Jake Karlik Band geht. Und daher freuen wir uns jetzt schon auf die nächste Veröffentlichung.   
+  
+**Fazit:** Ein starkes, abwechslungsreiches Debüt mit kraftvollem Einstieg und einer musikalischer Vielfalt, die uns absolut überzeugt hat. Die LP wird einen Platz in unserem Platteschrank finden.   
+  
+Erschienen auf LP, CD und als Download. In Deutschland bisher nur als Import erhältlich.  
+  
+Unser Hörempfehlung:   
+The Mountain. Der kraftvolle Opener begeistert sofort, macht aufmerksam und lädt uns in die musikalische Reise ein.
