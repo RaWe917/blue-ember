@@ -9,7 +9,7 @@ hero:
   button_link: /neuerscheinungen/
 kacheln:
   - titel: Alben
-    untertitel: Neuheiten, Klassiker, Entdeckungen
+    untertitel: Neuheiten, Grundlegendes, Entdeckungen
     bild: /assets/img/neu-plattenkiste.jpg
     link: /neuerscheinungen/
   - titel: Termine

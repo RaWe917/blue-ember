@@ -9,7 +9,7 @@ Wir stellen Neuerscheinungen vor, schreiben Rezensionen, erzählen Wissenswertes
 
 Wir informieren möglichst jede Woche über Neuerscheinungen und Vorankündigungen. Dabei geht es uns nicht nur um die großen Namen. Wir wollen auch den Blick auf besondere Platten lenken, die bisher wenig Beachtung gefunden haben und mehr Aufmerksamkeit verdienen.
 
-## Rückblick
+## Grundlegende Alben
 
 Regelmäßig blicken wir zurück und stellen Alben vor, die den Blues geprägt haben. Denn wer den Blues von heute hört, versteht ihn besser, wenn er weiß, woher er kommt.
 
