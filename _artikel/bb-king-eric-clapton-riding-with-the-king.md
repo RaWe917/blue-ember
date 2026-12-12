@@ -14,7 +14,7 @@ kurztext: >-
   Neuauflage: Das gemeinsame Album von B.B. King und Eric Clapton aus dem Jahr
   2000 erscheint neu als Doppel-LP bei Mobile Fidelity.
 date: 2026-12-12
-published: false
+published: true
 angeheftet: false
 bild_seitlich: false
 ---
