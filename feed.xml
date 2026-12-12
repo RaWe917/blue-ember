@@ -1,0 +1,30 @@
+---
+layout: null
+permalink: /feed.xml
+sitemap: false
+---
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>{{ site.title }} – Online-Magazin für Blues</title>
+  <link>{{ "/" | absolute_url }}</link>
+  <atom:link href="{{ "/feed.xml" | absolute_url }}" rel="self" type="application/rss+xml"/>
+  <description>Blue Ember – Online-Magazin für Blues: Neuerscheinungen, Empfehlungen und Konzerttermine.</description>
+  <language>de-de</language>
+  <lastBuildDate>{{ site.time | date_to_rfc822 }}</lastBuildDate>
+  {%- assign liste = site.artikel | sort: "date" | reverse -%}
+  {%- for a in liste limit: 20 %}
+  {%- capture titel -%}{% if a.kuenstler and a.kuenstler != "" %}{{ a.kuenstler }} – {% endif %}{{ a.title }}{%- endcapture %}
+  <item>
+    <title>{{ titel | strip | xml_escape }}</title>
+    <link>{{ a.url | absolute_url }}</link>
+    <guid isPermaLink="true">{{ a.url | absolute_url }}</guid>
+    <pubDate>{{ a.date | date_to_rfc822 }}</pubDate>
+    {%- if a.rubrik %}
+    <category>{% if a.rubrik == "Anderes" %}{{ site.data.seiten.anderes.titel | xml_escape }}{% else %}{{ a.rubrik | xml_escape }}{% endif %}</category>
+    {%- endif %}
+    <description>{% capture d %}{% if a.bild and a.bild != "" %}<p><img src="{{ a.bild | absolute_url | replace: ' ', '%20' }}" alt=""></p>{% endif %}{% if a.artikel_titel and a.artikel_titel != "" %}<p><strong>{{ a.artikel_titel }}</strong></p>{% endif %}{% if a.kurztext %}<p>{{ a.kurztext | strip_newlines }}</p>{% endif %}{% endcapture %}{{ d | strip | xml_escape }}</description>
+  </item>
+  {%- endfor %}
+</channel>
+</rss>
