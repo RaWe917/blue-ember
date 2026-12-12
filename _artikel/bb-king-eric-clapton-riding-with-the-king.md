@@ -8,6 +8,7 @@ artikel_titel: "Neuauflage: Das Gipfeltreffen von 2000 auf Vinyl"
 links:
   - titel: Riding with the King bei Wikipedia (englisch, mit Kritikenübersicht)
     url: https://en.wikipedia.org/wiki/Riding_with_the_King_(B._B._King_and_Eric_Clapton_album)
+youtube: https://www.youtube.com/watch?v=gbTz-3KI-Eg
 bild: /assets/img/schallplatte-gitarre-neuauflage.jpg
 kurztext: >-
   Neuauflage: Das gemeinsame Album von B.B. King und Eric Clapton aus dem Jahr
