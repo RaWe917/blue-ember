@@ -258,3 +258,4 @@ a.tk-item:hover{text-decoration:underline}
 .card.angeheftet>*:not(:first-child){margin-left:12px;margin-right:12px}
 
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+@media (max-width:640px){#anderes .lead{display:none}}
