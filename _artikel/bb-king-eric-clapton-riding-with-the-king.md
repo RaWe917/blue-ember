@@ -17,7 +17,7 @@ published: false
 angeheftet: false
 bild_seitlich: false
 ---
-**Neuauflage:** „Riding with the King“ erschien im Juni 2000. Im Dezember 2026 legt das US-Label Mobile Fidelity Sound Lab die Platte neu als Doppel-LP auf. Ein guter Anlass, sie wieder hervorzuholen.
+**Neuauflage:** „Riding with the King“ erschien im Juni 2000. Jetzt legt das US-Label Mobile Fidelity Sound Lab die Platte als nummerierte Doppel-LP neu auf. Ein guter Anlass, sie wieder hervorzuholen.
 
 Als musikalisches Wagnis war die Platte nie gedacht. „Riding with the King“ ist kein Experiment, sondern eine Verbeugung: Eric Clapton erfüllte sich den Wunsch, eine ganze Platte mit seinem großen Vorbild aufzunehmen. Er suchte die Songs aus, produzierte mit Simon Climie und überließ die Bühne meist dem Älteren. King war bei den Aufnahmen 74, Clapton 55. Kennengelernt hatten sie sich Ende der Sechziger im New Yorker Café Au Go Go, als Clapton noch bei Cream spielte.
 
