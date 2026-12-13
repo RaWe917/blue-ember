@@ -12,7 +12,7 @@ kurztext: >-
   Zurücklehnen, den Alltag hinter sich lassen und 40 Minuten wunderbaren
   Southern Soul genießen.
 date: 2026-12-13
-published: false
+published: true
 angeheftet: false
 bild_seitlich: false
 ---
