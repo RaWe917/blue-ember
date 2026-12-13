@@ -39,10 +39,11 @@ title: Startseite
       <a href="{{ '/aktuelles/' | relative_url }}">Alle Artikel {% include pfeil.html %}</a>
     </div>
     <ul class="cards recs">
-      {%- comment -%} Hörtipp: nur der neueste, sichtbar ab seinem Datum 12 Uhr bis Montag 0 Uhr, dann ganz vorn (Steuerung in main.js) {%- endcomment -%}
-      {% assign tipps = site.artikel | where: "rubrik", "Hörtipp" | sort: "date" | reverse %}{% if tipps.size > 0 %}{% include karte-artikel.html e=tipps.first tipp=true %}{% endif %}
+      {%- comment -%} Hörtipp: nur der neueste, sichtbar ab seinem Datum 12 Uhr bis Montag 0 Uhr, direkt nach den angehefteten Karten (Steuerung in main.js) {%- endcomment -%}
+      {% assign tipps = site.artikel | where: "rubrik", "Hörtipp" | sort: "date" | reverse %}{% assign tipp1 = tipps.first %}
       {% assign liste = site.artikel | where_exp: "a", "a.rubrik != 'Anderes'" | where_exp: "a", "a.rubrik != 'Hörtipp'" | sort: "date" | reverse %}{% assign oben = liste | where: "angeheftet", true %}{% assign rest = liste | where_exp: "a", "a.angeheftet != true" %}{% assign liste = oben | concat: rest %}
-      {% for e in liste limit: 4 %}{% include karte-artikel.html e=e platz=forloop.index %}{% endfor %}
+      {% if tipps.size > 0 and oben.size == 0 %}{% include karte-artikel.html e=tipp1 tipp=true %}{% endif %}
+      {% for k in liste limit: 4 %}{% include karte-artikel.html e=k platz=forloop.index %}{% if tipps.size > 0 and forloop.index == oben.size %}{% include karte-artikel.html e=tipp1 tipp=true %}{% endif %}{% endfor %}
       {%- assign heute = site.time | date: "%Y-%m-%d" -%}
       {%- assign termine = site.termine | sort: "datum" -%}
       <li class="card tkarte" id="tkarte">
