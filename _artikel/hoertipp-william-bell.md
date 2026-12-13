@@ -3,7 +3,7 @@ rubrik: Hörtipp
 kuenstler: William Bell
 title: This Is Where I Live
 label: Stax, 2016
-vo: 2026-12-13
+vo: 2016-06-03
 artikel_titel: Hörtipp fürs Wochenende
 youtube: https://www.youtube.com/watch?v=I3dZ-6mmNMo
 bild: /assets/img/hoertipp-vinylabend.jpg
