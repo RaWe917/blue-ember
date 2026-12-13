@@ -26,8 +26,9 @@ layout: default
       {% if page.youtube and page.youtube != "" %}
       <div class="yt" data-yt="{{ page.youtube | escape }}"{% if page.youtube_vorschau and page.youtube_vorschau != "" %} style="background-image:url('{{ page.youtube_vorschau | relative_url }}')"{% endif %}>
         <button type="button"><span class="play" aria-hidden="true"></span>
-          <span>Video abspielen</span>
-          <small>Erst mit diesem Klick wird das Video von YouTube (Google) geladen. Dabei werden Daten wie deine IP-Adresse an YouTube übertragen. Mehr in der <a href="{{ '/datenschutz/' | relative_url }}" style="color:#fff">Datenschutzerklärung</a>.</small>
+          <strong class="yt-titel">Video laden und abspielen</strong>
+          <small>Mit diesem Klick willigst du ein, dass das Video von YouTube (Google) geladen wird. Dabei werden personenbezogene Daten wie deine IP-Adresse an YouTube übertragen. Zudem können Cookies gesetzt und Informationen auf deinem Endgerät gespeichert oder ausgelesen werden.</small>
+          <a class="yt-info" href="{{ '/datenschutz/' | relative_url }}">Weitere Informationen in der Datenschutzerklärung.</a>
         </button>
       </div>
       {% endif %}
