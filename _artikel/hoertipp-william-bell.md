@@ -16,7 +16,7 @@ published: false
 angeheftet: false
 bild_seitlich: false
 ---
-Was gibt es Schöneres, als sich nach all dem Stress des Alltags eine bewusste Auszeit zu nehmen, es sich bei einer Tasse Kaffee oder Tee gemütlich zu machen und einfach einmal in Ruhe Musik zu hören? William Bells Album „This Is Where I Live“ ist für uns ein wunderbarer Begleiter für eine solche Auszeit. Gefühlvoller Southern Soul auf musikalisch höchstem Niveau.
+Was gibt es Schöneres, als sich nach all dem Stress des Alltags eine bewusste Auszeit zu nehmen, es sich bei einer Tasse Kaffee oder Tee gemütlich zu machen und einfach einmal in Ruhe Musik zu hören? William Bells Album „This Is Where I Live“ ist für uns ein wunderbarer Begleiter für eine solche Auszeit: Gefühlvoller Southern Soul auf musikalisch höchstem Niveau.
 
 **Anspieltipp: „I Will Take Care of You“**
 
