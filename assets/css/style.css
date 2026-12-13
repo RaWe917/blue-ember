@@ -270,3 +270,6 @@ a.tk-item:hover{text-decoration:underline}
 .card.hoertipp .rubrik .rk{color:#2f5f93;font-weight:600}
 .card.hoertipp .meta{display:none}
 .yt:not(:has(iframe)){aspect-ratio:auto;min-height:min(405px,56.25vw)}
+/* Hörtipp-Artikelseite im gleichen Hellblau wie die Karte */
+main:has(.hoertipp-seite){background:#e3ebf3}
+.hoertipp-seite .rubrik .rk{color:#2f5f93;font-weight:600}
