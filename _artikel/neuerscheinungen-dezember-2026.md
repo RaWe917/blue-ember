@@ -20,7 +20,7 @@ Unsere Auswahl aktueller Blues-Veröffentlichungen. Die Liste wird jeden Freitag
 - <span class="neu">NEU</span> **The Animals – Boom Boom: The Ultimate Animals 1963–1966** (VÖ 04.12.2026) – Neuauflage (Aufnahmen 1963–1966): Box mit 8 CDs und DVD, remasterte Studio-, BBC- und Archivaufnahmen
 - <span class="neu">NEU</span> **Big Mama Thornton – In Europe / With Muddy Waters' Blues Band** (Arhoolie/Smithsonian Folkways, VÖ 04.12.2026) – Neuauflage auf Vinyl (Originale 1965 und 1966) – [zum Bericht](/artikel/big-mama-thornton/)
 - <span class="neu">NEU</span> **Alastair Greene – Trouble at Your Door (Deluxe Remaster)** (VÖ 09.12.2026) – Neuauflage (Original 2014)
-- <span class="neu">NEU</span> **B.B. King & Eric Clapton – Riding with the King** (Mobile Fidelity, VÖ 11.12.2026) – Neuauflage auf Vinyl (Original 2000)
+- <span class="neu">NEU</span> **B.B. King & Eric Clapton – Riding with the King** (Mobile Fidelity, VÖ 11.12.2026) – Neuauflage auf Vinyl (Original 2000) – [zur Rezension](/artikel/bb-king-eric-clapton-riding-with-the-king/)
 
 ### Vorankündigungen
 
