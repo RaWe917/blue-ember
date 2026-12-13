@@ -22,4 +22,5 @@ Was gibt es Schöneres, als sich nach all dem Stress des Alltags eine bewusste A
 
 Gerade zum Jahresende lässt man häufig noch einmal all das Revue passieren, was das vergangene Jahr mit sich gebracht hat – die schönen Momente ebenso wie die schwierigen. Vielleicht hat man sich in manchen Situationen mehr Halt, mehr Trost oder einfach jemanden an seiner Seite gewünscht, mit dem man auch das Belastende teilen kann.
 
-Wie tröstlich ist es da, wenn jemand verspricht: *I will take care of you.*
+Wie tröstlich ist es da, wenn jemand verspricht:   
+*I will take care of you.*
