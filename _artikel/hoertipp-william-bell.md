@@ -16,7 +16,7 @@ published: false
 angeheftet: false
 bild_seitlich: false
 ---
-Was gibt es Wichtigeres, als sich nach all dem Stress des Alltags eine bewusste Auszeit zu nehmen, sich mit einer warmen Tasse Kaffee oder Tee ins warme Zimmer zu setzen und achtsam zu sein. Diese Zeit kann unserer Meinung nach William Bells Album "This Is Where I Live" begleiten. Gefühlvoller Souther-Soul auf musikalischen auf höchstem Niveau.   
-  
-Hörtipp: "I Will Take Care Of You".   
-Nicht selten reflektiert man zum Jahresende all das, was im Jahresverlauf geschehen ist, Gutes wie Belastendes. Man erinnert sich an die schönen Momente und die weniger schönen. Vielleicht hat man sich auch mal gewünscht, mehr Halt zu finden, mehr Trost zu erfahren oder  jemanden an der Seite der das Belastende teilt. Es ist tröstlich, wenn jemand da ist, der verspricht: I Will Take Care Of You.
+Was gibt es Wichtigeres, als sich nach dem Stress des Alltags eine bewusste Auszeit zu nehmen, sich mit einer Tasse Kaffee oder Tee ins warme Zimmer zu setzen und achtsam zu sein? Begleiten kann diese Zeit unserer Meinung nach William Bells Album „This Is Where I Live“: gefühlvoller Southern Soul auf höchstem musikalischem Niveau.
+
+**Anspieltipp: „I Will Take Care of You“**  
+Nicht selten blickt man zum Jahresende auf das zurück, was im Laufe des Jahres geschehen ist, Gutes wie Belastendes. Man erinnert sich an die schönen Momente und an die weniger schönen. Vielleicht hat man sich auch einmal gewünscht, mehr Halt und Trost zu finden oder jemanden an seiner Seite zu haben, der das Belastende mitträgt. Wie tröstlich ist es dann, wenn jemand da ist, der verspricht: „I Will Take Care of You“.
