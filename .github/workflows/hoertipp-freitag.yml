@@ -1,0 +1,16 @@
+# Baut die Seite jeden Freitag vor 12 Uhr (Berlin) neu, damit ein Hörtipp
+# mit Freitagsdatum rechtzeitig auf der Seite ist. Sichtbar wird er per main.js ab 12 Uhr.
+name: Hörtipp Freitag
+on:
+  schedule:
+    - cron: "0 10 * * 5"
+  workflow_dispatch:
+permissions:
+  pages: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - run: gh api -X POST repos/${{ github.repository }}/pages/builds
+        env:
+          GH_TOKEN: ${{ github.token }}
