@@ -262,3 +262,8 @@ a.tk-item:hover{text-decoration:underline}
 @media (max-width:640px){.lead.nur-pc{display:none}.lead.nur-handy{display:block}}
 .others .rubrik .rk+.dt::before{content:none}
 .ueber-uns h2{font-size:19px;margin:26px 0 6px}
+
+.card.hoertipp{background:#e3ebf3;border-bottom:3px solid #4a77a8;padding-bottom:14px}
+.card.hoertipp>*:not(:first-child){margin-left:12px;margin-right:12px}
+.card.hoertipp .rubrik .rk{color:#2f5f93;font-weight:600}
+.card.hoertipp .meta{display:none}
