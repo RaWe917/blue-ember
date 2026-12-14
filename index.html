@@ -30,6 +30,10 @@ title: Startseite
       {%- for m in s.laufband -%}{%- if m.text and m.text != "" -%}
       {% if m.link and m.link != "" %}<a class="tk-item" href="{% include link.html url=m.link %}"{% else %}<span class="tk-item"{% endif %}{% if m.bis %} data-bis="{{ m.bis | date: '%Y-%m-%d' }}"{% endif %}>{{ m.text }}{% if m.link and m.link != "" %}</a>{% else %}</span>{% endif %}
       {%- endif -%}{%- endfor -%}
+      {%- comment -%} Nächste Termine: nur als Füllung, wenn sonst weniger als zwei Hinweise laufen {%- endcomment -%}
+      {%- for t in tsort -%}{%- assign tag = t.datum | date: "%Y-%m-%d" -%}{%- if tag >= heute0 -%}
+      <a class="tk-item" data-naechst="{{ tag }}" href="{{ '/termine/' | relative_url }}" hidden>{{ t.datum | date: "%d.%m." }}: {{ t.title }}{% if t.stadt and t.stadt != "" %}, {{ t.stadt }}{% endif %}</a>
+      {%- endif -%}{%- endfor -%}
     </div></div>
   </div>
 

@@ -98,6 +98,13 @@
       if (el.dataset.heute) el.hidden = el.dataset.heute !== h;
       else if (el.dataset.bis && el.dataset.bis < h) el.remove();
     });
+    // Läuft nur ein einziger Hinweis, die nächsten zwei Termine dazunehmen
+    const anzahl = items.filter(el => el.isConnected && !el.hidden && !el.dataset.naechst).length;
+    let fehlen = anzahl === 1 ? 2 : 0;
+    items.forEach(el => {
+      if (!el.dataset.naechst) return;
+      if (el.dataset.naechst > h && fehlen > 0) { el.hidden = false; fehlen--; }
+    });
     const sicht = items.filter(el => el.isConnected && !el.hidden);
     items.forEach(el => { if (el.isConnected && el.hidden) el.remove(); });
     if (sicht.length) {
