@@ -71,7 +71,8 @@
       document.querySelectorAll('#dates .monat').forEach(m => { m.hidden = !m.querySelector('.date:not([hidden])'); });
       $('tf-leer').hidden = treffer > 0;
       const anz = $('tf-anzahl');
-      anz.textContent = (q || r !== 'alle') ? (treffer === 1 ? '1 Termin gefunden' : treffer + ' Termine gefunden') : '';
+      // Ohne Auswahl: Gesamtzahl aller kommenden Termine, sonst Trefferzahl
+      anz.textContent = (q || r !== 'alle') ? (treffer === 1 ? '1 Termin gefunden' : treffer + ' Termine gefunden') : (treffer === 1 ? 'Insgesamt 1 Termin' : 'Insgesamt ' + treffer + ' Termine');
     };
     ['input', 'keyup', 'search', 'change'].forEach(ev => suche.addEventListener(ev, filtern));
     region.addEventListener('change', filtern);
