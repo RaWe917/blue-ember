@@ -58,6 +58,7 @@ content:
     fields:
       - { name: title, label: Künstler / Veranstaltung, type: string, required: true }
       - { name: datum, label: Datum, type: date, required: true }
+      - { name: bis, label: "Bis (nur bei Festivals über mehrere Tage: letzter Tag)", type: date }
       - { name: stadt, label: "Stadt (steht links unter dem Datum)", type: string }
       - name: bundesland
         label: "Bundesland (für den Filter in der Terminliste; Ausland = nicht in Deutschland)"
