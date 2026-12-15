@@ -61,7 +61,10 @@
       const q = suche.value.trim().toLowerCase(), r = region.value;
       let treffer = 0;
       document.querySelectorAll('#dates .date').forEach(li => {
-        const ok = (r === 'alle' || li.dataset.region.split(' ').includes(r)) && (!q || li.dataset.suche.includes(q));
+        // Jedes Suchwort muss am Anfang eines Wortes stehen (so reagiert die Liste schon beim ersten Buchstaben sichtbar)
+        const woerter = li.dataset.suche.split(/[^0-9a-zäöüßéèáàçñ]+/);
+        const passt = !q || q.split(/\s+/).every(w => woerter.some(x => x.startsWith(w)));
+        const ok = (r === 'alle' || li.dataset.region.split(' ').includes(r)) && passt;
         li.hidden = !ok; if (ok) treffer++;
       });
       document.querySelectorAll('#dates .monat').forEach(m => { m.hidden = !m.querySelector('.date:not([hidden])'); });
