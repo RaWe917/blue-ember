@@ -8,7 +8,7 @@ title: Termine
   {% include seitenkopf.html seite="termine" %}
   {%- assign monate = "Januar,Februar,März,April,Mai,Juni,Juli,August,September,Oktober,November,Dezember" | split: "," -%}
   {%- assign letzter = "" -%}
-  <form class="tfilter" id="tfilter" role="search" hidden onsubmit="return false">
+  <form class="tfilter" id="tfilter" role="search" hidden>
     <input type="search" id="tf-suche" placeholder="Stadt oder Künstler suchen" aria-label="Termine durchsuchen">
     <select id="tf-region" aria-label="Region">
       <option value="alle">Alle Termine</option>
@@ -16,6 +16,7 @@ title: Termine
       <option value="owl">OWL</option>
       <option value="ausland">Ausland</option>
     </select>
+    <p class="tf-anzahl" id="tf-anzahl" aria-live="polite"></p>
   </form>
   <div id="dates">
     {% for t in liste %}{% assign tag = t.datum | date: "%Y-%m-%d" %}{% if tag >= heute %}{% assign monat = t.datum | date: "%Y-%m" %}

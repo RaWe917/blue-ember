@@ -291,3 +291,5 @@ main:has(.hoertipp-seite){background:#e3ebf3}
 .tfilter input{flex:1 1 240px;min-width:0}
 .tfilter select{flex:0 0 auto}
 #tf-leer{margin-top:24px}
+.tf-anzahl{flex-basis:100%;margin:0;font-size:14px;color:var(--muted);min-height:1em}
+#dates .date[hidden],#dates .monat[hidden]{display:none}

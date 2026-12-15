@@ -57,21 +57,27 @@
   if (tf && $('dates')) {
     tf.hidden = false;
     const suche = $('tf-suche'), region = $('tf-region');
+    const norm = t => t.toLowerCase().replace(/ß/g, 'ss').replace(/&amp;/g, '&');
     const filtern = () => {
-      const q = suche.value.trim().toLowerCase(), r = region.value;
+      const q = norm(suche.value.trim()), r = region.value;
       let treffer = 0;
       document.querySelectorAll('#dates .date').forEach(li => {
         // Jedes Suchwort muss am Anfang eines Wortes stehen (so reagiert die Liste schon beim ersten Buchstaben sichtbar)
-        const woerter = li.dataset.suche.split(/[^0-9a-zäöüßéèáàçñ]+/);
+        const woerter = norm(li.dataset.suche).split(/[^0-9a-zäöüßéèáàçñ]+/);
         const passt = !q || q.split(/\s+/).every(w => woerter.some(x => x.startsWith(w)));
         const ok = (r === 'alle' || li.dataset.region.split(' ').includes(r)) && passt;
         li.hidden = !ok; if (ok) treffer++;
       });
       document.querySelectorAll('#dates .monat').forEach(m => { m.hidden = !m.querySelector('.date:not([hidden])'); });
       $('tf-leer').hidden = treffer > 0;
+      const anz = $('tf-anzahl');
+      anz.textContent = (q || r !== 'alle') ? (treffer === 1 ? '1 Termin gefunden' : treffer + ' Termine gefunden') : '';
     };
-    suche.addEventListener('input', filtern);
+    ['input', 'keyup', 'search', 'change'].forEach(ev => suche.addEventListener(ev, filtern));
     region.addEventListener('change', filtern);
+    // Enter: Filter anwenden und Tastatur auf dem Handy schließen
+    tf.addEventListener('submit', ev => { ev.preventDefault(); filtern(); suche.blur(); });
+    filtern();
   }
 
   // Startseite: die nächsten kommenden Termine anzeigen (PC: vier in der hohen Kachel, sonst zwei), Rest am selben Tag als Hinweis
