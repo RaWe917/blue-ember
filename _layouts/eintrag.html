@@ -10,7 +10,7 @@ layout: default
   {% if hoertipp and page.bild and page.bild != "" %}{%- assign mitcover = false -%}{%- if page.cover and page.cover != "" -%}{%- assign mitcover = true -%}{%- endif -%}
   <div class="hoer-kopf{% if mitcover %} mit-cover{% endif %}">
     <div class="hoer-bilder">
-      <img class="hoer-stimmung" src="{{ page.bild | relative_url }}" alt="">
+      <img class="hoer-stimmung{% if page.kopfbild and page.kopfbild != "" %} ganz{% endif %}" src="{% if page.kopfbild and page.kopfbild != "" %}{{ page.kopfbild | relative_url }}{% else %}{{ page.bild | relative_url }}{% endif %}" alt="">
       {% if mitcover %}<img class="hoer-cover" src="{{ page.cover | relative_url }}" alt="Cover: {{ page.kuenstler | escape }} – {{ page.title | escape }}">{% endif %}
     </div>
     <p class="hoer-nachweis">{% if mitcover and page.cover_nachweis and page.cover_nachweis != "" %}{{ page.cover_nachweis }}{% if page.bildnachweis and page.bildnachweis != "" %} · {% endif %}{% endif %}{% if page.bildnachweis and page.bildnachweis != "" %}{% if mitcover %}Hintergrund: {% endif %}{{ page.bildnachweis }}{% endif %}</p>
