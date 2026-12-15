@@ -8,6 +8,9 @@ artikel_titel: Hörtipp fürs Wochenende
 youtube: https://www.youtube.com/watch?v=I3dZ-6mmNMo
 bild: /assets/img/hoertipp-vinylabend.jpg
 bildnachweis: Symbolbild
+kopfbild: /assets/img/hoertipp-kopf-entspannt.jpg
+cover: /assets/img/william-bell-this-is-where-i-live-cover.jpg
+cover_nachweis: "Cover: William Bell, Stax Records (BMG), mit freundlicher Genehmigung"
 kurztext: >-
   Zurücklehnen, den Alltag hinter sich lassen und 40 Minuten wunderbaren
   Southern Soul genießen.
