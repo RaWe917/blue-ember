@@ -273,9 +273,12 @@ a.tk-item:hover{text-decoration:underline}
 /* Hörtipp-Artikelseite im gleichen Hellblau wie die Karte */
 main:has(.hoertipp-seite){background:#e3ebf3}
 .hoertipp-seite .rubrik .rk{color:#2f5f93;font-weight:600}
-.stimmungsbild{margin:0 auto 28px;max-width:820px}
-.stimmungsbild img{width:100%;height:auto;display:block}
-.stimmungsbild figcaption{font-size:12px;color:#6b6258;margin-top:6px}
-.hoertipp-seite .entry{grid-template-columns:minmax(0,260px) minmax(0,1fr)}
-.hoertipp-seite .entry.wide{grid-template-columns:1fr;max-width:760px;margin:0 auto}
-@media (max-width:700px){.hoertipp-seite .entry{grid-template-columns:1fr}.entry figure.cover-klein{max-width:220px}}
+/* Hörtipp: flache Kopfleiste aus dem Stimmungsbild, Cover liegt unten links darauf */
+.hoer-kopf{max-width:960px;margin:0 auto 28px}
+.hoer-bilder{position:relative}
+.hoer-stimmung{width:100%;aspect-ratio:3/1;object-fit:cover;object-position:50% 25%;display:block;border-radius:6px}
+.hoer-cover{position:absolute;left:28px;bottom:-18px;width:min(28%,230px);display:block;box-shadow:0 8px 24px #0006;outline:4px solid #fff}
+.hoer-nachweis{font-size:12px;color:#6b6258;margin:6px 0 0;line-height:1.4}
+.mit-cover .hoer-nachweis{padding-left:calc(min(28%,230px) + 48px);min-height:18px}
+.hoertipp-seite .entry.wide{max-width:760px;margin:0 auto}
+@media (max-width:700px){.hoer-stimmung{aspect-ratio:16/9}.hoer-cover{left:14px;width:36%;bottom:-14px;outline-width:3px}.mit-cover .hoer-nachweis{padding-left:calc(36% + 28px)}}

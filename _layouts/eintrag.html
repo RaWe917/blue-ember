@@ -5,9 +5,16 @@ layout: default
 {%- comment -%} Angeheftete Übersichten: Bild klein links, Liste rechts (wie bei Alben) {%- endcomment -%}
 {%- assign seitlich = album -%}{%- if page.angeheftet == true or page.bild_seitlich == true -%}{%- assign seitlich = true -%}{%- endif -%}
 {%- comment -%} Hörtipp: Stimmungsbild groß oben über dem Beitrag, Cover (falls freigegeben) links neben dem Text {%- endcomment -%}
-{%- assign hoertipp = false -%}{%- if page.rubrik == "Hörtipp" -%}{%- assign hoertipp = true -%}{%- assign seitlich = false -%}{%- if page.cover and page.cover != "" -%}{%- assign seitlich = true -%}{%- endif -%}{%- endif -%}
+{%- assign hoertipp = false -%}{%- if page.rubrik == "Hörtipp" -%}{%- assign hoertipp = true -%}{%- assign seitlich = false -%}{%- endif -%}
 <div class="wrap page{% if page.rubrik == "Hörtipp" %} hoertipp-seite{% endif %}">
-  {% if hoertipp and page.bild and page.bild != "" %}<figure class="bild stimmungsbild"><img src="{{ page.bild | relative_url }}" alt="">{% if page.bildnachweis and page.bildnachweis != "" %}<figcaption>{{ page.bildnachweis }}</figcaption>{% endif %}</figure>{% endif %}
+  {% if hoertipp and page.bild and page.bild != "" %}{%- assign mitcover = false -%}{%- if page.cover and page.cover != "" -%}{%- assign mitcover = true -%}{%- endif -%}
+  <div class="hoer-kopf{% if mitcover %} mit-cover{% endif %}">
+    <div class="hoer-bilder">
+      <img class="hoer-stimmung" src="{{ page.bild | relative_url }}" alt="">
+      {% if mitcover %}<img class="hoer-cover" src="{{ page.cover | relative_url }}" alt="Cover: {{ page.kuenstler | escape }} – {{ page.title | escape }}">{% endif %}
+    </div>
+    <p class="hoer-nachweis">{% if mitcover and page.cover_nachweis and page.cover_nachweis != "" %}{{ page.cover_nachweis }}{% if page.bildnachweis and page.bildnachweis != "" %} · {% endif %}{% endif %}{% if page.bildnachweis and page.bildnachweis != "" %}{% if mitcover %}Hintergrund: {% endif %}{{ page.bildnachweis }}{% endif %}</p>
+  </div>{% endif %}
   <article class="entry{% unless seitlich %} wide{% endunless %}">
     {% if hoertipp %}{% if seitlich %}<figure class="bild cover-klein"><img src="{{ page.cover | relative_url }}" alt="Cover: {{ page.kuenstler | escape }} – {{ page.title | escape }}">{% if page.cover_nachweis and page.cover_nachweis != "" %}<figcaption>{{ page.cover_nachweis }}</figcaption>{% endif %}</figure>{% endif %}{% elsif seitlich and page.bild %}<figure class="bild"><img src="{{ page.bild | relative_url }}" alt="{% if album %}Cover: {{ page.kuenstler | escape }} – {{ page.title | escape }}{% endif %}">{% if page.bildnachweis and page.bildnachweis != "" %}<figcaption>{{ page.bildnachweis }}</figcaption>{% endif %}</figure>{% endif %}
     <div class="text">
