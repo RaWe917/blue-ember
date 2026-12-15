@@ -8,12 +8,11 @@ layout: default
 {%- assign hoertipp = false -%}{%- if page.rubrik == "Hörtipp" -%}{%- assign hoertipp = true -%}{%- assign seitlich = false -%}{%- endif -%}
 <div class="wrap page{% if page.rubrik == "Hörtipp" %} hoertipp-seite{% endif %}">
   {% if hoertipp and page.bild and page.bild != "" %}{%- assign mitcover = false -%}{%- if page.cover and page.cover != "" -%}{%- assign mitcover = true -%}{%- endif -%}
-  <div class="hoer-kopf{% if mitcover %} mit-cover{% endif %}">
+  <div class="hoer-kopf">
     <div class="hoer-bilder">
       <img class="hoer-stimmung{% if page.kopfbild and page.kopfbild != "" %} ganz{% endif %}" src="{% if page.kopfbild and page.kopfbild != "" %}{{ page.kopfbild | relative_url }}{% else %}{{ page.bild | relative_url }}{% endif %}" alt="">
-      {% if mitcover %}<img class="hoer-cover" src="{{ page.cover | relative_url }}" alt="Cover: {{ page.kuenstler | escape }} – {{ page.title | escape }}">{% endif %}
     </div>
-    <p class="hoer-nachweis">{% if mitcover and page.cover_nachweis and page.cover_nachweis != "" %}{{ page.cover_nachweis }}{% if page.bildnachweis and page.bildnachweis != "" %} · {% endif %}{% endif %}{% if page.bildnachweis and page.bildnachweis != "" %}{% if mitcover %}Hintergrund: {% endif %}{{ page.bildnachweis }}{% endif %}</p>
+    <p class="hoer-nachweis">{% if page.bildnachweis and page.bildnachweis != "" %}{{ page.bildnachweis }}{% endif %}</p>
   </div>{% endif %}
   <article class="entry{% unless seitlich %} wide{% endunless %}">
     {% if hoertipp %}{% if seitlich %}<figure class="bild cover-klein"><img src="{{ page.cover | relative_url }}" alt="Cover: {{ page.kuenstler | escape }} – {{ page.title | escape }}">{% if page.cover_nachweis and page.cover_nachweis != "" %}<figcaption>{{ page.cover_nachweis }}</figcaption>{% endif %}</figure>{% endif %}{% elsif seitlich and page.bild %}<figure class="bild"><img src="{{ page.bild | relative_url }}" alt="{% if album %}Cover: {{ page.kuenstler | escape }} – {{ page.title | escape }}{% endif %}">{% if page.bildnachweis and page.bildnachweis != "" %}<figcaption>{{ page.bildnachweis }}</figcaption>{% endif %}</figure>{% endif %}
@@ -29,6 +28,7 @@ layout: default
         {% if page.bild and page.bild != "" and seitlich == false %}{% unless page.youtube_vorschau and page.youtube_vorschau != "" %}<figure class="bild" style="margin:16px 0"><img src="{{ page.bild | relative_url }}" alt="" style="width:100%;height:auto">{% if page.bildnachweis and page.bildnachweis != "" %}<figcaption>{{ page.bildnachweis }}</figcaption>{% endif %}</figure>{% endunless %}{% endif %}
       {% endif %}
 
+      {% if hoertipp and page.cover and page.cover != "" %}<figure class="bild hoer-cover"><img src="{{ page.cover | relative_url }}" alt="Cover: {{ page.kuenstler | escape }} – {{ page.title | escape }}">{% if page.cover_nachweis and page.cover_nachweis != "" %}<figcaption>{{ page.cover_nachweis }}</figcaption>{% endif %}</figure>{% endif %}
       {% if page.artikel_titel and page.artikel_titel != "" %}<h2 class="textkopf">{{ page.artikel_titel }}</h2>{% endif %}
 
       {{ content }}
