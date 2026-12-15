@@ -4,9 +4,12 @@ layout: default
 {%- assign album = false -%}{%- if page.collection == "artikel" and page.kuenstler and page.kuenstler != "" -%}{%- assign album = true -%}{%- endif -%}
 {%- comment -%} Angeheftete Übersichten: Bild klein links, Liste rechts (wie bei Alben) {%- endcomment -%}
 {%- assign seitlich = album -%}{%- if page.angeheftet == true or page.bild_seitlich == true -%}{%- assign seitlich = true -%}{%- endif -%}
+{%- comment -%} Hörtipp: Stimmungsbild groß oben über dem Beitrag, Cover (falls freigegeben) links neben dem Text {%- endcomment -%}
+{%- assign hoertipp = false -%}{%- if page.rubrik == "Hörtipp" -%}{%- assign hoertipp = true -%}{%- assign seitlich = false -%}{%- if page.cover and page.cover != "" -%}{%- assign seitlich = true -%}{%- endif -%}{%- endif -%}
 <div class="wrap page{% if page.rubrik == "Hörtipp" %} hoertipp-seite{% endif %}">
-  <article class="entry{% unless seitlich and page.bild %} wide{% endunless %}">
-    {% if seitlich and page.bild %}<div class="bildspalte"><figure class="bild"><img src="{{ page.bild | relative_url }}" alt="{% if album %}Cover: {{ page.kuenstler | escape }} – {{ page.title | escape }}{% endif %}">{% if page.bildnachweis and page.bildnachweis != "" %}<figcaption>{{ page.bildnachweis }}</figcaption>{% endif %}</figure>{% if page.cover and page.cover != "" and site.cover_lage != "text" %}<figure class="bild cover-klein"><img src="{{ page.cover | relative_url }}" alt="Cover: {{ page.kuenstler | escape }} – {{ page.title | escape }}">{% if page.cover_nachweis and page.cover_nachweis != "" %}<figcaption>{{ page.cover_nachweis }}</figcaption>{% endif %}</figure>{% endif %}</div>{% endif %}
+  {% if hoertipp and page.bild and page.bild != "" %}<figure class="bild stimmungsbild"><img src="{{ page.bild | relative_url }}" alt="">{% if page.bildnachweis and page.bildnachweis != "" %}<figcaption>{{ page.bildnachweis }}</figcaption>{% endif %}</figure>{% endif %}
+  <article class="entry{% unless seitlich %} wide{% endunless %}">
+    {% if hoertipp %}{% if seitlich %}<figure class="bild cover-klein"><img src="{{ page.cover | relative_url }}" alt="Cover: {{ page.kuenstler | escape }} – {{ page.title | escape }}">{% if page.cover_nachweis and page.cover_nachweis != "" %}<figcaption>{{ page.cover_nachweis }}</figcaption>{% endif %}</figure>{% endif %}{% elsif seitlich and page.bild %}<figure class="bild"><img src="{{ page.bild | relative_url }}" alt="{% if album %}Cover: {{ page.kuenstler | escape }} – {{ page.title | escape }}{% endif %}">{% if page.bildnachweis and page.bildnachweis != "" %}<figcaption>{{ page.bildnachweis }}</figcaption>{% endif %}</figure>{% endif %}
     <div class="text">
       <p class="rubrik">{% if page.vo %}<span class="bald" data-vo="{{ page.vo | date: '%Y-%m-%d' }}" hidden>DEMNÄCHST</span> {% endif %}{% if page.rubrik == "Album" and page.vo %}<span class="neu neu-frisch" data-vo="{{ page.vo | date: '%Y-%m-%d' }}" hidden>NEU</span> {% endif %}{% if page.rubrik %}<span class="rk">{% if page.rubrik == "Hörtipp" %}Hörtipp fürs Wochenende{% elsif page.rubrik == "Anderes" %}{{ site.data.seiten.anderes.titel }}{% else %}{{ page.rubrik }}{% endif %}</span> {% endif %}<time class="dt" datetime="{{ page.date | date: '%Y-%m-%d' }}">{{ page.date | date: "%d.%m.%Y" }}</time></p>
       {% if album %}
@@ -19,7 +22,6 @@ layout: default
         {% if page.bild and page.bild != "" and seitlich == false %}{% unless page.youtube_vorschau and page.youtube_vorschau != "" %}<figure class="bild" style="margin:16px 0"><img src="{{ page.bild | relative_url }}" alt="" style="width:100%;height:auto">{% if page.bildnachweis and page.bildnachweis != "" %}<figcaption>{{ page.bildnachweis }}</figcaption>{% endif %}</figure>{% endunless %}{% endif %}
       {% endif %}
 
-      {% if page.cover and page.cover != "" and site.cover_lage == "text" %}<figure class="bild cover-text"><img src="{{ page.cover | relative_url }}" alt="Cover: {{ page.kuenstler | escape }} – {{ page.title | escape }}">{% if page.cover_nachweis and page.cover_nachweis != "" %}<figcaption>{{ page.cover_nachweis }}</figcaption>{% endif %}</figure>{% endif %}
       {% if page.artikel_titel and page.artikel_titel != "" %}<h2 class="textkopf">{{ page.artikel_titel }}</h2>{% endif %}
 
       {{ content }}
