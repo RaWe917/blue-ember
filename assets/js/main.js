@@ -52,7 +52,7 @@
   const dl = $('dates');
   if (dl && !dl.querySelector('.date')) { dl.remove(); $('nodates').hidden = false; }
 
-  // Terminliste filtern: Suche (Stadt, Künstler, Ort) und Region (Alle, Deutschland, OWL, Ausland)
+  // Terminliste filtern: Suche (Stadt, Künstler, Ort) und Region (Alle, Deutschland, OWL, Bundesländer, Ausland)
   const tf = $('tfilter');
   if (tf && $('dates')) {
     tf.hidden = false;

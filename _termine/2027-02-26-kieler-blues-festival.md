@@ -2,6 +2,7 @@
 title: "28. Internationales Kieler Blues Festival"
 datum: 2027-02-26
 stadt: Kiel
+bundesland: Schleswig-Holstein
 uhrzeit: ""
 ort: "Räucherei, Preetzer Straße 35, Kiel"
 text: "U. a. mit Sugar Queen und Chris Cain."

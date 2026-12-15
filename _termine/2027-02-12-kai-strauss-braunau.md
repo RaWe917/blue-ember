@@ -2,7 +2,7 @@
 title: "Kai Strauss & The Electric Blues Allstars"
 datum: 2027-02-12
 stadt: Braunau am Inn
-ausland: true
+bundesland: Ausland
 uhrzeit: ""
 ort: "Gugg Kulturhaus, Braunau am Inn (Österreich)"
 text: "Tour zum Album „Don't Be A Stranger“."

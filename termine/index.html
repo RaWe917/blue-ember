@@ -8,12 +8,23 @@ title: Termine
   {% include seitenkopf.html seite="termine" %}
   {%- assign monate = "Januar,Februar,März,April,Mai,Juni,Juli,August,September,Oktober,November,Dezember" | split: "," -%}
   {%- assign letzter = "" -%}
+  {%- comment -%} Bundesländer, für die es kommende Termine gibt (nur diese erscheinen in der Auswahl) {%- endcomment -%}
+  {%- assign laender = "" -%}
+  {%- for t in liste -%}{%- assign tag = t.datum | date: "%Y-%m-%d" -%}{%- if tag >= heute -%}
+    {%- assign land = t.bundesland | default: "" -%}
+    {%- if land == "" and site.data.owl.staedte contains t.stadt -%}{%- assign land = "Nordrhein-Westfalen" -%}{%- endif -%}
+    {%- if land != "" and land != "Ausland" and t.ausland != true -%}{%- assign laender = laender | append: land | append: "|" -%}{%- endif -%}
+  {%- endif -%}{%- endfor -%}
+  {%- assign laender = laender | split: "|" | uniq | sort -%}
   <form class="tfilter" id="tfilter" role="search" hidden>
     <input type="search" id="tf-suche" placeholder="Stadt, Künstler, Veranstaltungsort" aria-label="Termine durchsuchen">
     <select id="tf-region" aria-label="Region">
       <option value="alle">Alle Termine</option>
       <option value="de">Ganz Deutschland</option>
       <option value="owl">OWL</option>
+      {%- for l in laender %}
+      <option value="{{ l | slugify }}">{{ l }}</option>
+      {%- endfor %}
       <option value="ausland">Ausland</option>
     </select>
     <p class="tf-anzahl" id="tf-anzahl" aria-live="polite"></p>
@@ -24,8 +35,9 @@ title: Termine
     <section class="monat">
     <h2 class="monat-kopf">{{ monate[mi] }} {{ t.datum | date: "%Y" }}</h2>
     <ul class="dates">{% assign letzter = monat %}{% endif %}
-    {%- assign istowl = false -%}{%- if site.data.owl.staedte contains t.stadt -%}{%- assign istowl = true -%}{%- endif %}
-    <li class="date" data-tag="{{ tag }}" data-region="{% if t.ausland %}ausland{% elsif istowl %}owl de{% else %}de{% endif %}" data-suche="{{ t.title | append: ' ' | append: t.stadt | append: ' ' | append: t.ort | downcase | escape }}">
+    {%- assign istowl = false -%}{%- if site.data.owl.staedte contains t.stadt -%}{%- assign istowl = true -%}{%- endif -%}
+    {%- assign land = t.bundesland | default: "" -%}{%- if land == "" and istowl -%}{%- assign land = "Nordrhein-Westfalen" -%}{%- endif %}
+    <li class="date" data-tag="{{ tag }}" data-region="{% if t.ausland or land == "Ausland" %}ausland{% else %}de{% if istowl %} owl{% endif %}{% if land != "" %} {{ land | slugify }}{% endif %}{% endif %}" data-suche="{{ t.title | append: ' ' | append: t.stadt | append: ' ' | append: t.ort | downcase | escape }}">
       <time datetime="{{ tag }}">{{ t.datum | date: "%d.%m.%Y" }}{% if t.stadt and t.stadt != "" %}<b class="stadt">{{ t.stadt }}</b>{% if site.data.owl.staedte contains t.stadt %}<small class="owl">OWL</small>{% endif %}{% endif %}{% if t.uhrzeit and t.uhrzeit != "" %}<span>{{ t.uhrzeit }}</span>{% endif %}</time>
       <div>
         <h3>{{ t.title }}</h3>

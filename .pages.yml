@@ -59,8 +59,12 @@ content:
       - { name: title, label: Künstler / Veranstaltung, type: string, required: true }
       - { name: datum, label: Datum, type: date, required: true }
       - { name: stadt, label: "Stadt (steht links unter dem Datum)", type: string }
+      - name: bundesland
+        label: "Bundesland (für den Filter in der Terminliste; Ausland = nicht in Deutschland)"
+        type: select
+        options:
+          values: [Baden-Württemberg, Bayern, Berlin, Brandenburg, Bremen, Hamburg, Hessen, Mecklenburg-Vorpommern, Niedersachsen, Nordrhein-Westfalen, Rheinland-Pfalz, Saarland, Sachsen, Sachsen-Anhalt, Schleswig-Holstein, Thüringen, Ausland]
       - { name: uhrzeit, label: Uhrzeit (z. B. 20:00 Uhr), type: string }
-      - { name: ausland, label: "Ausland (Häkchen setzen, wenn der Termin nicht in Deutschland ist)", type: boolean }
       - { name: ort, label: Ort (Club, Stadt), type: string }
       - { name: text, label: Kurze Beschreibung, type: text }
       - { name: link, label: Link (z. B. Tickets, https://…), type: string }
