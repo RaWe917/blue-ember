@@ -2,6 +2,7 @@
 title: "Kai Strauss & The Electric Blues Allstars"
 datum: 2027-02-18
 stadt: Utrecht
+ausland: true
 uhrzeit: ""
 ort: "TivoliVredenburg, Utrecht (Niederlande)"
 text: "Tour zum Album „Don't Be A Stranger“."

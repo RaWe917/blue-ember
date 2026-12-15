@@ -52,6 +52,25 @@
   const dl = $('dates');
   if (dl && !dl.querySelector('.date')) { dl.remove(); $('nodates').hidden = false; }
 
+  // Terminliste filtern: Suche (Stadt, Künstler, Ort) und Region (Alle, Deutschland, OWL, Ausland)
+  const tf = $('tfilter');
+  if (tf && $('dates')) {
+    tf.hidden = false;
+    const suche = $('tf-suche'), region = $('tf-region');
+    const filtern = () => {
+      const q = suche.value.trim().toLowerCase(), r = region.value;
+      let treffer = 0;
+      document.querySelectorAll('#dates .date').forEach(li => {
+        const ok = (r === 'alle' || li.dataset.region.split(' ').includes(r)) && (!q || li.dataset.suche.includes(q));
+        li.hidden = !ok; if (ok) treffer++;
+      });
+      document.querySelectorAll('#dates .monat').forEach(m => { m.hidden = !m.querySelector('.date:not([hidden])'); });
+      $('tf-leer').hidden = treffer > 0;
+    };
+    suche.addEventListener('input', filtern);
+    region.addEventListener('change', filtern);
+  }
+
   // Startseite: die nächsten kommenden Termine anzeigen (PC: vier in der hohen Kachel, sonst zwei), Rest am selben Tag als Hinweis
   const tk = $('tkarte');
   if (tk) {
