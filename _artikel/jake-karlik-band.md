@@ -11,6 +11,7 @@ links:
     url: https://hortonrecords.bandcamp.com/album/jake-karlik-band
   - titel: Rezension bei Americana Highways (englisch)
     url: https://americanahighways.org/2026/10/26/review-jake-karlik-band-self-titled/
+plattenschrank: Ja, definitiv
 youtube: https://www.youtube.com/watch?v=KD1Nl0pIV4g
 bild: /assets/img/jake-karlik-band-cover.jpg
 bildnachweis: "Cover: Horton Records, mit freundlicher Genehmigung"
@@ -30,9 +31,9 @@ Die acht Eigenkompositionen der gut 35 Minuten langen Platte begeistern durchgeh
 
 Bei Americana Highways vermisst man noch jenen einen Song, der eine Band unverwechselbar macht – ihr „Ramblin’ Man“ oder „Free Bird“. Unserer Meinung nach ist das bei einem Debüt kein Makel: Die Allman Brothers haben dafür jedenfalls mehrere Alben gebraucht. Und während wir dieses Album genießen, freuen wir uns schon auf die nächste Veröffentlichung der Jake Karlik Band.
 
+**Fazit:** Ein starkes Debüt mit einer musikalischen Vielfalt, die uns absolut überzeugt hat. Und so bleibt nur noch eine letzte Frage zu beantworten:
+
 **Unsere Hörempfehlung:**  
 „The Mountain“ – der kraftvolle Opener begeistert sofort, weckt Interesse und lädt dazu ein, sich auf die musikalische Reise der Band einzulassen.
-
-**Fazit:** Ein starkes Debüt mit einer musikalischen Vielfalt, die uns absolut überzeugt hat. Und so bleibt nur noch eine letzte Frage zu beantworten:
 
 Das Album ist bei Horton Records auf LP, CD und als Download erschienen. Die physische Ausgabe ist im deutschen Handel derzeit nur eingeschränkt verfügbar.
