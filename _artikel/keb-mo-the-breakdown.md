@@ -23,7 +23,7 @@ bild_seitlich: false
 ---
 Dass Lebenskrisen produktiv sein können, dass man aus ihnen gestärkt oder zumindest wieder gefestigt hervorgehen kann, ist keine neue Erkenntnis. Nun haben wir die Möglichkeit, das Ergebnis eines solchen schwierigen Lebensabschnitts musikalisch zu erleben.
 
-Keb’ Mo’ hatte in jüngerer Zeit schwere Krisen zu bewältigen. Nach einem lebensbedrohlichen Zusammenbruch auf Tournee musste er sich einer Operation am offenen Herzen unterziehen, kurz darauf zerbrach seine langjährige Ehe. Dass das Album, auf dem er diese Erfahrungen verarbeitet, „The Breakdown“ heißt, erscheint folgerichtig.
+Keb’ Mo’ hatte in jüngerer Zeit schwere Krisen zu bewältigen. Nach einem lebensbedrohlichen Zusammenbruch auf Tournee musste er sich einer Herzoperation unterziehen, kurz darauf zerbrach seine langjährige Ehe. Dass das Album, auf dem er diese Erfahrungen verarbeitet und thematisiert, „The Breakdown“ heißt, erscheint folgerichtig.
 
 Es ist also nicht unberechtigt, dieses Album als in Teilen biografisch geprägt zu verstehen. Die Konzentration auf das Persönliche spiegelt sich auch in der reduzierten Instrumentierung wider:
 
