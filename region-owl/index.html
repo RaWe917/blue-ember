@@ -4,7 +4,14 @@ title: Region OWL
 ---
 <div class="wrap page">
   {% include seitenkopf.html seite="region_owl" %}
-  {% include artikelliste.html rubrik="Region OWL" %}
+  {% include artikelliste.html rubrik="Region OWL" band="ohne" %}
+  {%- assign bands = site.artikel | where: "rubrik", "Region OWL" | where: "bandvorstellung", true -%}
+  {% if bands.size > 0 %}
+  <section class="bands-owl">
+    <h2>Bands aus OWL stellen sich vor</h2>
+    {% include artikelliste.html rubrik="Region OWL" band="nur" %}
+  </section>
+  {% endif %}
   {%- assign owl = site.data.partner.partner | where: "owl", true -%}
   {% if owl.size > 0 %}
   <section class="partner-owl">
