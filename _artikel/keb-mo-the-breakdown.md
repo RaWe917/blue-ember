@@ -31,7 +31,7 @@ Es ist also nicht unberechtigt, dieses Album als in Teilen biografisch geprägt 
 
 Ein Mann, zurückgeworfen auf das, was ihn umtreibt – ganz in der Tradition des frühen Blues, puristisch und von persönlichen wie gesellschaftlichen Themen geprägt.
 
-Nachdenklich und reflektierend singt er von zerbrechenden Beziehungen („Fussing and Fighting“) oder von der Zeit, die ihm noch zu leben bleibt („More Yesterdays“). Bisweilen wird die eigene Krise auch humorvoll gebrochen: „Stitched Up Heart“ hat er augenzwinkernd seiner Herzchirurgin gewidmet.
+Nachdenklich und reflektierend singt er von zerbrechenden Beziehungen („Fussing and Fighting“) oder von der Zeit, die ihm noch zu leben bleibt („More Yesterdays“). Bisweilen wird die eigene gesundheitliche Krise auch mit einer Menge Humor thematisiert („Stitched Up Heart“).
 
 Mit großer Ruhe präsentiert Keb’ Mo’ seine Lieder. Ins Langweilige oder Klagende gleitet er dabei nie ab. Im Gegenteil!
 
