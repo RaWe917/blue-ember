@@ -56,6 +56,10 @@ layout: default
       </div>
       {% endif %}
 
+      {% if page.plattenschrank and page.plattenschrank != "" %}{% case page.plattenschrank %}{% when "Ja, unter Umständen" %}{% assign ps = "ja-unter-umstaenden" %}{% when "Es kann sich lohnen" %}{% assign ps = "kann-sich-lohnen" %}{% when "Ein Tipp für Neugierige" %}{% assign ps = "tipp-fuer-neugierige" %}{% when "Interessant, aber kein Muss" %}{% assign ps = "interessant-kein-muss" %}{% when "Wir nehmen es leider nicht auf" %}{% assign ps = "nehmen-wir-nicht-auf" %}{% else %}{% assign ps = "ja-definitiv" %}{% endcase %}
+      <img class="plattenschrank" src="{{ '/assets/img/plattenschrank-' | append: ps | append: '.png' | relative_url }}" alt="Gehört es in den Plattenschrank? {{ page.plattenschrank }}">
+      {% endif %}
+
       {% if page.links and page.links.size > 0 %}
       <h2>Weiterlesen</h2>
       <ul class="links">

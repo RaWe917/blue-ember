@@ -8,6 +8,7 @@ artikel_titel: "Ein Mann, eine Gitarre und …"
 links:
   - titel: Keb’ Mo’ – offizielle Website
     url: https://kebmo.com
+plattenschrank: Ja, definitiv
 youtube: https://www.youtube.com/watch?v=rn4AIrBqnxc
 bild: /assets/img/keb-mo-the-breakdown-cover.jpg
 bildnachweis: "Cover: Keb’ Mo’, Concord Records (BMG), mit freundlicher Genehmigung"
@@ -45,5 +46,3 @@ Insgesamt ist „The Breakdown“ ein ausgesprochen positives Album.
 „Every Step of the Way“
 
 Jeder Mensch ist immer das Ergebnis seines bisherigen Lebens. Einschneidende Momente, Verluste, Fehler und glückliche Entscheidungen prägen uns und machen uns zu dem, was wir sind. Jeder Schritt im Leben hinterlässt seine Spuren: „Every Step of the Way“.
-
-![Gehört es in den Plattenschrank? Ja, definitiv.](/assets/img/plattenschrank-ja-definitiv.png){: .plattenschrank}

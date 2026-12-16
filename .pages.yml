@@ -35,6 +35,11 @@ content:
           - { name: titel, label: Linktext, type: string }
           - { name: url, label: Adresse (https://…), type: string }
       - { name: youtube, label: "YouTube-Video unter dem Bericht (Link, optional)", type: string }
+      - name: plattenschrank
+        label: "Plattenschrank-Schild am Ende (nur Rezensionen, optional)"
+        type: select
+        options:
+          values: ["Ja, definitiv", "Ja, unter Umständen", "Es kann sich lohnen", "Ein Tipp für Neugierige", "Interessant, aber kein Muss", "Wir nehmen es leider nicht auf"]
       - { name: youtube_vorschau, label: "Vorschaubild für das Video (optional)", type: image }
       # Nur für die Vorschau-Karte und die Sortierung
       - { name: bild, label: "Bild / Cover (Vorschau-Karte; bei Alben auch links neben dem Artikel)", type: image }
