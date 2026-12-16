@@ -42,6 +42,20 @@ layout: default
       {{ content }}
       {% if hoertipp and page.cover and page.cover != "" %}<figure class="bild hoer-cover"><img src="{{ page.cover | relative_url }}" alt="Cover: {{ page.kuenstler | escape }} – {{ page.title | escape }}">{% if page.cover_nachweis and page.cover_nachweis != "" %}<figcaption>{{ page.cover_nachweis }}</figcaption>{% endif %}</figure>{% endif %}
       {%- endif -%}
+      {%- elsif page.plattenschrank and page.plattenschrank != "" -%}
+      {%- comment -%} Plattenschrank-Schild als abschließende Bewertung: vor „Unser Anspieltipp“ (sonst am Ende des Textes) {%- endcomment -%}
+      {% case page.plattenschrank %}{% when "Ja, unter Umständen" %}{% assign ps = "ja-unter-umstaenden" %}{% when "Es kann sich lohnen" %}{% assign ps = "kann-sich-lohnen" %}{% when "Ein Tipp für Neugierige" %}{% assign ps = "tipp-fuer-neugierige" %}{% when "Interessant, aber kein Muss" %}{% assign ps = "interessant-kein-muss" %}{% when "Wir nehmen es leider nicht auf" %}{% assign ps = "nehmen-wir-nicht-auf" %}{% else %}{% assign ps = "ja-definitiv" %}{% endcase %}
+      {%- capture schild -%}<img class="plattenschrank" src="{{ '/assets/img/plattenschrank-' | append: ps | append: '.png' | relative_url }}" alt="Gehört es in den Plattenschrank? {{ page.plattenschrank }}">{%- endcapture -%}
+      {%- assign marke = '<p><strong>Unser Anspieltipp' -%}
+      {%- if content contains marke -%}
+      {%- assign teile = content | split: marke -%}
+      {{ teile[0] }}
+      {{ schild }}
+      {% for t in teile offset:1 %}{{ marke }}{{ t }}{% endfor %}
+      {%- else -%}
+      {{ content }}
+      {{ schild }}
+      {%- endif -%}
       {%- else %}
       {{ content }}
       {%- endif %}
@@ -54,10 +68,6 @@ layout: default
           <a class="yt-info" href="{{ '/datenschutz/' | relative_url }}">Weitere Informationen in der Datenschutzerklärung.</a>
         </button>
       </div>
-      {% endif %}
-
-      {% if page.plattenschrank and page.plattenschrank != "" %}{% case page.plattenschrank %}{% when "Ja, unter Umständen" %}{% assign ps = "ja-unter-umstaenden" %}{% when "Es kann sich lohnen" %}{% assign ps = "kann-sich-lohnen" %}{% when "Ein Tipp für Neugierige" %}{% assign ps = "tipp-fuer-neugierige" %}{% when "Interessant, aber kein Muss" %}{% assign ps = "interessant-kein-muss" %}{% when "Wir nehmen es leider nicht auf" %}{% assign ps = "nehmen-wir-nicht-auf" %}{% else %}{% assign ps = "ja-definitiv" %}{% endcase %}
-      <img class="plattenschrank" src="{{ '/assets/img/plattenschrank-' | append: ps | append: '.png' | relative_url }}" alt="Gehört es in den Plattenschrank? {{ page.plattenschrank }}">
       {% endif %}
 
       {% if page.links and page.links.size > 0 %}

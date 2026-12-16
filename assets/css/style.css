@@ -295,4 +295,4 @@ main:has(.hoertipp-seite){background:#e3ebf3}
 #tf-leer{margin-top:24px}
 .tf-anzahl{flex-basis:100%;margin:0;font-size:14px;color:var(--muted);min-height:1em}
 #dates .date[hidden],#dates .monat[hidden]{display:none}
-.plattenschrank{width:240px;max-width:100%;margin:1.8em auto .3em}
+.plattenschrank{width:240px;max-width:100%;margin:1.6em auto 1.6em}
