@@ -1,19 +1,22 @@
 ---
 rubrik: Album
+bandvorstellung: false
 kuenstler: Keb’ Mo’
 title: The Breakdown
 label: Concord Records
 vo: 2026-08-21
-artikel_titel: "Ein Mann, eine Gitarre und …"
+artikel_titel: Ein Mann, eine Gitarre und …
 links:
   - titel: Keb’ Mo’ – offizielle Website
     url: https://kebmo.com
-plattenschrank: Ja, definitiv
 youtube: https://www.youtube.com/watch?v=rn4AIrBqnxc
+plattenschrank: Ja, definitiv
 bild: /assets/img/keb-mo-the-breakdown-cover.jpg
 bildnachweis: "Cover: Keb’ Mo’, Concord Records (BMG), mit freundlicher Genehmigung"
-kurztext: "Nach Herzoperation und Trennung kehrt Keb’ Mo’ zu Stimme und Gitarre zurück: ein ruhiges, nachdenkliches und zuversichtliches Album."
-date: 2026-12-16 18:00:00
+kurztext: >-
+  Nach Herzoperation und Trennung kehrt Keb’ Mo’ zu Stimme und Gitarre zurück:
+  ein ruhiges, nachdenkliches und zuversichtliches Album.
+date: 2026-12-16
 published: true
 angeheftet: false
 bild_seitlich: false
@@ -40,7 +43,8 @@ Auch wenn das Album auf persönlichen Krisen fußt und sie thematisiert, bleibt 
 
 Sucht man unbedingt das Haar in der Suppe, könnte man anführen, dass trotz unterschiedlicher Tempi bei manchen Hörern der Eindruck einer gewissen Eintönigkeit entstehen könnte. Wir lassen das beiseite, weil das Gesamtkonzept stimmig ist und ein allzu deutliches Ausbrechen aus der Grundstimmung eher hinderlich wäre. Auf diese Art der Abwechslung zu verzichten, war die richtige Entscheidung.
 
-Insgesamt ist „The Breakdown“ ein ausgesprochen positives Album.
+Insgesamt ist „The Breakdown“ ein ausgesprochen positives Album.   
+Und deshalb fällt es uns leicht, die entscheidenden Frage zu beantworten:
 
 **Unser Anspieltipp:**
 „Every Step of the Way“
