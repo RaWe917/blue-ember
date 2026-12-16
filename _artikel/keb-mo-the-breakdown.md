@@ -14,8 +14,8 @@ plattenschrank: Ja, definitiv
 bild: /assets/img/keb-mo-the-breakdown-cover.jpg
 bildnachweis: "Cover: Keb’ Mo’, Concord Records (BMG), mit freundlicher Genehmigung"
 kurztext: >-
-  Nach Herzoperation und Trennung kehrt Keb’ Mo’ zu Stimme und Gitarre zurück:
-  ein ruhiges, nachdenkliches und zuversichtliches Album.
+  Nach einer schweren Zeit kehrt Keb’ Mo’ mit einem ruhigen, nachdenklichen und
+  zugleich zuversichtlichen Album zurück.
 date: 2026-12-16
 published: true
 angeheftet: false
