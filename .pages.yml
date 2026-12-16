@@ -36,7 +36,7 @@ content:
           - { name: url, label: Adresse (https://…), type: string }
       - { name: youtube, label: "YouTube-Video unter dem Bericht (Link, optional)", type: string }
       - name: plattenschrank
-        label: "Plattenschrank-Schild (nur Rezensionen, optional; steht vor „Unser Anspieltipp“)"
+        label: "Plattenschrank-Schild (nur Rezensionen, optional; steht vor „Unser Anspieltipp“ bzw. „Hörempfehlung“)"
         type: select
         options:
           values: ["Ja, definitiv", "Ja, unter Umständen", "Es kann sich lohnen", "Ein Tipp für Neugierige", "Interessant, aber kein Muss", "Wir nehmen es leider nicht auf"]

@@ -47,6 +47,7 @@ layout: default
       {% case page.plattenschrank %}{% when "Ja, unter Umständen" %}{% assign ps = "ja-unter-umstaenden" %}{% when "Es kann sich lohnen" %}{% assign ps = "kann-sich-lohnen" %}{% when "Ein Tipp für Neugierige" %}{% assign ps = "tipp-fuer-neugierige" %}{% when "Interessant, aber kein Muss" %}{% assign ps = "interessant-kein-muss" %}{% when "Wir nehmen es leider nicht auf" %}{% assign ps = "nehmen-wir-nicht-auf" %}{% else %}{% assign ps = "ja-definitiv" %}{% endcase %}
       {%- capture schild -%}<img class="plattenschrank" src="{{ '/assets/img/plattenschrank-' | append: ps | append: '.png' | relative_url }}" alt="Gehört es in den Plattenschrank? {{ page.plattenschrank }}">{%- endcapture -%}
       {%- assign marke = '<p><strong>Unser Anspieltipp' -%}
+      {%- unless content contains marke -%}{%- assign marke = '<p><strong>Hörempfehlung' -%}{%- endunless -%}
       {%- if content contains marke -%}
       {%- assign teile = content | split: marke -%}
       {{ teile[0] }}

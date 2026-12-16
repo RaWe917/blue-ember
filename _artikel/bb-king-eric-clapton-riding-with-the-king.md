@@ -10,6 +10,7 @@ links:
     url: http://vynl.me/sil
   - titel: Riding with the King bei Wikipedia (englisch, mit Kritikenübersicht)
     url: https://en.wikipedia.org/wiki/Riding_with_the_King_(B._B._King_and_Eric_Clapton_album)
+plattenschrank: Ja, unter Umständen
 youtube: https://www.youtube.com/watch?v=gbTz-3KI-Eg
 bild: /assets/img/riding-with-the-king-mofi-cover.jpg
 bildnachweis: "Cover: Mobile Fidelity Sound Lab, mit freundlicher Genehmigung"
