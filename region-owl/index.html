@@ -8,7 +8,8 @@ title: Region OWL
   {%- assign bands = site.artikel | where: "rubrik", "Region OWL" | where: "bandvorstellung", true -%}
   {% if bands.size > 0 %}
   <section class="bands-owl">
-    <h2>Bands aus OWL stellen sich vor</h2>
+    <h2>Wir sind …</h2>
+    <p class="bands-unter">Bands aus OWL stellen sich vor</p>
     {% include artikelliste.html rubrik="Region OWL" band="nur" %}
   </section>
   {% endif %}
