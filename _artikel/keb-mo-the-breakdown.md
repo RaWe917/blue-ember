@@ -8,6 +8,7 @@ artikel_titel: "Ein Mann, eine Gitarre und …"
 links:
   - titel: Keb’ Mo’ – offizielle Website
     url: https://kebmo.com
+youtube: https://www.youtube.com/watch?v=rn4AIrBqnxc
 bild: /assets/img/keb-mo-the-breakdown-cover.jpg
 bildnachweis: "Cover: Keb’ Mo’, Concord Records (BMG), mit freundlicher Genehmigung"
 kurztext: "Nach Herzoperation und Trennung kehrt Keb’ Mo’ zu Stimme und Gitarre zurück: ein ruhiges, nachdenkliches und zuversichtliches Album."
