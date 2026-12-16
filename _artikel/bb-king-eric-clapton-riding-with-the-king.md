@@ -6,10 +6,13 @@ label: Mobile Fidelity Sound Lab (Neuauflage)
 vo: 2027-01-22
 artikel_titel: "Vorankündigung: Das Gipfeltreffen von 2000 neu auf Vinyl"
 links:
+  - titel: Riding with the King bei Mobile Fidelity / Music Direct (LP)
+    url: http://vynl.me/sil
   - titel: Riding with the King bei Wikipedia (englisch, mit Kritikenübersicht)
     url: https://en.wikipedia.org/wiki/Riding_with_the_King_(B._B._King_and_Eric_Clapton_album)
 youtube: https://www.youtube.com/watch?v=gbTz-3KI-Eg
-bild: /assets/img/schallplatte-gitarre-neuauflage.jpg
+bild: /assets/img/riding-with-the-king-mofi-cover.jpg
+bildnachweis: "Cover: Mobile Fidelity Sound Lab, mit freundlicher Genehmigung"
 kurztext: "Vorankündigung: Das gemeinsame Album von B.B. King und Eric Clapton aus dem Jahr 2000 erscheint voraussichtlich im Januar 2027 neu als Doppel-LP bei Mobile Fidelity."
 date: 2026-12-12
 published: true
