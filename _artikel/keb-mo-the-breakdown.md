@@ -43,7 +43,7 @@ Auch wenn das Album auf persönlichen Krisen fußt und sie thematisiert, bleibt 
 
 Sucht man unbedingt das Haar in der Suppe, könnte man anführen, dass trotz unterschiedlicher Tempi bei manchen Hörern der Eindruck einer gewissen Eintönigkeit entstehen könnte. Wir lassen das beiseite, weil das Gesamtkonzept stimmig ist und ein allzu deutliches Ausbrechen aus der Grundstimmung eher hinderlich wäre. Auf diese Art der Abwechslung zu verzichten, war die richtige Entscheidung.
 
-**Insgesamt ist „The Breakdown“ ein ausgesprochen positives Album.**
+**Letztendlich ist „The Breakdown“ ein ausgesprochen positives Album.**
 
 Abschließend fällt es uns leicht, die entscheidende Frage zu beantworten:
 
