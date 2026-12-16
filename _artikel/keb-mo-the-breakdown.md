@@ -37,14 +37,14 @@ Mit großer Ruhe präsentiert Keb’ Mo’ seine Lieder. Ins Langweilige oder Kl
 
 Bei aller Ruhe strahlt nicht nur die Musik eine Menge Zuversicht aus, auch in den Texten findet sich diese Haltung wieder. Dankbarkeit („Every Step of the Way“) und Halt im Glauben („Hand It Over“) finden ebenso ihren Platz auf dem Album wie das hoffnungsvolle „One Day Away“.
 
-Getragen wird die Stimmung zudem von seiner sehr warmen Stimme und seinem virtuosen Gitarrenspiel. Nur selten holt er sich Verstärkung: Bei „They Don’t Make ’Em Like They Used To“ kommen Mundharmonika und das Vokalensemble Take 6 hinzu, bei „Hand It Over“ der Soweto Gospel Choir.
+Getragen wird die Stimmung zudem von seiner sehr warmen Stimme und seinem virtuosen Gitarrenspiel. Nur an zwei Stellen erweitert sich das Klangbild: Bei „They Don’t Make ’Em Like They Used To“ greift er zusätzlich zur Mundharmonika, begleitet vom Vokalensemble Take 6; bei „Hand It Over“ ist der Soweto Gospel Choir zu hören.
 
-Auch wenn das Album auf persönlichen Krisen fußt und sie thematisiert, bleibt es nicht auf dieser Ebene stehen, sondern nimmt sie zum Anlass, eine veränderte Sicht auf das Leben zu entwickeln.
+Auch wenn das Album auf persönlichen Krisen fußt und sie thematisiert, bleibt es nicht auf dieser Ebene stehen, sondern nimmt sie zum Anlass, eine veränderte Sicht auf das Leben und das, was wichtig ist, zu entwickeln.
 
 Sucht man unbedingt das Haar in der Suppe, könnte man anführen, dass trotz unterschiedlicher Tempi bei manchen Hörern der Eindruck einer gewissen Eintönigkeit entstehen könnte. Wir lassen das beiseite, weil das Gesamtkonzept stimmig ist und ein allzu deutliches Ausbrechen aus der Grundstimmung eher hinderlich wäre. Auf diese Art der Abwechslung zu verzichten, war die richtige Entscheidung.
 
 Insgesamt ist „The Breakdown“ ein ausgesprochen positives Album.   
-Und deshalb fällt es uns leicht, die entscheidenden Frage zu beantworten:
+Und deshalb fällt es uns leicht, die entscheidende Frage zu beantworten:
 
 **Unser Anspieltipp:**
 „Every Step of the Way“
