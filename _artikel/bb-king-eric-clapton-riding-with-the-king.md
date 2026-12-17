@@ -12,7 +12,7 @@ links:
     url: https://en.wikipedia.org/wiki/Riding_with_the_King_(B._B._King_and_Eric_Clapton_album)
 plattenschrank: Ja, unter Umständen
 youtube: https://www.youtube.com/watch?v=gbTz-3KI-Eg
-bild: /assets/img/riding-with-the-king-mofi-cover.jpg
+bild: /assets/img/riding-with-the-king-mofi-cover-2.jpg
 bildnachweis: "Cover: Mobile Fidelity Sound Lab, mit freundlicher Genehmigung"
 kurztext: "Vorankündigung: Das gemeinsame Album von B.B. King und Eric Clapton aus dem Jahr 2000 erscheint voraussichtlich im Januar 2027 neu als Doppel-LP bei Mobile Fidelity."
 date: 2026-12-12
