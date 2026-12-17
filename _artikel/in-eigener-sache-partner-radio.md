@@ -1,7 +1,7 @@
 ---
 rubrik: In eigener Sache
 bandvorstellung: false
-title: "Wir präsentieren unseren offiziellen Partner: Radio Blues&Rock Garage"
+title: "Wir präsentieren unseren neuen Partner: Radio Blues&Rock Garage"
 vo: 2026-12-17
 bild: /assets/img/partner-radio-blues-rock-garage-quadrat.jpg
 kurztext: Das Internetradio für Blues und Rock ist Partner von Blue Ember.
