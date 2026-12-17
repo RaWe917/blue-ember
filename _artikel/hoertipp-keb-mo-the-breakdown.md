@@ -20,7 +20,7 @@ published: true
 angeheftet: false
 bild_seitlich: false
 ---
-Beim Hörtipp für dieses Wochenende bleiben wir bei einem Album, das wir diese Woche ausführlich vorgestellt haben: „The Breakdown“ von Keb’ Mo’. Wer sich dem Album mit seiner stark reduzierten Instrumentierung widmen will, kann sehr viel Positives aus dem Wochenende mitnehmen und gestärkt und etwas gelassener in die letzte – zuweilen hektische – Vorweihnachtszeit starten. Ein Album, das die Ruhe verlangt, die man am Wochenende hoffentlich finden wird.
+Beim Hörtipp für dieses Wochenende bleiben wir bei einem Album, das wir diese Woche [ausführlich vorgestellt](/artikel/keb-mo-the-breakdown/) haben: „The Breakdown“ von Keb’ Mo’. Wer sich dem Album mit seiner stark reduzierten Instrumentierung widmen will, kann sehr viel Positives aus dem Wochenende mitnehmen und gestärkt und etwas gelassener in die letzte – zuweilen hektische – Vorweihnachtszeit starten. Ein Album, das die Ruhe verlangt, die man am Wochenende hoffentlich finden wird.
 
 **Anspieltipp: „More Yesterdays“**
 
