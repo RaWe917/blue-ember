@@ -148,6 +148,7 @@ content:
           - { name: logo, label: Logo, type: image }
           - { name: text, label: "Kurzbeschreibung (2–3 Sätze)", type: text }
           - { name: link, label: "Webseite (https://…)", type: string }
+          - { name: link2, label: "Weiterer Link, z. B. Radiostream (https://…, leer = kein Link)", type: string }
           - { name: facebook, label: "Facebook-Seite oder -Gruppe (https://…, leer = kein Link)", type: string }
           - { name: owl, label: "Aus OWL (erscheint zusätzlich auf der Seite Region OWL unter „Partner in OWL“)", type: boolean }
 

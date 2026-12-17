@@ -4,7 +4,8 @@
 partner:
   - name: Radio Blues&Rock Garage
     logo: /assets/img/partner-radio-blues-rock-garage.jpg
-    text: "Dein Sender für Blues und Rock. Das Internetradio bei laut.fm bringt an mehreren Abenden pro Woche eigene Sendungen verschiedener Moderatoren, etwa „Gerds Blues Garage“, „Leo's Bluesland“ und vieles mehr."
+    text: "Dein Sender für Blues und Rock. Das Internetradio bringt an mehreren Abenden pro Woche eigene Sendungen verschiedener Moderatoren, etwa „Gerds Blues Garage“, „Leo's Bluesland“ und vieles mehr."
     link: https://bluesundrockgarage.de/
+    link2: https://laut.fm/bluesundrockgarage
     facebook: https://www.facebook.com/groups/793128550733961/
     owl: false
