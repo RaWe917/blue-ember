@@ -7,6 +7,8 @@ date: 2026-12-17 18:00:00
 ---
 **Radio Blues&Rock Garage** ist der Sender für Blues und Rock. An mehreren Abenden pro Woche gestalten dort verschiedene Moderatoren eigene Sendungen, etwa „Gerds Blues Garage“ oder „Leo's Bluesland“.
 
+Uns verbindet dasselbe Anliegen: dem Blues mehr Gehör zu verschaffen. Deshalb wollen wir uns gegenseitig unterstützen.
+
 Herzlich willkommen und vielen Dank für die Partnerschaft!
 
 - [Reinhören bei laut.fm](https://laut.fm/bluesundrockgarage)
