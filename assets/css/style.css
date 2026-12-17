@@ -96,6 +96,14 @@ footer .logo{padding-right:clamp(16px,3vw,36px);border-right:1.5px solid #ffffff
 footer ul{display:flex;gap:clamp(16px,3vw,36px);list-style:none;margin:0;padding:0;flex-wrap:wrap}
 footer ul a{text-decoration:none}
 footer ul a:hover{color:var(--ember)}
+.fpartner .wrap{display:flex;align-items:center;gap:clamp(16px,3vw,36px);min-height:0;padding-top:16px;padding-bottom:18px;flex-wrap:wrap}
+.fpartner.linie{border-top:2px solid var(--ember)}
+.fpartner.orange{background:var(--ember)}
+footer .fpartner .fp-label{font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;text-decoration:none;color:var(--ember)}
+footer .fpartner.orange .fp-label{color:var(--navy)}
+footer .fpartner ul{gap:20px;align-items:center}
+.fpartner img{display:block;height:56px;width:auto;border-radius:4px}
+.fpartner a:hover img{opacity:.85}
 .social{margin-left:auto;display:flex;gap:4px}
 .social svg{fill:currentColor;stroke:none}
 

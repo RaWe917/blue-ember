@@ -81,6 +81,20 @@
     </div>
     {% endif %}
   </div>
+  {%- comment -%} Partnerlogos: eigene Zeile im Seitenfuß, sobald es Partner mit Logo gibt {%- endcomment -%}
+  {%- assign plogos = site.data.partner.partner | where_exp: "p", "p.logo and p.logo != ''" -%}
+  {% if plogos.size > 0 %}
+  <div class="fpartner linie">
+    <div class="wrap">
+      <a class="fp-label" href="{{ '/partner/' | relative_url }}">Unsere Partner</a>
+      <ul>
+        {%- for p in plogos %}
+        <li><a href="{% if p.link and p.link != '' %}{{ p.link }}{% else %}{{ '/partner/' | relative_url }}{% endif %}" rel="noopener" title="{{ p.name }}"><img src="{{ p.logo | relative_url }}" alt="Logo {{ p.name }}" loading="lazy"></a></li>
+        {%- endfor %}
+      </ul>
+    </div>
+  </div>
+  {% endif %}
 </footer>
 <script src="{{ '/assets/js/main.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
 </body>
