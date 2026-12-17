@@ -279,6 +279,11 @@ a.tk-item:hover{text-decoration:underline}
 .card.hoertipp>*:not(:first-child){margin-left:12px;margin-right:12px}
 .card.hoertipp .rubrik .rk{color:#2f5f93;font-weight:600}
 .card.hoertipp .meta{display:none}
+/* In eigener Sache: gedeckt abgesetzte Karte */
+.card.eigene{background:var(--eig-bg);border-bottom:3px solid var(--eig-linie);padding-bottom:14px}
+.card.eigene>*:not(:first-child){margin-left:12px;margin-right:12px}
+.card.eigene .rubrik .rk{color:var(--eig-text);font-weight:600}
+:root{--eig-bg:#e4e8dd;--eig-linie:#6f8460;--eig-text:#4d6240}
 .yt:not(:has(iframe)){aspect-ratio:auto;min-height:min(405px,56.25vw)}
 /* Hörtipp-Artikelseite im gleichen Hellblau wie die Karte */
 main:has(.hoertipp-seite){background:#e3ebf3}
