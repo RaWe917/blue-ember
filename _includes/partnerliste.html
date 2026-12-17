@@ -7,7 +7,7 @@
     <div class="ptext">
       <h3>{{ p.name }}</h3>
       {% if p.text and p.text != "" %}<p>{{ p.text | newline_to_br }}</p>{% endif %}
-      {% if p.link and p.link != "" %}<p><a href="{{ p.link }}" rel="noopener">{{ p.link | remove: "https://" | remove: "http://" | remove: "www." | split: "/" | first }}</a></p>{% endif %}
+      {% if p.link and p.link != "" %}<p><a href="{{ p.link }}" rel="noopener">{{ p.link | remove: "https://" | remove: "http://" | remove: "www." | split: "/" | first }}</a>{% if p.facebook and p.facebook != "" %} · <a href="{{ p.facebook }}" rel="noopener">Facebook</a>{% endif %}</p>{% elsif p.facebook and p.facebook != "" %}<p><a href="{{ p.facebook }}" rel="noopener">Facebook</a></p>{% endif %}
     </div>
   </li>
 {%- endfor %}
