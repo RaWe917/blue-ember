@@ -82,7 +82,7 @@
     {% endif %}
   </div>
   {%- comment -%} Partnerlogos: eigene Zeile im Seitenfuß, sobald es Partner mit Logo gibt {%- endcomment -%}
-  {%- assign plogos = site.data.partner.partner | where_exp: "p", "p.logo and p.logo != ''" -%}
+  {%- assign plogos = site.data.partner.partner | where_exp: "p", "p.logo != nil" | where_exp: "p", "p.logo != ''" -%}
   {% if plogos.size > 0 %}
   <div class="fpartner linie">
     <div class="wrap">
