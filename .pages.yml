@@ -165,6 +165,7 @@ content:
           - { name: bild_handy, label: "Bild fürs Handy (optional, z. B. engerer Ausschnitt)", type: image }
           - { name: bildbeschreibung, label: Bildbeschreibung, type: string }
           - { name: text_unten, label: "Text unter dem Bild (statt darauf)", type: boolean }
+          - { name: abtoenen, label: "Bild mit Blau abtönen (Bild scheint nur leicht durch)", type: boolean }
           - { name: titel, label: Überschrift, type: string }
           - { name: text, label: Text, type: text }
           - { name: button, label: Button-Text, type: string }

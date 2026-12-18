@@ -1,5 +1,6 @@
 hero:
-  bild: /assets/img/hero-geschichte-breit.jpg
+  bild: /assets/img/hero-geschichte.jpg
+  abtoenen: true
   bild_handy: /assets/img/hero-geschichte-handy.jpg
   text_unten: false
   bildbeschreibung: Bildleiste durch die Geschichte des Blues, von den Anfängen bis zur Bühne heute

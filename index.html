@@ -3,7 +3,7 @@ layout: default
 title: Startseite
 ---
 {%- assign s = site.data.startseite -%}{%- assign heute0 = site.time | date: "%Y-%m-%d" -%}
-<section class="hero{% if s.hero.text_unten %} unten{% endif %}" id="neuheiten">
+<section class="hero{% if s.hero.text_unten %} unten{% endif %}{% if s.hero.abtoenen %} abgetoent{% endif %}" id="neuheiten">
   {%- comment -%} Das Startbild wird nie beschnitten: volle Breite, Höhe automatisch {%- endcomment -%}
   <picture>{% if s.hero.bild_handy and s.hero.bild_handy != "" %}<source media="(max-width:900px)" srcset="{{ s.hero.bild_handy | relative_url }}">{% endif %}<img src="{{ s.hero.bild | relative_url }}" alt="{{ s.hero.bildbeschreibung | escape }}"></picture>
   <div class="hero-text">
