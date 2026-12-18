@@ -13,13 +13,13 @@ links:
   - titel: "Alle Bluestermine in OWL"
     url: /termine/?region=owl
 ---
-Blues auf Top-Niveau darf man erwarten, wenn am **Samstag, 20. März 2027**, in der Stadthalle Gütersloh das 5. Gütersloher Bluesfestival stattfindet. Unter dem Titel „Shades of Blues“ stehen an diesem Abend drei Acts auf der Bühne. Beginn ist um 19:30 Uhr. Als Bluesfan in OWL kann man nur froh sein, dass dem Publikum in Gütersloh ein derart hochkarätiges Programm geboten wird, das ganz bestimmt auch Bluesfans weit über die Grenzen Ostwestfalen-Lippes hinaus anziehen dürfte. Wer Karten möchte, kommt über den Link am Ende des Artikels direkt zum Kartenverkauf der Stadthalle.
+Blues auf Top-Niveau darf man erwarten, wenn am **Samstag, 20. März 2027**, in der Stadthalle Gütersloh das 5. Gütersloher Bluesfestival stattfindet. Unter dem Titel „Shades of Blues“ stehen an diesem Abend drei Acts auf der Bühne: die 3 OWL Troubadours, Justina Lee Brown & Band und die Boogie Boys. Beginn ist um 19:30 Uhr. Als Bluesfan in OWL kann man nur froh sein, dass dem Publikum in Gütersloh ein derart hochkarätiges Programm geboten wird, das ganz bestimmt auch Bluesfans weit über die Grenzen Ostwestfalen-Lippes hinaus anziehen dürfte. Wer Karten möchte, kommt über den Link am Ende des Artikels direkt zum Kartenverkauf der Stadthalle.
 
 Kurzinfos zu den Künstlern folgen hier:
 
 ## 3 OWL Troubadours
 
-Drei Musiker aus Ostwestfalen-Lippe teilen sich die Bühne: Bad Temper Joe, Michael van Merwyk und Richie Arndt.
+Den Abend eröffnen die 3 OWL Troubadours. Hinter dem Namen stehen drei Musiker aus Ostwestfalen-Lippe, die in Gütersloh zum ersten Mal zu dritt gemeinsam auf der Bühne stehen: Bad Temper Joe, Michael van Merwyk und Richie Arndt. Hier stellen wir sie einzeln vor.
 
 <div class="kuenstler"><figure class="bild"><img src="/assets/img/guetersloh-2027-btj.jpg" alt="Bad Temper Joe mit Gitarre"><figcaption>5. Gütersloher Bluesfestival · Bad Temper Joe · Foto: Nico Dreier</figcaption></figure><div class="kuenstler-text" markdown="1">
 
