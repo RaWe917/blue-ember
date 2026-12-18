@@ -1,7 +1,7 @@
 hero:
   bild: /assets/img/hero-geschichte3.jpg
   abtoenen: true
-  bild_handy: /assets/img/hero-geschichte3-handy.jpg
+  bild_handy: /assets/img/hero-geschichte3-mobil.jpg
   text_unten: false
   bildbeschreibung: Bildleiste durch die Geschichte des Blues, von den Anfängen bis zur Bühne heute
   titel: Blues entdecken.
