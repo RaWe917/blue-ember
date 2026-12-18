@@ -22,7 +22,7 @@ Drei Musiker aus Ostwestfalen-Lippe teilen sich die Bühne: Bad Temper Joe, Mich
 <div class="kuenstler"><figure class="bild"><img src="/assets/img/guetersloh-2027-btj.jpg" alt="Bad Temper Joe mit Gitarre"><figcaption>5. Gütersloher Bluesfestival · Bad Temper Joe · Foto: Nico Dreier</figcaption></figure><div class="kuenstler-text" markdown="1">
 
 **Bad Temper Joe**  
-Der gebürtige Bielefelder spielt akustischen Blues mit Gitarre und Slide. 2020 stand er als einziger europäischer Act im Finale der International Blues Challenge in Memphis, 2022 gewann er die German Blues Challenge.
+Der gebürtige Bielefelder spielt akustischen Blues mit Gitarre und Slide. 2020 erreichte er als einziger Vertreter einer europäischen Bluesgesellschaft das Finale der International Blues Challenge in Memphis. 2022 gewann er mit seiner Band die German Blues Challenge.
 
 **Neuestes Album:** „The Acoustic Blues Guitar Revue Vol. II (Original Songs of Bad Temper Joe)“, erschienen am 18. Dezember 2026 bei Timezone Records.
 
@@ -50,9 +50,9 @@ Er griff 1971 mit 13 Jahren zur Gitarre, damals mit Vorbildern wie Rory Gallaghe
 
 <div class="kuenstler"><figure class="bild"><img src="/assets/img/guetersloh-2027-brown.jpg" alt="Justina Lee Brown"><figcaption>5. Gütersloher Bluesfestival · Justina Lee Brown · Foto: Justina Lee Brown</figcaption></figure><div class="kuenstler-text" markdown="1">
 
-Die Sängerin wuchs in Lagos in Nigeria auf und fand in Europa zu Soul, Funk und Blues. Mit ihrer Band in der Schweiz gewann sie 2019 die Swiss Blues Challenge, später wurde sie mit dem Swiss Blues Award ausgezeichnet.
+Die Sängerin wuchs in Lagos in Nigeria auf und verbindet afrikanische musikalische Einflüsse mit Soul, Funk und Blues. Mit ihrer Schweizer Band gewann sie 2019 die Swiss Blues Challenge. 2024 wurde sie mit dem Swiss Blues Award ausgezeichnet.
 
-**Neuestes Album:** „Echoes of Home“, der Nachfolger von „Biliki“.
+**Neuestes Album:** „Echoes of Home“, erschienen am 14. November 2025 bei JLB Music Group.
 
 </div></div>
 
@@ -60,9 +60,9 @@ Die Sängerin wuchs in Lagos in Nigeria auf und fand in Europa zu Soul, Funk und
 
 <div class="kuenstler"><figure class="bild"><img src="/assets/img/guetersloh-2027-boogie.jpg" alt="Die Boogie Boys vor einem alten Flugzeug"><figcaption>5. Gütersloher Bluesfestival · Boogie Boys · Foto: Marcin Sarnowski</figcaption></figure><div class="kuenstler-text" markdown="1">
 
-Die Band aus Polen um Pianist und Sänger Bart Szopiński spielt seit 2002 Boogie-Woogie mit Anklängen an Rock ’n’ Roll und Jump Blues. 2009 stand sie als einzige Band von außerhalb der USA im Finale der International Blues Challenge in Memphis.
+Die Band aus Polen um Pianist und Sänger Bart Szopiński verbindet seit ihrer Gründung 2003 Boogie-Woogie mit Blues und Rock ’n’ Roll. 2009 stand sie als einzige europäische Band im Finale der International Blues Challenge in Memphis.
 
-**Neuestes Album:** „Full Speed No Brakes“, erschienen 2023 bei Flower Records.
+**Neuestes Album:** „Full Speed No Brakes“, erschienen am 30. Juni 2023 bei Flower Records.
 
 </div></div>
 
