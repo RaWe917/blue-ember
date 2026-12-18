@@ -63,6 +63,8 @@ title: Startseite
         </a>
       </li>
       {% for e in liste offset: 4 limit: 4 %}{% include karte-artikel.html e=e %}{% endfor %}
+      {%- comment -%} Nur am PC: dritte Reihe mit vier weiteren Artikeln {%- endcomment -%}
+      {% for e in liste offset: 8 limit: 4 %}{% include karte-artikel.html e=e extra=true %}{% endfor %}
     </ul>
   </section>
 </div>

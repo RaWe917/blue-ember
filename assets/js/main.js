@@ -81,7 +81,7 @@
     filtern();
   }
 
-  // Startseite: die nächsten kommenden Termine anzeigen (PC: vier in der hohen Kachel, sonst zwei), Rest am selben Tag als Hinweis
+  // Startseite: die nächsten kommenden Termine anzeigen (PC: sechs in der hohen Kachel, sonst zwei), Rest am selben Tag als Hinweis
   const tk = $('tkarte');
   if (tk) {
     const alle = [...tk.querySelectorAll('.tnext')].filter(el => { const [y, m, d] = el.dataset.tag.split('-').map(Number); return new Date(y, m - 1, d) >= heute; })
@@ -90,7 +90,7 @@
     if (alle.length) {
       const gross = window.matchMedia('(min-width:1001px)');
       const zeige = () => {
-        const anzahl = gross.matches ? 4 : 2;
+        const anzahl = gross.matches ? 6 : 2;
         const w = tk.querySelector('.tweitere');
         alle.forEach(el => { el.hidden = true; el.classList.remove('tzweit'); el.querySelectorAll('.tdatum').forEach(x => x.hidden = false); });
         w.hidden = true;

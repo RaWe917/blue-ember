@@ -73,15 +73,14 @@ nav .extra{border-left:1px solid #ffffff59;padding-left:clamp(14px,2.6vw,36px)}
 /* Karten */
 .cards{display:grid;gap:clamp(16px,2.2vw,24px);list-style:none;margin:0;padding:0}
 .recs{grid-template-columns:repeat(5,1fr)}
-@media (min-width:1001px){.recs .tkarte{grid-column:5;grid-row:1 / span 2}}
-.others{grid-template-columns:repeat(3,1fr)}
+@media (min-width:1001px){.recs .tkarte{grid-column:5;grid-row:1 / span 3}}
+@media (max-width:1000px){.recs .nur-pc-karte{display:none}}
+.others{grid-template-columns:repeat(5,1fr)}
 .card img{width:100%;height:auto;aspect-ratio:1;object-fit:cover}
-.others .card img{aspect-ratio:2/1;object-position:50% 8%}
 .rubrik{color:var(--ember);font-weight:600;font-size:13px;margin:12px 0 0}
 .page .rubrik{margin:0 0 6px;font-size:14px}
 .card .rubrik+h3{margin-top:2px}
 .card h3{font:600 16px/1.3 "Fira Sans",sans-serif;color:var(--ink);margin:12px 0 0}
-.others .card h3{font-size:17px}
 .card .album{font-style:italic;font-weight:500;margin:2px 0 0;color:var(--ink)}
 .card .meta{font-size:14px;margin:10px 0 0;color:var(--muted)}
 .card .desc{font-size:14px;margin:10px 0 0}
@@ -109,7 +108,7 @@ footer .fpartner ul{gap:20px;align-items:center}
 
 /* Tablet */
 @media (max-width:1000px){
-  .recs{grid-template-columns:repeat(3,1fr)}
+  .recs,.others{grid-template-columns:repeat(3,1fr)}
 }
 @media (max-width:900px){
   .burger{display:grid}
@@ -140,7 +139,7 @@ footer .fpartner ul{gap:20px;align-items:center}
   footer .logo{border-right:0}
   .social{margin-left:0}
 }
-@media (max-width:640px){.others{grid-template-columns:1fr}}
+@media (max-width:640px){.others{grid-template-columns:repeat(2,1fr)}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 
 /* Einzelseiten (Beitrag, Empfehlung, Listen, Impressum, Datenschutz) */
