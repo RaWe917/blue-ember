@@ -66,4 +66,4 @@ Die polnische Band um Pianist und Sänger Bart Szopiński, deren Anfänge auf da
 
 </div></div>
 
-[BAFFI: Hier vielleicht ein, zwei eigene Sätze, warum sich der Abend lohnt.]
+Als Bluesfan in OWL kann man nur froh sein, dass dem Publikum in Gütersloh ein derart hochkarätiges Programm geboten wird.
