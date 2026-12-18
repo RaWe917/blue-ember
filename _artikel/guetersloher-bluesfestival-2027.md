@@ -66,4 +66,4 @@ Die polnische Band um Pianist und Sänger Bart Szopiński, deren Anfänge auf da
 
 </div></div>
 
-Als Bluesfan in OWL kann man nur froh sein, dass dem Publikum in Gütersloh ein derart hochkarätiges Programm geboten wird.
+Als Bluesfan in OWL kann man nur froh sein, dass dem Publikum in Gütersloh ein derart hochkarätiges Programm geboten wird, das ganz bestimmt auch Bluesfans weit über die Grenzen Ostwestfalen-Lippes hinaus anziehen dürfte.
