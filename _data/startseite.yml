@@ -1,8 +1,8 @@
 hero:
-  bild: /assets/img/hero-bluesclub-breit.jpg
-  bild_handy: /assets/img/hero-bluesclub.jpg
+  bild: /assets/img/hero-gitarre.jpg
+  bild_handy: /assets/img/hero-gitarre-handy.jpg
   text_unten: false
-  bildbeschreibung: Gitarrist, Sänger am Mikrofon und eine Band in einem Bluesclub
+  bildbeschreibung: Gitarrist mit Halbresonanzgitarre im warmen Licht eines Clubs
   titel: Blues entdecken.
   text: |-
     Neuerscheinungen, Empfehlungen
