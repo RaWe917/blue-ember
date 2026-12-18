@@ -26,7 +26,7 @@ layout: default
       {% else %}
         <h1>{{ page.title }}</h1>
         {%- comment -%} Mit Video-Vorschau kein zusätzliches großes Bild, sonst steht es doppelt da {%- endcomment -%}
-        {% if page.bild and page.bild != "" and seitlich == false %}{% unless page.youtube_vorschau and page.youtube_vorschau != "" %}<figure class="bild" style="margin:16px 0"><img src="{{ page.bild | relative_url }}" alt="" style="{% if page.rubrik == "In eigener Sache" %}width:180px;max-width:50%{% else %}width:100%{% endif %};height:auto">{% if page.bildnachweis and page.bildnachweis != "" %}<figcaption>{{ page.bildnachweis }}</figcaption>{% endif %}</figure>{% endunless %}{% endif %}
+        {% if page.bild and page.bild != "" and seitlich == false and page.artikelbild_aus != true %}{% unless page.youtube_vorschau and page.youtube_vorschau != "" %}<figure class="bild" style="margin:16px 0"><img src="{{ page.bild | relative_url }}" alt="" style="{% if page.rubrik == "In eigener Sache" %}width:180px;max-width:50%{% else %}width:100%{% endif %};height:auto">{% if page.bildnachweis and page.bildnachweis != "" %}<figcaption>{{ page.bildnachweis }}</figcaption>{% endif %}</figure>{% endunless %}{% endif %}
       {% endif %}
 
       {% if page.artikel_titel and page.artikel_titel != "" %}<h2 class="textkopf">{{ page.artikel_titel }}</h2>{% endif %}

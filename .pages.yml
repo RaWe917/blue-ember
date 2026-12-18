@@ -52,6 +52,7 @@ content:
       - { name: published, label: "Online sichtbar (Häkchen weg = Entwurf, erscheint nicht auf der Seite)", type: boolean, default: true }
       - { name: angeheftet, label: "Oben anheften (z. B. Monatsübersicht der Neuerscheinungen)", type: boolean }
       - { name: bild_seitlich, label: "Bild klein links neben dem Text zeigen (z. B. Buchcover)", type: boolean }
+      - { name: artikelbild_aus, label: "Bild im Beitrag nicht zeigen (nur auf der Karte)", type: boolean }
 
   - name: termine
     label: Termine

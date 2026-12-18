@@ -322,6 +322,9 @@ main:has(.hoertipp-seite){background:#e3ebf3}
 .plattenschrank{width:240px;max-width:100%;margin:1.6em auto 1.6em}
 .reihen-kopf{margin:0 0 26px}.reihen-kopf img{width:100%;height:auto;display:block}
 /* Bilder im Artikeltext mit Bildunterschrift (z. B. Festival-Vorstellung) */
-.entry figure.galerie{margin:14px 0 22px;max-width:520px}
-.entry figure.galerie img{width:100%;height:auto;display:block}
-.entry figure.galerie.hoch{max-width:300px}
+/* Künstlerblöcke: Bild links (gleiche Breite, linker Rand bündig), Text rechts */
+.entry .kuenstler{display:grid;grid-template-columns:240px 1fr;gap:22px;align-items:start;margin:18px 0 26px}
+.entry .kuenstler figure{margin:0}
+.entry .kuenstler img{width:100%;height:auto;display:block}
+.entry .kuenstler-text p:first-child{margin-top:0}
+@media (max-width:640px){.entry .kuenstler{grid-template-columns:1fr;gap:10px}.entry .kuenstler figure{max-width:320px}}

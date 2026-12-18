@@ -6,7 +6,7 @@ bild: /assets/img/guetersloh-2027-karte.jpg
 bildnachweis: "5. Gütersloher Bluesfestival · Bad Temper Joe · Foto: Nico Dreier"
 kurztext: "Drei Acts an einem Abend: die 3 OWL Troubadours, Justina Lee Brown & Band und die Boogie Boys."
 date: 2026-12-18 14:00:00
-bild_seitlich: true
+artikelbild_aus: true
 links:
   - titel: "Karten und Informationen: Stadthalle Gütersloh"
     url: https://www.stadthalle-gt.de
@@ -15,20 +15,55 @@ links:
 ---
 Am **Samstag, 20. März 2027**, lädt die Stadthalle Gütersloh zum 5. Gütersloher Bluesfestival ein. Unter dem Titel „Shades of Blues“ stehen an diesem Abend drei Acts auf der Bühne. Beginn ist um 19:30 Uhr.
 
-**3 OWL Troubadours**  
+## 3 OWL Troubadours
+
 Drei Musiker aus Ostwestfalen-Lippe teilen sich die Bühne: Bad Temper Joe, Michael van Merwyk und Richie Arndt.
 
-<figure class="bild galerie hoch"><img src="/assets/img/guetersloh-2027-merwyk.jpg" alt="Michael van Merwyk mit Resonatorgitarre"><figcaption>5. Gütersloher Bluesfestival · Michael van Merwyk · Foto: Maik Raishaus</figcaption></figure>
-<figure class="bild galerie"><img src="/assets/img/guetersloh-2027-arndt.jpg" alt="Richie Arndt mit zwölfsaitiger Gitarre"><figcaption>5. Gütersloher Bluesfestival · Richie Arndt · Foto: Manfred Pollert</figcaption></figure>
+<div class="kuenstler"><figure class="bild"><img src="/assets/img/guetersloh-2027-btj.jpg" alt="Bad Temper Joe mit Gitarre"><figcaption>5. Gütersloher Bluesfestival · Bad Temper Joe · Foto: Nico Dreier</figcaption></figure><div class="kuenstler-text" markdown="1">
 
-**Justina Lee Brown & Band**  
-Die Sängerin kommt mit ihrer Band aus Nigeria und der Schweiz nach Gütersloh.
+**Bad Temper Joe**  
+Der gebürtige Bielefelder spielt akustischen Blues mit Gitarre und Slide. 2020 stand er als einziger europäischer Act im Finale der International Blues Challenge in Memphis, 2022 gewann er die German Blues Challenge.
 
-<figure class="bild galerie hoch"><img src="/assets/img/guetersloh-2027-brown.jpg" alt="Justina Lee Brown"><figcaption>5. Gütersloher Bluesfestival · Justina Lee Brown · Foto: Justina Lee Brown</figcaption></figure>
+**Neuestes Album:** „The Acoustic Blues Guitar Revue Vol. II (Original Songs of Bad Temper Joe)“, erschienen am 18. Dezember 2026 bei Timezone Records.
 
-**Boogie Boys**  
-Die Band reist aus Polen an.
+</div></div>
 
-<figure class="bild galerie"><img src="/assets/img/guetersloh-2027-boogie.jpg" alt="Die Boogie Boys vor einem alten Flugzeug"><figcaption>5. Gütersloher Bluesfestival · Boogie Boys · Foto: Marcin Sarnowski</figcaption></figure>
+<div class="kuenstler"><figure class="bild"><img src="/assets/img/guetersloh-2027-merwyk.jpg" alt="Michael van Merwyk mit Resonatorgitarre"><figcaption>5. Gütersloher Bluesfestival · Michael van Merwyk · Foto: Maik Raishaus</figcaption></figure><div class="kuenstler-text" markdown="1">
+
+**Michael van Merwyk**  
+Der Sänger und Slidegitarrist feierte 2024 sein 40. Bühnenjubiläum. Mit seiner Band Bluesoul gewann er die German Blues Challenge und vertrat Deutschland 2012 bei der European Blues Challenge. Mit Bad Temper Joe nahm er das Duo-Album „Songs ’n’ Slide“ auf.
+
+**Neuestes Album:** „Move On Down The Line“, erschienen am 23. Januar 2026 bei Timezone Records. Eine akustische Soloplatte, jeder Song in einem Durchgang eingespielt.
+
+</div></div>
+
+<div class="kuenstler"><figure class="bild"><img src="/assets/img/guetersloh-2027-arndt.jpg" alt="Richie Arndt mit zwölfsaitiger Gitarre"><figcaption>5. Gütersloher Bluesfestival · Richie Arndt · Foto: Manfred Pollert</figcaption></figure><div class="kuenstler-text" markdown="1">
+
+**Richie Arndt**  
+Er griff 1971 mit 13 Jahren zur Gitarre, damals mit Vorbildern wie Rory Gallagher und Johnny Winter. Seit Jahrzehnten ist er mit Band und solo unterwegs. Mit seiner Reihe „Songs Along The Road“ folgt er den Spuren der Musik durch den Süden der USA.
+
+**Neuestes Album:** „Mississippi revisited – Songs Along The Road #3“, erschienen am 2. Oktober 2026.
+
+</div></div>
+
+## Justina Lee Brown & Band
+
+<div class="kuenstler"><figure class="bild"><img src="/assets/img/guetersloh-2027-brown.jpg" alt="Justina Lee Brown"><figcaption>5. Gütersloher Bluesfestival · Justina Lee Brown · Foto: Justina Lee Brown</figcaption></figure><div class="kuenstler-text" markdown="1">
+
+Die Sängerin wuchs in Lagos in Nigeria auf und fand in Europa zu Soul, Funk und Blues. Mit ihrer Band in der Schweiz gewann sie 2019 die Swiss Blues Challenge, später wurde sie mit dem Swiss Blues Award ausgezeichnet.
+
+**Neuestes Album:** „Echoes of Home“, der Nachfolger von „Biliki“.
+
+</div></div>
+
+## Boogie Boys
+
+<div class="kuenstler"><figure class="bild"><img src="/assets/img/guetersloh-2027-boogie.jpg" alt="Die Boogie Boys vor einem alten Flugzeug"><figcaption>5. Gütersloher Bluesfestival · Boogie Boys · Foto: Marcin Sarnowski</figcaption></figure><div class="kuenstler-text" markdown="1">
+
+Die Band aus Polen um Pianist und Sänger Bart Szopiński spielt seit 2002 Boogie-Woogie mit Anklängen an Rock ’n’ Roll und Jump Blues. 2009 stand sie als einzige Band von außerhalb der USA im Finale der International Blues Challenge in Memphis.
+
+**Neuestes Album:** „Full Speed No Brakes“, erschienen 2023 bei Flower Records.
+
+</div></div>
 
 [BAFFI: Hier vielleicht ein, zwei eigene Sätze, warum sich der Abend lohnt.]
