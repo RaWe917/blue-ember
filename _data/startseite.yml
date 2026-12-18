@@ -1,7 +1,8 @@
 hero:
-  bild: /assets/img/hero-konzert.jpg
-  bild_handy: /assets/img/hero-konzert-handy.jpg
-  bildbeschreibung: Gitarrist und Sänger bei einem Blueskonzert im Abendlicht
+  bild: /assets/img/hero-bildreihe.jpg
+  bild_handy: ""
+  text_unten: true
+  bildbeschreibung: Bildreihe mit Gitarre, Sänger am Mikrofon, Plattenkiste „Blues“ und Schild „Live Blues“
   titel: Blues entdecken.
   text: |-
     Neuerscheinungen, Empfehlungen
