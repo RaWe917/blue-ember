@@ -1,8 +1,8 @@
 hero:
-  bild: /assets/img/hero-gitarre.jpg
-  bild_handy: /assets/img/hero-gitarre-handy.jpg
-  text_unten: false
-  bildbeschreibung: Gitarrist mit Halbresonanzgitarre im warmen Licht eines Clubs
+  bild: /assets/img/hero-geschichte.jpg
+  bild_handy: /assets/img/hero-geschichte-handy.jpg
+  text_unten: true
+  bildbeschreibung: Bildleiste durch die Geschichte des Blues, von den Anfängen bis zur Bühne heute
   titel: Blues entdecken.
   text: |-
     Neuerscheinungen, Empfehlungen
