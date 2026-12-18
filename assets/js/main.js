@@ -78,6 +78,9 @@
     region.addEventListener('change', filtern);
     // Enter: Filter anwenden und Tastatur auf dem Handy schließen
     tf.addEventListener('submit', ev => { ev.preventDefault(); filtern(); suche.blur(); });
+    // Link mit Vorauswahl, z. B. /termine/?region=owl
+    const vorwahl = new URLSearchParams(location.search).get('region');
+    if (vorwahl && [...region.options].some(o => o.value === vorwahl)) region.value = vorwahl;
     filtern();
   }
 

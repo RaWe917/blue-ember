@@ -11,7 +11,7 @@ links:
   - titel: "Karten und Informationen: Stadthalle Gütersloh"
     url: https://www.stadthalle-gt.de
   - titel: "Alle Bluestermine in OWL"
-    url: /termine/
+    url: /termine/?region=owl
 ---
 Am **Samstag, 20. März 2027**, lädt die Stadthalle Gütersloh zum 5. Gütersloher Bluesfestival ein. Unter dem Titel „Shades of Blues“ stehen an diesem Abend drei Acts auf der Bühne. Beginn ist um 19:30 Uhr.
 
