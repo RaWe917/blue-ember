@@ -60,7 +60,7 @@ Die Sängerin wuchs in Lagos in Nigeria auf und verbindet afrikanische musikalis
 
 <div class="kuenstler"><figure class="bild"><img src="/assets/img/guetersloh-2027-boogie.jpg" alt="Die Boogie Boys vor einem alten Flugzeug"><figcaption>5. Gütersloher Bluesfestival · Boogie Boys · Foto: Marcin Sarnowski</figcaption></figure><div class="kuenstler-text" markdown="1">
 
-Die Band aus Polen um Pianist und Sänger Bart Szopiński verbindet seit ihrer Gründung 2003 Boogie-Woogie mit Blues und Rock ’n’ Roll. 2009 stand sie als einzige europäische Band im Finale der International Blues Challenge in Memphis.
+Die polnische Band um Pianist und Sänger Bart Szopiński, deren Anfänge auf das Jahr 2002 zurückgehen, verbindet Boogie-Woogie mit Blues und Rock ’n’ Roll. 2009 stand sie als einzige europäische Band im Finale der International Blues Challenge in Memphis.
 
 **Neuestes Album:** „Full Speed No Brakes“, erschienen am 30. Juni 2023 bei Flower Records.
 
