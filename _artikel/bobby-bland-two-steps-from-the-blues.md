@@ -7,6 +7,7 @@ artikel_titel: "Wegweisende Alben: [Titel offen]"
 links:
   - titel: Two Steps from the Blues bei Wikipedia (englisch)
     url: https://en.wikipedia.org/wiki/Two_Steps_from_the_Blues
+kopfbild: /assets/img/wegweisende-alben-kopf.jpg
 bild: /assets/img/two-steps-symbolbild-blues-club.jpg
 bildnachweis: "Symbolbild"
 kurztext: "Wegweisende Alben: [offen]"

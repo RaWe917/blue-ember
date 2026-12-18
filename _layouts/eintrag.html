@@ -14,6 +14,7 @@ layout: default
     </div>
     <p class="hoer-nachweis">{% if page.bildnachweis and page.bildnachweis != "" %}{{ page.bildnachweis }}{% endif %}</p>
   </div>{% endif %}
+  {% if hoertipp == false and page.kopfbild and page.kopfbild != "" %}<div class="reihen-kopf"><img src="{{ page.kopfbild | relative_url }}" alt=""></div>{% endif %}
   <article class="entry{% unless seitlich %} wide{% endunless %}">
     {% if hoertipp %}{% if seitlich %}<figure class="bild cover-klein"><img src="{{ page.cover | relative_url }}" alt="Cover: {{ page.kuenstler | escape }} – {{ page.title | escape }}">{% if page.cover_nachweis and page.cover_nachweis != "" %}<figcaption>{{ page.cover_nachweis }}</figcaption>{% endif %}</figure>{% endif %}{% elsif seitlich and page.bild %}<figure class="bild"><img src="{{ page.bild | relative_url }}" alt="{% if album %}Cover: {{ page.kuenstler | escape }} – {{ page.title | escape }}{% endif %}">{% if page.bildnachweis and page.bildnachweis != "" %}<figcaption>{{ page.bildnachweis }}</figcaption>{% endif %}</figure>{% endif %}
     <div class="text">
