@@ -9,7 +9,7 @@ date: 2026-12-18 14:00:00
 artikelbild_aus: true
 links:
   - titel: "Karten und Informationen: Stadthalle Gütersloh"
-    url: https://www.stadthalle-gt.de
+    url: https://www.stadthalle-gt.de/veranstaltung/5-guetersloher-blues-festival/
   - titel: "Alle Bluestermine in OWL"
     url: /termine/?region=owl
 ---
