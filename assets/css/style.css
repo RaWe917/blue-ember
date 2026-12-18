@@ -321,3 +321,7 @@ main:has(.hoertipp-seite){background:#e3ebf3}
 #dates .date[hidden],#dates .monat[hidden]{display:none}
 .plattenschrank{width:240px;max-width:100%;margin:1.6em auto 1.6em}
 .reihen-kopf{margin:0 0 26px}.reihen-kopf img{width:100%;height:auto;display:block}
+/* Bilder im Artikeltext mit Bildunterschrift (z. B. Festival-Vorstellung) */
+.entry figure.galerie{margin:14px 0 22px;max-width:520px}
+.entry figure.galerie img{width:100%;height:auto;display:block}
+.entry figure.galerie.hoch{max-width:300px}
