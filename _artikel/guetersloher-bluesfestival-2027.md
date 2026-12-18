@@ -2,8 +2,8 @@
 rubrik: Region OWL
 title: "5. Gütersloher Bluesfestival: Shades of Blues"
 artikel_titel: Am 20. März 2027 in der Stadthalle Gütersloh
-bild: /assets/img/guetersloh-2027-karte.jpg
-bildnachweis: "5. Gütersloher Bluesfestival · Bad Temper Joe · Foto: Nico Dreier"
+bild: /assets/img/guetersloh-2027-karte-brown.jpg
+bildnachweis: "5. Gütersloher Bluesfestival · Justina Lee Brown · Foto: Justina Lee Brown"
 kurztext: "Drei Acts an einem Abend: die 3 OWL Troubadours, Justina Lee Brown & Band und die Boogie Boys."
 date: 2026-12-18 14:00:00
 artikelbild_aus: true
