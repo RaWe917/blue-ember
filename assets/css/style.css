@@ -43,7 +43,7 @@ nav .extra{border-left:1px solid #ffffff59;padding-left:clamp(14px,2.6vw,36px)}
 
 /* Hero: Bild wird nie beschnitten (Breite 100 %, Höhe automatisch) */
 .hero{position:relative;background:var(--navy);color:#fff}
-.hero img{width:100%;height:auto}
+.hero img{display:block;width:100%;height:auto}
 .hero-text{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;padding:0 3vw;max-width:28%}
 .hero h1{font:700 clamp(26px,3.2vw,46px)/1.05 "Fira Sans",sans-serif;margin:0 0 14px;letter-spacing:-.01em}
 .hero p{font:500 clamp(14px,1.35vw,19px)/1.3 "Fira Sans",sans-serif;margin:0 0 16px}

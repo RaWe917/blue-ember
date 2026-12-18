@@ -1,5 +1,6 @@
 hero:
   bild: /assets/img/hero-konzert.jpg
+  bild_handy: /assets/img/hero-konzert-handy.jpg
   bildbeschreibung: Gitarrist und Sänger bei einem Blueskonzert im Abendlicht
   titel: Blues entdecken.
   text: |-

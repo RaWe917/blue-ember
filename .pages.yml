@@ -162,6 +162,7 @@ content:
         type: object
         fields:
           - { name: bild, label: Bild, type: image }
+          - { name: bild_handy, label: "Bild fürs Handy (optional, z. B. engerer Ausschnitt)", type: image }
           - { name: bildbeschreibung, label: Bildbeschreibung, type: string }
           - { name: titel, label: Überschrift, type: string }
           - { name: text, label: Text, type: text }

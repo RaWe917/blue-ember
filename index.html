@@ -5,7 +5,7 @@ title: Startseite
 {%- assign s = site.data.startseite -%}{%- assign heute0 = site.time | date: "%Y-%m-%d" -%}
 <section class="hero" id="neuheiten">
   {%- comment -%} Das Startbild wird nie beschnitten: volle Breite, Höhe automatisch {%- endcomment -%}
-  <img src="{{ s.hero.bild | relative_url }}" alt="{{ s.hero.bildbeschreibung | escape }}">
+  <picture>{% if s.hero.bild_handy and s.hero.bild_handy != "" %}<source media="(max-width:900px)" srcset="{{ s.hero.bild_handy | relative_url }}">{% endif %}<img src="{{ s.hero.bild | relative_url }}" alt="{{ s.hero.bildbeschreibung | escape }}"></picture>
   <div class="hero-text">
     <h1>{{ s.hero.titel }}</h1>
     <p>{{ s.hero.text | escape | newline_to_br }}</p>
