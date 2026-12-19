@@ -328,3 +328,9 @@ main:has(.hoertipp-seite){background:#e3ebf3}
 .entry .kuenstler img{width:100%;height:auto;display:block}
 .entry .kuenstler-text p:first-child{margin-top:0}
 @media (max-width:640px){.entry .kuenstler{grid-template-columns:1fr;gap:10px}.entry .kuenstler figure{max-width:320px}}
+
+/* Reihe „Entdeckung“: grünes Wort ersetzt die Rubrik (NEU/DEMNÄCHST haben Vorrang) */
+.entdeckt{color:#2e7d32;font-weight:700;letter-spacing:.03em}
+.rubrik .entdeckt ~ .rk{display:none}
+.rubrik .entdeckt ~ .dt::before{content:"· "}
+.rubrik .neu:not([hidden]) ~ .entdeckt,.rubrik .bald:not([hidden]) ~ .entdeckt{display:none}
