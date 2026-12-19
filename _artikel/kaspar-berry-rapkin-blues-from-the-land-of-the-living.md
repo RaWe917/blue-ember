@@ -2,7 +2,7 @@
 rubrik: Album
 entdeckung: true
 kuenstler: Kaspar „Berry“ Rapkin & The Swampdogs
-title: Blues From The Land Of The Living
+title: Blues From the Land of the Living
 label: Juke Joint In The Woods Records
 vo: 2026-09-04
 artikel_titel: "[BAFFI: Überschrift]"
@@ -17,20 +17,20 @@ kurztext: "Ein Londoner, der klingt wie aus dem Mississippi-Delta: das zweite Al
 date: 2026-12-19
 published: false
 ---
-Wer Kaspar „Berry“ Rapkin hört, denkt eher an einen Juke Joint im Mississippi-Delta als an England. Dabei stammt der Gitarrist und Sänger aus London. Zum Blues kam er als Jugendlicher über Stevie Ray Vaughan, später führte ihn der Weg zurück zu den Wurzeln: zu Son House, Fred McDowell und dem Hill-Country-Blues aus dem Norden Mississippis. Mit 18 stand er in New Orleans auf der Bühne, Ende 2024 reiste er mit seiner Band den Highway 61 entlang bis nach Bentonia, wo er im Blues Front Cafe von Jimmy „Duck“ Holmes spielte.
+In unserer Albumkategorie „Entdeckung“ möchten wir Alben vorstellen, die in der deutschen Musikpresse bislang wenig Beachtung gefunden haben, aus unserer Sicht aber hörenswert sind. Eröffnen möchten wir die Kategorie mit „Blues From the Land of the Living“ von Kaspar „Berry“ Rapkin.
 
-Neben der Band ist Rapkin in mehreren Projekten unterwegs, unter anderem im Duo Kaspar & Lucy und solo mit akustischem Resonator-Blues. Mit den Swampdogs, also Mia Casey am Schlagzeug und Ian Davidson an Bass und Cello, legt er nun das zweite Album vor. Es erschien auf dem bandeigenen Label Juke Joint In The Woods Records.
+Dass die Beschäftigung mit traditionellen Formen des Blues keineswegs zu einem rückwärtsgewandten musikalischen Schaffen führen muss, zeigt der junge britische Gitarrist und Sänger auf seinem mittlerweile zweiten Album.
 
-„Blues From The Land Of The Living“ verbindet sieben eigene Songs mit vier Stücken aus der Frühzeit des Blues und Gospels: Son Houses „Death Letter“, Fred McDowells „61 Highway Blues“ (hier „Highway 61“), Charley Pattons „Oh Death“ und „This Train“, bekannt durch Sister Rosetta Tharpe.
+Der aus London stammende Rapkin griff mit zwölf Jahren zur Gitarre und fand über Stevie Ray Vaughan zum Blues. Bereits mit 18 Jahren stand er in New Orleans auf der Bühne. Ende 2024 bereiste er gemeinsam mit seinen beiden Bandkollegen Ian Davidson und Mia Casey die amerikanischen Südstaaten. Eine besondere Station dieser Reise war für ihn Bentonia in Mississippi, wo die Band im legendären Blue Front Café von Jimmy „Duck“ Holmes spielte. Mit dem Song „Bentonia“ hat Rapkin diesem Erlebnis nun auch musikalisch Ausdruck verliehen.
 
-Das Album beginnt mit „Vices“, einem temporeichen, gitarrengetriebenen Stück mit eingängigem Riff, das die Richtung vorgibt. Bei „Death Letter“ setzt Rapkin auf Slide-Gitarre und einen funkigen Groove, „Highway 61“ kommt langsam und hart daher, getragen von einer Hammond-Orgel. „Oh Death“ beginnt nur mit Gitarre und Stimme und steigert sich nach und nach mit Cello, Orgel und Slide. Dazwischen stehen eigene Songs wie das gospelnahe „Pearly Gates“ oder das ruhigere „Bentonia“, benannt nach dem Ort im Delta. Zum Schluss führt „Can’t Do A Thing“ mit Klavier und Kontrabass nach New Orleans, „This Train“ wird zu einer Art Skiffle.
+Rapkin setzt sich in seiner Musik intensiv mit den Wurzeln des Blues auseinander. Das zeigt sich auch darin, dass neben sieben Eigenkompositionen vier Stücke aus der Blues- und Gospeltradition auf dem Album zu finden sind: Son Houses „Death Letter“, Mississippi Fred McDowells „61 Highway“ (hier „Highway 61“), Charley Pattons „Oh Death“ und das traditionelle Gospellied „This Train“.
 
-[BAFFI: Höreindruck – Stimme, Gitarre, Klang. Wirkt die Stilvielfalt (Delta-Blues, Bluesrock, Gospel, Skiffle, New Orleans) wie aus einem Guss oder zu bunt?]
+Wie unterschiedlich Rapkin mit diesen musikalischen Vorlagen umgeht, wird besonders im direkten Vergleich von „Death Letter“ und „Oh Death“ deutlich. Während er dem Stück von Son House eine deutlich rockigere Ausrichtung gibt, entsteht bei „Oh Death“ nicht zuletzt durch den Einsatz des Cellos eine ganz eigene Atmosphäre. Bei „This Train“ knüpft er musikalisch an die britische Skiffle-Tradition eines Lonnie Donegan an.
 
-Die bisherigen Kritiken stammen ausschließlich aus Großbritannien und fallen durchweg positiv aus. Music News lobt eine „raue, ungeschliffene“ Bluesplatte und zählt sie zu den besseren Alben des Jahres. Die Vinyl-Kolumne von The Arts Desk meint sogar, die Band klinge gar nicht englisch. Eine deutsche Besprechung gibt es bislang nicht.
+Ebenso vielfältig präsentieren sich die Eigenkompositionen. Während das gospelnahe „Pearly Gates“ eine weitere Facette seiner musikalischen Herkunft erkennen lässt, finden wir mit „It Is What It Is“ eine Ballade mit Bluesrock-Anklängen.
 
-[BAFFI: eigenes Fazit]
+Was uns an diesem Album besonders überzeugt, ist die gelungene Verbindung unterschiedlicher Traditionen mit zeitgenössischem Blues. Die musikalischen Wurzeln sind auf dem Album erkennbar, bestimmen aber nicht die Grenzen seines musikalischen Schaffens.
 
-**Unser Anspieltipp:** „The Notion“
+Wer neugierig auf traditionsbewussten zeitgenössischen Blues ist, findet hier ein Album, das überzeugt.
 
-[BAFFI: ein, zwei Sätze, warum]
+**Unser Anspieltipp:** „The Notion“ – ein gitarrenbetontes, musikalisch wie gesanglich sehr intensives Stück in der Tradition des kraftvollen Bluesrocks der 1970er-Jahre.
