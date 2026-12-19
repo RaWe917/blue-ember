@@ -3,16 +3,17 @@ rubrik: Album
 kuenstler: Bobby „Blue“ Bland
 title: Two Steps from the Blues
 label: Duke Records, 1961
-artikel_titel: "Wegweisende Alben: [Titel offen]"
+artikel_titel: "Wegweisende Alben: Kirche, mitten im Blues"
 links:
   - titel: Two Steps from the Blues bei Wikipedia (englisch)
     url: https://en.wikipedia.org/wiki/Two_Steps_from_the_Blues
 kopfbild: /assets/img/wegweisende-alben-kopf.jpg
 bild: /assets/img/two-steps-symbolbild-blues-club.jpg
 bildnachweis: "Symbolbild"
-kurztext: "Wegweisende Alben: [offen]"
+kurztext: "Damals verspottet, beim Publikum ein Erfolg, heute ein Wendepunkt: Bobby „Blue“ Blands „Two Steps from the Blues“ eröffnet unsere Reihe „Wegweisende Alben“."
 date: 2026-12-13
 published: false
+wegweisend: true
 ---
 In der Reihe „Wegweisende Alben“ wollen wir auf Alben aufmerksam machen, die den Blues auf besondere Weise geprägt oder verändert haben. Solche Veränderungen können ganz unterschiedlich verlaufen: evolutionär oder revolutionär. Evolutionär im Sinne einer allmählichen musikalischen Weiterentwicklung, revolutionär im Sinne eines grundlegenden, unmittelbar erkennbaren Umbruchs.
 
@@ -53,15 +54,17 @@ Das Album spiegelt dabei selbst schon eine Entwicklung wider. Es wurde nicht in 
 
 Mick Hucknall von Simply Red widmete Bland 2008 mit „Tribute to Bobby“ ein ganzes Album. Vier der darauf enthaltenen Songs finden sich bereits auf „Two Steps from the Blues“.
 
-**Was die Platte für uns ist**
+**Warum man es heute noch hören sollte**
 
-[BAFFI: deine Würdigung]
+Unabhängig von der historischen Bedeutung, die man ihm heute zuspricht, ist das Album auch heute noch absolut hörenswert. Der Wechsel zwischen intensivem, lautem Gesang und ruhiger, sanfter Stimme und die Bläser, die den Stücken eine besondere Ausdruckskraft geben, haben nichts an Emotionalität verloren.
+
+Um dieses Album zu genießen, muss man nicht die Geschichte des Blues kennen. Man muss einfach zuhören!
 
 **Kurz gesagt**
 
 Kein revolutionärer Umbruch, sondern ein deutlicher Schritt: Bland verbindet auf „Two Steps from the Blues“ Blues, Gospel und Soul zu einer damals noch wenig etablierten Spielart des Blues. Dass es anders klang, hörte man schon damals. Ein Kritiker spottete, das Publikum griff zu. Wie weit dieser Schritt führen würde, zeigte sich aber erst im Rückblick.
 
-**Unser Anspieltipp:** „I Pity the Fool“ – [BAFFI: in deinen Worten]
+**Unser Anspieltipp:** „I Pity the Fool“ – das wohl bekannteste Stück des Albums. Die Intensität, die „squalls“ und die sich immer weiter steigernde Emotionalität machen es zu einem Paradebeispiel für „Two Steps from the Blues“.
 
 **Quellen**
 

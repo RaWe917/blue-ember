@@ -334,3 +334,4 @@ main:has(.hoertipp-seite){background:#e3ebf3}
 .rubrik .entdeckt ~ .rk{display:none}
 .rubrik .entdeckt ~ .dt::before{content:"· "}
 .rubrik .neu:not([hidden]) ~ .entdeckt,.rubrik .bald:not([hidden]) ~ .entdeckt{display:none}
+.entdeckt.wegw{color:#00838f}
