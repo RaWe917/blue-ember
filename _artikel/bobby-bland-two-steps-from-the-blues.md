@@ -14,28 +14,62 @@ kurztext: "Wegweisende Alben: [offen]"
 date: 2026-12-13
 published: false
 ---
-**Soul-Blues · Duke Records · 1961**
+In der Reihe „Wegweisende Alben“ wollen wir auf Alben aufmerksam machen, die den Blues auf besondere Weise geprägt oder verändert haben. Solche Veränderungen können ganz unterschiedlich verlaufen: evolutionär oder revolutionär. Evolutionär im Sinne einer allmählichen musikalischen Weiterentwicklung, revolutionär im Sinne eines grundlegenden, unmittelbar erkennbaren Umbruchs.
 
-**Was man über die Platte sagt**
+Entsprechend unterschiedlich wirken auch die Alben. Manche lassen sofort aufhorchen: Sie fordern heraus, lassen den Hörer fragend oder verwirrt zurück, und man merkt, dass hier etwas Neues passiert. Bei anderen zeigt sich erst im Rückblick, dass sie einen Anstoß gegeben und eine Veränderung in Gang gesetzt haben. Damals galten sie als gute, oft auch erfolgreiche Platten, deren ganze musikgeschichtliche Bedeutung sich jedoch erst im Nachhinein erschließt.
 
-AllMusic nennt „Two Steps from the Blues“ einen Wendepunkt des modernen Blues, und die Blues Foundation hat das Album 1997 in ihre Hall of Fame aufgenommen. Die Begründung ist meist dieselbe: Hier wird der Blues aus den Kneipen mit Gospel und Southern Soul verbunden. Beim Hören lässt sich gut nachvollziehen, was damit gemeint ist.
+Mit einem solchen, eher evolutionären Album eröffnen wir diese Reihe:
 
-**Wo man es hört**
+**Bobby „Blue“ Bland – „Two Steps from the Blues“**<br>
+1961, Duke Records
 
-Zuerst daran, wer die Hauptrolle spielt. Im Chicago Blues jener Jahre steht die Gitarre vorne. Hier steht eine Stimme vorne, und dahinter eine Bläsersektion. Bobby Bland spielte kein Instrument. Die Arrangements des Trompeters Joe Scott übernehmen den Platz, den sonst die Gitarre hat: Die Bläser antworten auf den Gesang, treiben ihn an, setzen Akzente. Wayne Bennetts Gitarre bleibt im Hintergrund und füllt die Lücken.
+Heute zählt dieses Album zu den wegweisenden Werken in der Entwicklung des Soul-Blues. AllMusic bezeichnet „Two Steps from the Blues“ als einen Wendepunkt des modernen Blues, und die Blues Foundation hat das Album 1997 in ihre Hall of Fame aufgenommen. Als wesentliches Merkmal gilt die Verbindung des Blues aus den Kneipen mit Gospel und Southern Soul. Beim Hören lässt sich gut nachvollziehen, was damit gemeint ist.
 
-Dann an der Stimme selbst. Bland singt lange zurückhaltend, fast weich, und bricht dann in einen rauen Schrei aus. Diesen Ausbruch hatte er sich beim Baptistenprediger C. L. Franklin abgehört, dem Vater von Aretha Franklin. Das ist Kirche, mitten im Blues.
+**Woran man es hört**
 
-Und an der Auswahl der Songs: Die meisten sind langsame Blues-Balladen, keine Zwölftakter zum Tanzen. [BAFFI: prüfen, ob das zu deinem Höreindruck passt.]
+Zuerst daran, wer die Hauptrolle spielt. Während im elektrischen Chicago-Blues jener Jahre die Gitarre häufig eine zentrale Rolle einnimmt, steht auf Bobby „Blue“ Blands Album vor allem die Stimme im Mittelpunkt. Bland konzentriert sich ganz auf den Gesang. In den Arrangements des Trompeters Joe Scott übernehmen die Bläser vielfach die Funktion eines musikalischen Gegenübers: Sie antworten auf den Gesang, treiben ihn an und setzen Akzente. Die Gitarre bleibt ein wichtiger Bestandteil der Musik, ohne sie jedoch zu dominieren.
+
+Stilprägend ist aber nicht nur die herausgehobene Rolle der Stimme, sondern auch die Art des Gesangs. Bland singt über weite Strecken zurückhaltend, fast weich, um dann unvermittelt in kraftvolle, raue Schreie auszubrechen, besonders eindrucksvoll in „I Pity the Fool“ und „Cry, Cry, Cry“. Diese Gesangstechnik hatte er sich beim Baptistenprediger C. L. Franklin abgelauscht, dem Vater von Aretha Franklin. Im Englischen werden solche Ausbrüche als „squalls“ bezeichnet, man spricht sogar vom „Bland squall“. Das ist Kirche, mitten im Blues. Zahlreiche Stücke sind zudem von langsameren Rhythmen und einem balladenhaften Charakter geprägt. So entsteht eine musikalische Mischung, die damals noch nicht weit verbreitet war.
+
+**Damals: Spott und Erfolg**
+
+Diese musikalische Ausrichtung blieb nicht ohne Kritik. Als das Album Anfang der 1960er-Jahre in England erschien, spottete ein Kritiker, es sei „Two million steps from the blues“, also zwei Millionen Schritte vom Blues entfernt. Mike Atherton, der diese Episode 2012 in der Zeitschrift Echoes schildert, führt das Urteil auf Gehässigkeit, Unkenntnis oder beides zurück. Nach seiner Einschätzung wurde in britischen Blueskreisen damals vor allem der alte, ländlich geprägte Blues verehrt.
+
+Der stilistische Wandel blieb also keineswegs unbemerkt.
+
+Darin liegt eine gewisse Ironie: Ausgerechnet die vermeintlich zu große Entfernung vom traditionellen Blues begründet heute einen wesentlichen Teil der Bedeutung dieses Albums.
+
+Dass die Platte durchaus auch anders wahrgenommen wurde, zeigt eine zeitgenössische Rezension aus den USA. Das Branchenblatt Cash Box lobte am 13. Mai 1961 den „erdigen, ungeschliffenen Blues“ des R&B-Stars. Und Bland traf den Nerv des amerikanischen Publikums: Sechs der zwölf Titel des Albums erreichten als Singles die Top 10 der R&B-Charts von Billboard. „I Pity the Fool“ kam auf Platz 1, „I'll Take Care of You“ und „Don't Cry No More“ jeweils auf Platz 2.
+
+Auch das Album selbst war ein beachtlicher kommerzieller Erfolg. Bereits im April 1963 führte Billboard die Platte als „Half Million Seller“, also als Album mit einer halben Million verkaufter Exemplare.
+
+Das Album spiegelt dabei selbst schon eine Entwicklung wider. Es wurde nicht in einem Zug aufgenommen: Die Aufnahmen entstanden in der zweiten Hälfte der 1950er-Jahre und im Jahr 1960. Einige der Stücke waren zuvor bereits als Singles erschienen. So bündelt die Platte mehrere Jahre, in denen Bland seinen eigenen Stil entwickelte.
 
 **Wo die Songs weiterleben**
 
-„I Pity the Fool“ nahm 1965 eine junge Londoner Band namens The Manish Boys auf, der Sänger hieß David Bowie. „I'll Take Care of You“ sangen später Etta James, Van Morrison und Beth Hart mit Joe Bonamassa. 2010 nahm Gil Scott-Heron den Song für sein letztes Album auf. Der Produzent Jamie xx machte daraus einen Remix, und daraus wurde 2011 „Take Care“ von Drake und Rihanna. Wer den Song kennt, hat Bobby Bland also schon gehört, ohne es zu wissen. Mick Hucknall von Simply Red widmete ihm 2008 ein ganzes Album, vier Songs darauf stammen von „Two Steps from the Blues“.
+„I Pity the Fool“ nahm 1965 eine junge Londoner Band namens The Manish Boys auf. Ihr Sänger nannte sich damals noch Davie Jones, wenig später wurde er als David Bowie bekannt.
+
+„I'll Take Care of You“, geschrieben von Brook Benton, sangen später unter anderem Etta James, Van Morrison und Beth Hart mit Joe Bonamassa. 2010 nahm Gil Scott-Heron den Song für sein Album „I'm New Here“ auf. Der Produzent Jamie xx fertigte daraus einen Remix an, der wiederum 2011 zur Grundlage des Hits „Take Care“ von Drake mit Rihanna wurde. Wer diesen Hit kennt, ist also bereits einem Song begegnet, den Bobby Bland berühmt gemacht hat – vielleicht ohne es zu wissen.
+
+Mick Hucknall von Simply Red widmete Bland 2008 mit „Tribute to Bobby“ ein ganzes Album. Vier der darauf enthaltenen Songs finden sich bereits auf „Two Steps from the Blues“.
 
 **Was die Platte für uns ist**
 
-[BAFFI: deine Würdigung. Wann hast du sie zum ersten Mal gehört, welcher Moment hat dich gepackt, wann legst du sie heute auf, warum sollte man sie hören?]
+[BAFFI: deine Würdigung]
 
-**Unser Anspieltipp:** „I Pity the Fool“ – [BAFFI: in deinen Worten, oder dein Absatz aus der früheren Fassung].
+**Kurz gesagt**
 
-Quellen: AllMusic, Blues Foundation, Wikipedia, Jazz Journal (2024), NPR (Drake/Take Care), Wikipedia „Tribute to Bobby“.
+Kein revolutionärer Umbruch, sondern ein deutlicher Schritt: Bland verbindet auf „Two Steps from the Blues“ Blues, Gospel und Soul zu einer damals noch wenig etablierten Spielart des Blues. Dass es anders klang, hörte man schon damals. Ein Kritiker spottete, das Publikum griff zu. Wie weit dieser Schritt führen würde, zeigte sich aber erst im Rückblick.
+
+**Unser Anspieltipp:** „I Pity the Fool“ – [BAFFI: in deinen Worten]
+
+**Quellen**
+
+- [AllMusic – Rezension des Albums](https://www.allmusic.com/album/two-steps-from-the-blues-mw0000198466)
+- [Cash Box – Originalrezension vom 13.05.1961](https://www.worldradiohistory.com/Archive-All-Music/Cash-Box/Cash-Box/60s/1961/CB-1961-05-13.pdf#page=25)
+- [Billboard vom 06.04.1963 – Verkaufszahlen](https://www.worldradiohistory.com/Archive-All-Music/Billboard/60s/1963/Billboard%201963-04-06.pdf#page=44)
+- [Beat Instrumental, September 1966](https://www.worldradiohistory.com/UK/Beat-Instrumental/6609-Beat-Instrumental-1966-09-OCR.pdf#page=28)
+- [Mike Atherton, Echoes, 2012](https://www.rocksbackpages.com/Library/Article/bobby-blue-bland-itwo-steps-from-the-bluesi-soul-jam-)
+- [Jazz Journal – Rezension von 2024](https://jazzjournal.co.uk/2024/08/21/bobby-bland-two-steps-from-the-blues/)
+- [Offizielle David-Bowie-Website – The Manish Boys](https://www.davidbowie.com/blog/2020/3/9/18-year-old-manish-boy-is-55)
+- [Rock & Roll Hall of Fame – Angaben zu den Aufnahmedaten](https://catalog.rockhall.com/rrhof-ais/Details/fullCatalogue/200024230)
