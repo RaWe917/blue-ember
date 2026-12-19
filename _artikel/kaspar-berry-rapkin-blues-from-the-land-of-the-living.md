@@ -1,6 +1,7 @@
 ---
 rubrik: Album
 entdeckung: true
+bandvorstellung: false
 kuenstler: Kaspar „Berry“ Rapkin & The Swampdogs
 title: Blues From the Land of the Living
 label: Juke Joint In The Woods Records
@@ -11,15 +12,20 @@ links:
     url: https://kbrblues.com
 youtube: https://www.youtube.com/watch?v=OM90nRgGqD4
 plattenschrank: Ein Tipp für Neugierige
-bild: ""
-bildnachweis: "Cover: Kaspar „Berry“ Rapkin & The Swampdogs, Juke Joint In The Woods Records, mit freundlicher Genehmigung"
-kurztext: "Ein Londoner, der klingt wie aus dem Mississippi-Delta: das zweite Album von Kaspar „Berry“ Rapkin und seinen Swampdogs."
+bildnachweis: >-
+  Cover: Kaspar „Berry“ Rapkin & The Swampdogs, Juke Joint In The Woods Records,
+  mit freundlicher Genehmigung
+kurztext: >-
+  Kaspar 'Berry' Rapkin verbindet auf „Blues From the Land of the Living“ seine
+  Begeisterung für den traditionellen Blues mit der Kraft und Intensität des
+  Bluesrock.
 date: 2026-12-19
 published: false
+angeheftet: false
+bild_seitlich: false
+artikelbild_aus: false
 ---
 In unserer Albumkategorie „Entdeckung“ möchten wir Alben vorstellen, die in der deutschen Musikpresse bislang wenig Beachtung gefunden haben, aus unserer Sicht aber hörenswert sind. Eröffnen möchten wir die Kategorie mit „Blues From the Land of the Living“ von Kaspar „Berry“ Rapkin.
-
-Dass die Beschäftigung mit traditionellen Formen des Blues keineswegs zu einem rückwärtsgewandten musikalischen Schaffen führen muss, zeigt der junge britische Gitarrist und Sänger auf seinem mittlerweile zweiten Album.
 
 Der aus London stammende Rapkin griff mit zwölf Jahren zur Gitarre und fand über Stevie Ray Vaughan zum Blues. Bereits mit 18 Jahren stand er in New Orleans auf der Bühne. Ende 2024 bereiste er gemeinsam mit seinen beiden Bandkollegen Ian Davidson und Mia Casey die amerikanischen Südstaaten. Eine besondere Station dieser Reise war für ihn Bentonia in Mississippi, wo die Band im legendären Blue Front Café von Jimmy „Duck“ Holmes spielte. Mit dem Song „Bentonia“ hat Rapkin diesem Erlebnis nun auch musikalisch Ausdruck verliehen.
 
