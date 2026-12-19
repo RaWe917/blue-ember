@@ -16,7 +16,7 @@ bildnachweis: >-
   Cover: Kaspar „Berry“ Rapkin & The Swampdogs, Juke Joint In The Woods Records,
   mit freundlicher Genehmigung
 kurztext: >-
-  Kaspar 'Berry' Rapkin verbindet auf „Blues From the Land of the Living“ seine
+  Kaspar "Berry" Rapkin verbindet auf „Blues From the Land of the Living“ seine
   Begeisterung für den traditionellen Blues mit der Kraft und Intensität des
   Bluesrock.
 date: 2026-12-19
