@@ -53,7 +53,7 @@ Dass die Platte durchaus auch anders wahrgenommen wurde, zeigt eine zeitgenössi
 
 Auch das Album selbst war ein beachtlicher kommerzieller Erfolg. Bereits im April 1963 führte Billboard die Platte als „Half Million Seller“, also als Album mit einer halben Million verkaufter Exemplare.
 
-Das Album spiegelt dabei selbst schon eine Entwicklung wider. Es wurde nicht in einem Zug aufgenommen: Die Aufnahmen entstanden in der zweiten Hälfte der 1950er-Jahre und im Jahr 1960. Einige der Stücke waren zuvor bereits als Singles erschienen. So bündelt die Platte mehrere Jahre, in denen Bland seinen eigenen Stil entwickelte.
+Das Album selbst spiegelt dabei schon eine Entwicklung wider. Es wurde nicht in einem Zug aufgenommen: Die Aufnahmen entstanden in der zweiten Hälfte der 1950er-Jahre und im Jahr 1960. Einige der Stücke waren zuvor bereits als Singles erschienen. Da die auf dem Album versammelten Aufnahmen über einen Zeitraum von mehreren Jahren entstanden sind, spiegelt „Two Steps from the Blues“ auch eine Phase der musikalischen Entwicklung Bobby Blands wider, in der sich Blues, Gospel und der aufkommende Soul zunehmend miteinander verbanden.
 
 **Wo die Songs weiterleben**
 
