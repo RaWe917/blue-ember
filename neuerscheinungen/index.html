@@ -5,7 +5,7 @@ title: Neue Alben – Alben
 {%- assign liste = site.artikel | where: "rubrik", "Neuerscheinung" -%}
 {%- assign oben = liste | where: "angeheftet", true | sort: "date" | reverse -%}
 {%- assign rest = liste | where_exp: "a", "a.angeheftet != true" -%}
-{%- assign alben = site.artikel | where: "rubrik", "Album" -%}
+{%- assign alben = site.artikel | where: "rubrik", "Album" | where_exp: "a", "a.wegweisend != true" -%}
 {%- assign rest = rest | concat: alben | sort: "date" | reverse -%}
 <div class="wrap page">
   {% include seitenkopf.html seite="alben" %}

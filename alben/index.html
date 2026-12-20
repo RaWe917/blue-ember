@@ -2,7 +2,7 @@
 layout: default
 title: Alben
 ---
-{%- assign liste = site.artikel | where: "rubrik", "Album" | sort: "date" | reverse -%}
+{%- assign liste = site.artikel | where: "rubrik", "Album" | where_exp: "a", "a.wegweisend != true" | sort: "date" | reverse -%}
 <div class="wrap page">
   {% include seitenkopf.html seite="alben" %}
   {% include alben-reiter.html aktiv="alt" %}
