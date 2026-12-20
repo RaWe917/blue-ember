@@ -9,7 +9,7 @@ kurztext: >-
   Hörer zum handgemachten Blues, oder bleiben sie bei der Maschine? Wir haben
   uns die Zahlen angesehen.
 date: 2026-12-21 14:00:00
-published: true
+published: false
 angeheftet: false
 bild_seitlich: false
 artikelbild_aus: false
