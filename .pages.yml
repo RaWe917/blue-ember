@@ -94,11 +94,14 @@ content:
     path: _data/seiten.yml
     fields:
       - name: alben
-        label: "Alben (Menü; Reiter „Neue Alben“ und „Alben“)"
+        label: "Alben (Menü; Reiter „Neue Alben“, „Alben“, „Wegweisende Alben“)"
         type: object
         fields:
           - { name: titel, label: Überschrift, type: string }
           - { name: untertitel, label: Unterzeile (leer = keine), type: string }
+          - { name: hinweis_neu, label: "Hinweis unter den Reitern: Neue Alben (leer = keiner)", type: string }
+          - { name: hinweis_alben, label: "Hinweis unter den Reitern: Alben (leer = keiner)", type: string }
+          - { name: hinweis_wegweisend, label: "Hinweis unter den Reitern: Wegweisende Alben (leer = keiner)", type: string }
       - name: wissenswertes
         label: "Wissenswertes"
         type: object

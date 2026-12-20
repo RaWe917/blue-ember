@@ -3,3 +3,6 @@
   <a href="{{ '/alben/' | relative_url }}"{% if include.aktiv == "alt" %} aria-current="page"{% endif %}>Alben</a>
   <a href="{{ '/wegweisende-alben/' | relative_url }}"{% if include.aktiv == "weg" %} aria-current="page"{% endif %}>Wegweisende Alben</a>
 </div>
+{%- assign s = site.data.seiten.alben -%}
+{%- if include.aktiv == "neu" -%}{%- assign hinweis = s.hinweis_neu -%}{%- elsif include.aktiv == "alt" -%}{%- assign hinweis = s.hinweis_alben -%}{%- elsif include.aktiv == "weg" -%}{%- assign hinweis = s.hinweis_wegweisend -%}{%- else -%}{%- assign hinweis = "" -%}{%- endif -%}
+{% if hinweis != "" and hinweis %}<p class="reiter-hinweis">{{ hinweis }}</p>{% endif %}

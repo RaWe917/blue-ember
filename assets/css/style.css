@@ -265,6 +265,7 @@ a.tk-item:hover{text-decoration:underline}
 .reiter a{padding:8px 0;color:var(--muted);font-weight:600;text-decoration:none;border-bottom:3px solid transparent;margin-bottom:-1px}
 .reiter a:hover{color:var(--ink)}
 .reiter a[aria-current]{color:var(--ink);border-bottom-color:var(--ember)}
+.reiter-hinweis{margin:12px 0 0;color:var(--muted);font-size:15px}
 .bald{color:#1f5fa8;font-weight:700;letter-spacing:.03em}
 /* Kennzeichnung: pro Karte nur ein Wort – NEU (rot) bzw. DEMNÄCHST (blau) ersetzt die Rubrik */
 .rubrik .neu:not([hidden]) ~ .rk,.rubrik .bald:not([hidden]) ~ .rk{display:none}
