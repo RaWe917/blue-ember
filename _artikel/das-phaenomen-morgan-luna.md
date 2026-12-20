@@ -5,7 +5,7 @@ artikel_titel: KI-generierte Musik – eine Chance für den handgemachten Blues?
 bild: /assets/img/ki-in-der-musik-hologramm.jpg
 bildnachweis: Symbolbild (KI-generiert)
 kurztext: >-
-  Eine Bluessängerin, die es gar nicht gibt, mit Hunderttausenden Hörern. Kann
+  Hunderttausende hören eine Bluessängerin, die es gar nicht gibt. Kann
   KI-Musik ein Weg zum handgemachten Blues sein?
 date: 2026-12-21 14:00:00
 published: false
