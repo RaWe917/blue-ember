@@ -11,8 +11,8 @@ kopfbild: /assets/img/wegweisende-alben-kopf.jpg
 bild: /assets/img/two-steps-symbolbild-blues-club.jpg
 bildnachweis: "Symbolbild"
 kurztext: "Damals verspottet, beim Publikum ein Erfolg, heute ein Wendepunkt: Bobby „Blue“ Blands „Two Steps from the Blues“ eröffnet unsere Reihe „Wegweisende Alben“."
-date: 2026-12-13
-published: false
+date: 2026-12-20 09:00:00
+published: true
 wegweisend: true
 ---
 In der Reihe „Wegweisende Alben“ wollen wir auf Alben aufmerksam machen, die den Blues auf besondere Weise geprägt oder verändert haben. Solche Veränderungen können ganz unterschiedlich verlaufen: evolutionär oder revolutionär. Evolutionär im Sinne einer allmählichen musikalischen Weiterentwicklung, revolutionär im Sinne eines grundlegenden, unmittelbar erkennbaren Umbruchs.
