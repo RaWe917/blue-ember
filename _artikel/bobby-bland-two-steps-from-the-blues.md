@@ -6,7 +6,7 @@ bandvorstellung: false
 kuenstler: Bobby „Blue“ Bland
 title: Two Steps from the Blues
 label: Duke Records, 1961
-artikel_titel: "Wegweisende Alben: Kirche, mitten im Blues"
+artikel_titel: "Wegweisende Alben: Zwei Schritte in eine neue Richtung"
 links:
   - titel: Two Steps from the Blues bei Wikipedia (englisch)
     url: https://en.wikipedia.org/wiki/Two_Steps_from_the_Blues
