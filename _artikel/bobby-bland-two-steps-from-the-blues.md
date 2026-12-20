@@ -6,15 +6,17 @@ bandvorstellung: false
 kuenstler: Bobby „Blue“ Bland
 title: Two Steps from the Blues
 label: Duke Records, 1961
-youtube: https://www.youtube.com/watch?v=aKq-6rhOyeA
 artikel_titel: "Wegweisende Alben: Zwei Schritte in eine neue Richtung"
 links:
   - titel: Two Steps from the Blues bei Wikipedia (englisch)
     url: https://en.wikipedia.org/wiki/Two_Steps_from_the_Blues
+youtube: https://www.youtube.com/watch?v=aKq-6rhOyeA
 bild: /assets/img/two-steps-symbolbild-blues-club.jpg
 bildnachweis: Symbolbild
 kopfbild: /assets/img/wegweisende-alben-kopf.jpg
-kurztext: "Kein Umbruch, aber ein Schritt nach vorn: Mit Bobby „Blue“ Blands „Two Steps from the Blues“ (1961) eröffnen wir die Reihe „Wegweisende Alben“."
+kurztext: >-
+  Kein Umbruch, aber ein Schritt nach vorn: Mit Bobby „Blue“ Blands „Two Steps
+  from the Blues“ (1961) eröffnen wir die Reihe „Wegweisende Alben“.
 date: 2026-12-20 09:00:00
 published: true
 angeheftet: false
@@ -41,7 +43,7 @@ Stilprägend ist aber nicht nur die herausgehobene Rolle der Stimme, sondern auc
 
 **Damals: Spott und Erfolg**
 
-Diese musikalische Ausrichtung blieb nicht ohne Kritik. Als das Album Anfang der 1960er-Jahre in England erschien, spottete ein Kritiker, es sei „Two million steps from the blues“, also zwei Millionen Schritte vom Blues entfernt. Mike Atherton, der diese Episode 2012 in der Zeitschrift Echoes schildert, führt das Urteil auf Gehässigkeit, Unkenntnis oder beides zurück. Nach seiner Einschätzung wurde in britischen Blueskreisen damals vor allem der alte, ländlich geprägte Blues verehrt.
+Diese musikalische Ausrichtung blieb nicht ohne Kritik. Als das Album Anfang der 1960er-Jahre in England erschien, spottete ein Kritiker, es sei „Two million steps from the blues“ entfernt. Mike Atherton, der auf diese Kritik 2012 in der Zeitschrift Echoes hinwies, führt das Urteil auf Gehässigkeit und Unkenntnis zurück. Nach seiner Einschätzung wurde in britischen Blueskreisen damals vor allem der alte, ländlich geprägte Blues verehrt.
 
 Der stilistische Wandel blieb also keineswegs unbemerkt.
 
