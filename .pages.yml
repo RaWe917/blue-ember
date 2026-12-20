@@ -55,6 +55,7 @@ content:
       - { name: angeheftet, label: "Oben anheften (z. B. Monatsübersicht der Neuerscheinungen)", type: boolean }
       - { name: bild_seitlich, label: "Bild klein links neben dem Text zeigen (z. B. Buchcover)", type: boolean }
       - { name: artikelbild_aus, label: "Bild im Beitrag nicht zeigen (nur auf der Karte)", type: boolean }
+      - { name: kartenbild, label: "Eigenes Bild für die Karte (quadratisch; leer = Artikelbild)", type: image }
 
   - name: termine
     label: Termine
