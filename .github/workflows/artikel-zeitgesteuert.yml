@@ -1,0 +1,17 @@
+# Baut die Seite zu einem festen Zeitpunkt neu, damit ein Artikel mit
+# künftigem Datum erscheint (Jekyll baut Artikel erst ab ihrem Datum, Zeit = UTC).
+# 21.12.2026 14:00 UTC = 15:00 Berlin: „Das Phänomen Morgan Luna“.
+name: Artikel zeitgesteuert
+on:
+  schedule:
+    - cron: "1 14 21 12 *"
+  workflow_dispatch:
+permissions:
+  pages: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - run: gh api -X POST repos/${{ github.repository }}/pages/builds
+        env:
+          GH_TOKEN: ${{ github.token }}
