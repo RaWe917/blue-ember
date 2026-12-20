@@ -1,5 +1,8 @@
 ---
 rubrik: Album
+entdeckung: false
+wegweisend: true
+bandvorstellung: false
 kuenstler: Bobby „Blue“ Bland
 title: Two Steps from the Blues
 label: Duke Records, 1961
@@ -7,21 +10,27 @@ artikel_titel: "Wegweisende Alben: Kirche, mitten im Blues"
 links:
   - titel: Two Steps from the Blues bei Wikipedia (englisch)
     url: https://en.wikipedia.org/wiki/Two_Steps_from_the_Blues
-kopfbild: /assets/img/wegweisende-alben-kopf.jpg
 bild: /assets/img/two-steps-symbolbild-blues-club.jpg
-bildnachweis: "Symbolbild"
-kurztext: "Damals verspottet, beim Publikum ein Erfolg, heute ein Wendepunkt: Bobby „Blue“ Blands „Two Steps from the Blues“ eröffnet unsere Reihe „Wegweisende Alben“."
+bildnachweis: Symbolbild
+kopfbild: /assets/img/wegweisende-alben-kopf.jpg
+kurztext: >-
+  Damals verspottet, beim Publikum ein Erfolg, heute ein Wendepunkt: Bobby
+  „Blue“ Blands „Two Steps from the Blues“ eröffnet unsere Reihe „Wegweisende
+  Alben“.
 date: 2026-12-20 09:00:00
 published: true
-wegweisend: true
+angeheftet: false
+bild_seitlich: false
+artikelbild_aus: false
 ---
-In der Reihe „Wegweisende Alben“ wollen wir auf Alben aufmerksam machen, die den Blues auf besondere Weise geprägt oder verändert haben. Solche Veränderungen können ganz unterschiedlich verlaufen: evolutionär oder revolutionär. Evolutionär im Sinne einer allmählichen musikalischen Weiterentwicklung, revolutionär im Sinne eines grundlegenden, unmittelbar erkennbaren Umbruchs.
+In der Reihe „Wegweisende Alben“ wollen wir auf Alben aufmerksam machen, die den Blues auf besondere Weise geprägt oder verändert haben. Solche Veränderungen können ganz unterschiedlich verlaufen: eher evolutionär oder revolutionär. Evolutionär im Sinne einer allmählichen musikalischen Weiterentwicklung, revolutionär im Sinne eines grundlegenden, unmittelbar erkennbaren Umbruchs.  
 
-Entsprechend unterschiedlich wirken auch die Alben. Manche lassen sofort aufhorchen: Sie fordern heraus, lassen den Hörer fragend oder verwirrt zurück, und man merkt, dass hier etwas Neues passiert. Bei anderen zeigt sich erst im Rückblick, dass sie einen Anstoß gegeben und eine Veränderung in Gang gesetzt haben. Damals galten sie als gute, oft auch erfolgreiche Platten, deren ganze musikgeschichtliche Bedeutung sich jedoch erst im Nachhinein erschließt.
+Manche Alben lassen sofort aufhorchen: Sie fordern heraus, lassen den Hörer fragend oder verwirrt zurück, und man merkt, dass hier etwas Neues passiert. Bei anderen zeigt sich erst im Rückblick, dass sie einen Anstoß gegeben und eine Veränderung in Gang gesetzt haben. Damals galten sie als gute, oft auch erfolgreiche Platten, deren ganze musikgeschichtliche Bedeutung sich jedoch erst im Nachhinein erschließt.
 
 Mit einem solchen, eher evolutionären Album eröffnen wir diese Reihe:
 
-**Bobby „Blue“ Bland – „Two Steps from the Blues“**<br>
+**Bobby „Blue“ Bland – „Two Steps from the Blues“**  
+
 1961, Duke Records
 
 Heute zählt dieses Album zu den wegweisenden Werken in der Entwicklung des Soul-Blues. AllMusic bezeichnet „Two Steps from the Blues“ als einen Wendepunkt des modernen Blues, und die Blues Foundation hat das Album 1997 in ihre Hall of Fame aufgenommen. Als wesentliches Merkmal gilt die Verbindung des Blues aus den Kneipen mit Gospel und Southern Soul. Beim Hören lässt sich gut nachvollziehen, was damit gemeint ist.
@@ -40,7 +49,7 @@ Der stilistische Wandel blieb also keineswegs unbemerkt.
 
 Darin liegt eine gewisse Ironie: Ausgerechnet die vermeintlich zu große Entfernung vom traditionellen Blues begründet heute einen wesentlichen Teil der Bedeutung dieses Albums.
 
-Dass die Platte durchaus auch anders wahrgenommen wurde, zeigt eine zeitgenössische Rezension aus den USA. Das Branchenblatt Cash Box lobte am 13. Mai 1961 den „erdigen, ungeschliffenen Blues“ des R&B-Stars. Und Bland traf den Nerv des amerikanischen Publikums: Sechs der zwölf Titel des Albums erreichten als Singles die Top 10 der R&B-Charts von Billboard. „I Pity the Fool“ kam auf Platz 1, „I'll Take Care of You“ und „Don't Cry No More“ jeweils auf Platz 2.
+Dass die Platte durchaus auch anders wahrgenommen wurde, zeigt eine zeitgenössische Rezension aus den USA. Das Branchenblatt Cash Box lobte am 13. Mai 1961 den „erdigen, ungeschliffenen Blues“ des R&amp;B-Stars. Und Bland traf den Nerv des amerikanischen Publikums: Sechs der zwölf Titel des Albums erreichten als Singles die Top 10 der R&amp;B-Charts von Billboard. „I Pity the Fool“ kam auf Platz 1, „I'll Take Care of You“ und „Don't Cry No More“ jeweils auf Platz 2.
 
 Auch das Album selbst war ein beachtlicher kommerzieller Erfolg. Bereits im April 1963 führte Billboard die Platte als „Half Million Seller“, also als Album mit einer halben Million verkaufter Exemplare.
 
@@ -75,4 +84,4 @@ Kein revolutionärer Umbruch, sondern ein deutlicher Schritt: Bland verbindet au
 - [Mike Atherton, Echoes, 2012](https://www.rocksbackpages.com/Library/Article/bobby-blue-bland-itwo-steps-from-the-bluesi-soul-jam-)
 - [Jazz Journal – Rezension von 2024](https://jazzjournal.co.uk/2024/08/21/bobby-bland-two-steps-from-the-blues/)
 - [Offizielle David-Bowie-Website – The Manish Boys](https://www.davidbowie.com/blog/2020/3/9/18-year-old-manish-boy-is-55)
-- [Rock & Roll Hall of Fame – Angaben zu den Aufnahmedaten](https://catalog.rockhall.com/rrhof-ais/Details/fullCatalogue/200024230)
+- [Rock &amp; Roll Hall of Fame – Angaben zu den Aufnahmedaten](https://catalog.rockhall.com/rrhof-ais/Details/fullCatalogue/200024230)
