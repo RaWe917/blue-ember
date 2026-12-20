@@ -13,10 +13,7 @@ links:
 bild: /assets/img/two-steps-symbolbild-blues-club.jpg
 bildnachweis: Symbolbild
 kopfbild: /assets/img/wegweisende-alben-kopf.jpg
-kurztext: >-
-  Damals verspottet, beim Publikum ein Erfolg, heute ein Wendepunkt: Bobby
-  „Blue“ Blands „Two Steps from the Blues“ eröffnet unsere Reihe „Wegweisende
-  Alben“.
+kurztext: "Kein Umbruch, aber ein Schritt nach vorn: Mit Bobby „Blue“ Blands „Two Steps from the Blues“ (1961) eröffnen wir die Reihe „Wegweisende Alben“."
 date: 2026-12-20 09:00:00
 published: true
 angeheftet: false
