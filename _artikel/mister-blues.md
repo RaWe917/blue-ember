@@ -28,5 +28,3 @@ Unser Motto: „Das Leben ist Blues – es kommt drauf an, was man daraus macht!
 - Michael „Locke“ Habich – Schlagzeug
 - Torsten Buncher – Mundharmonika und Gesang
 - Bert Halbwachs – Gitarre und Gesang
-
-*Text: Mister Blues, redaktionell bearbeitet von Blue Ember*
