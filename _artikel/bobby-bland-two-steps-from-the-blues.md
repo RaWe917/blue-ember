@@ -11,7 +11,7 @@ links:
   - titel: Two Steps from the Blues bei Wikipedia (englisch)
     url: https://en.wikipedia.org/wiki/Two_Steps_from_the_Blues
 youtube: https://www.youtube.com/watch?v=aKq-6rhOyeA
-bild: /assets/img/two-steps-symbolbild-blues-club.jpg
+bild: /assets/img/symbol-two-steps-from-the-blues.jpg
 bildnachweis: Symbolbild
 kopfbild: /assets/img/wegweisende-alben-kopf.jpg
 kurztext: >-
