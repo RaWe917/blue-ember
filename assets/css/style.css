@@ -21,15 +21,16 @@ a{color:inherit}
 /* Kopf */
 .top{background:var(--navy);color:#fff;position:sticky;top:0;z-index:10}
 .top .wrap{display:flex;align-items:center;gap:clamp(16px,3vw,36px);min-height:82px}
-.logo{display:block;text-decoration:none;color:#fff;line-height:1}
+.logo{display:block;text-decoration:none;color:#fff;line-height:1;white-space:nowrap;flex-shrink:0}
 .logo b{display:block;font:600 clamp(28px,3.4vw,40px)/1 Oswald,sans-serif;letter-spacing:.01em;text-transform:uppercase}
 .logo b span{color:var(--ember)}
 .logo small{display:block;font:600 clamp(11px,1.2vw,14px)/1.1 "Fira Sans",sans-serif;letter-spacing:.08em;margin-top:6px;white-space:nowrap;text-transform:uppercase}
 .top .logo{padding-right:clamp(16px,3vw,36px);border-right:1.5px solid #ffffffb0}
 nav ul{display:flex;gap:clamp(14px,2.6vw,36px);list-style:none;margin:0;padding:0}
-nav a{text-decoration:none;font-size:16px;padding:8px 0;display:block}
+nav a{text-decoration:none;font-size:16px;padding:8px 0;display:block;white-space:nowrap}
 nav a:hover{color:var(--ember)}
 nav .extra{border-left:1px solid #ffffff59;padding-left:clamp(14px,2.6vw,36px)}
+@media (max-width:1120px) and (min-width:1001px){nav ul{gap:16px}nav .extra{padding-left:16px}nav a{font-size:15px}}
 .icons{margin-left:auto;display:flex;gap:6px}
 .ib{width:44px;height:44px;display:grid;place-items:center;background:none;border:0;color:#fff;cursor:pointer;border-radius:50%;text-decoration:none}
 .ib:hover{background:#ffffff18}
