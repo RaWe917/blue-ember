@@ -1,0 +1,39 @@
+# Hält Bilder schlank: Sobald neue Bilder (z. B. über das CMS) hochgeladen werden,
+# werden zu große Originale verkleinert und kleine Kartenbilder angelegt.
+# Einzelheiten stehen in _werkzeuge/bilder.py.
+name: Bilder verkleinern
+on:
+  push:
+    branches: [main]
+    paths:
+      - "assets/img/**"
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+concurrency:
+  group: bilder
+  cancel-in-progress: false
+jobs:
+  bilder:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pillow
+      - run: python _werkzeuge/bilder.py
+      - name: Änderungen speichern
+        run: |
+          git add -A assets/img assets/karten
+          if git diff --cached --quiet; then echo "Nichts zu tun."; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898699+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Bilder automatisch verkleinert"
+          git pull --rebase
+          git push
+          sleep 20
+          gh api -X POST repos/${{ github.repository }}/pages/builds
+        env:
+          GH_TOKEN: ${{ github.token }}

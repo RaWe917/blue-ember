@@ -16,7 +16,7 @@ title: Startseite
 <div class="wrap">
   <div class="tiles">
     {% for k in s.kacheln %}
-    <a class="tile" href="{% include link.html url=k.link %}"><img src="{{ k.bild | relative_url }}" alt=""><span><strong>{{ k.titel }}</strong><em>{{ k.untertitel }}</em></span></a>
+    <a class="tile" href="{% include link.html url=k.link %}"><img src="{% include kartenbild.html bild=k.bild %}" alt=""><span><strong>{{ k.titel }}</strong><em>{{ k.untertitel }}</em></span></a>
     {% endfor %}
   </div>
 

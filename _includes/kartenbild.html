@@ -1,0 +1,6 @@
+{%- comment -%} Liefert für ein Bild die kleine Kartenfassung aus /assets/karten/, falls vorhanden (angelegt von _werkzeuge/bilder.py), sonst das Original. {%- endcomment -%}
+{%- assign kb_pfad = include.bild | default: "" -%}
+{%- assign kb_name = kb_pfad | split: "/" | last -%}
+{%- assign kb_klein = "/assets/karten/" | append: kb_name -%}
+{%- assign kb_treffer = site.static_files | where: "path", kb_klein | first -%}
+{%- if kb_pfad contains "/assets/img/" and kb_treffer -%}{{ kb_klein | relative_url }}{%- else -%}{{ kb_pfad | relative_url }}{%- endif -%}
