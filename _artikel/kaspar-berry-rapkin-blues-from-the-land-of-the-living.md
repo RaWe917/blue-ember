@@ -12,9 +12,8 @@ links:
     url: https://kbrblues.com
 youtube: https://www.youtube.com/watch?v=HZgDZOOKyrw
 plattenschrank: Ein Tipp für Neugierige
-bildnachweis: >-
-  Cover: Kaspar „Berry“ Rapkin & The Swampdogs, Juke Joint In The Woods Records,
-  mit freundlicher Genehmigung
+bild: /assets/img/symbol-blues-from-the-land-of-the-living.jpg
+bildnachweis: Symbolbild
 kurztext: >-
   Kaspar „Berry“ Rapkin verbindet auf „Blues From the Land of the Living“ seine
   Begeisterung für den traditionellen Blues mit der Kraft und Intensität des
