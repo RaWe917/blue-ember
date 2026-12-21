@@ -88,6 +88,9 @@ nav .extra{border-left:1px solid #ffffff59;padding-left:clamp(14px,2.6vw,36px)}
 @media (min-width:1001px){.recs .tkarte{grid-column:5;grid-row:1 / span 3}}
 @media (max-width:1000px){.recs .nur-pc-karte{display:none}}
 .others{grid-template-columns:repeat(5,1fr)}
+.card{display:flex;flex-direction:column;padding-bottom:17px}
+.card>a:first-child{display:block}
+.card>.more{margin-top:auto;padding-top:10px;align-self:flex-start}
 .card img{width:100%;height:auto;aspect-ratio:1;object-fit:cover}
 .rubrik{color:var(--ember);font-weight:600;font-size:13px;margin:12px 0 0}
 .page .rubrik{margin:0 0 6px;font-size:14px}
