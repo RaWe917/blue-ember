@@ -5,6 +5,6 @@ stadt: Bensheim
 bundesland: Hessen
 uhrzeit: ""
 ort: "Musiktheater Rex, Bensheim"
-text: ""
+text: "Mit Dani & Will Wilde und Heidi Joubert."
 link: ""
 ---

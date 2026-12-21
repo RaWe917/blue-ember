@@ -5,6 +5,6 @@ stadt: Wien
 bundesland: Ausland
 uhrzeit: ""
 ort: "Reigen, Wien (Österreich)"
-text: ""
+text: "Mit Dani Wilde."
 link: ""
 ---

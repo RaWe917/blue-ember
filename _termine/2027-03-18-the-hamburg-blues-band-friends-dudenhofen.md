@@ -5,6 +5,6 @@ stadt: Dudenhofen
 bundesland: Rheinland-Pfalz
 uhrzeit: ""
 ort: "Festhalle, Dudenhofen"
-text: ""
+text: "Mit Dani Wilde."
 link: ""
 ---

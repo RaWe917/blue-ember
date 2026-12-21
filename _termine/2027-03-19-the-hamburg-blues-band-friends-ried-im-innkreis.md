@@ -5,6 +5,6 @@ stadt: Ried im Innkreis
 bundesland: Ausland
 uhrzeit: ""
 ort: "KiK, Ried im Innkreis (Österreich)"
-text: ""
+text: "Mit Dani Wilde."
 link: ""
 ---

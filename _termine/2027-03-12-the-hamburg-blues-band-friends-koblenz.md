@@ -5,6 +5,6 @@ stadt: Koblenz
 bundesland: Rheinland-Pfalz
 uhrzeit: ""
 ort: "Café Hahn, Koblenz"
-text: ""
+text: "Mit Dani Wilde."
 link: ""
 ---
