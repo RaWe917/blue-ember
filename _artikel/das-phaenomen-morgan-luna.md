@@ -1,12 +1,16 @@
 ---
 rubrik: Anderes
+entdeckung: false
+wegweisend: false
+kurz: false
+bandvorstellung: false
 title: Das Phänomen Morgan Luna
 artikel_titel: KI-generierte Musik – eine Chance für den handgemachten Blues?
 bild: /assets/img/ki-in-der-musik-hologramm.jpg
 bildnachweis: Symbolbild (KI-generiert)
 kurztext: >-
-  Hunderttausende hören eine Bluessängerin, die es gar nicht gibt. Kann
-  KI-Musik ein Weg zum handgemachten Blues sein?
+  Hunderttausende hören eine Bluessängerin, die es gar nicht gibt. Kann KI-Musik
+  ein Weg zum handgemachten Blues sein?
 date: 2026-12-21 17:00:00
 published: true
 angeheftet: false
@@ -21,7 +25,7 @@ Die Zahlen sind beachtlich. Rund 200.000 Menschen hören Morgan Luna jeden Monat
 
 Nur: Morgan Luna gibt es nicht.
 
-Es ist offensichtlich, dass Stimme, Songs und Bilder von einer künstlichen Intelligenz stammen. Noch absurder: Auf der offiziellen Webseite tritt Morgan Luna gleich zweimal auf, als Frau und als Mann mit Hut und grauem Bart. Im Begleittext ist folgerichtig auch nicht von einer Sängerin die Rede, sondern von einem Musikprojekt. Dazu gibt es ein umfangreiches Merch-Angebot und Songs, die man kostenpflichtig herunterladen kann. Hinter Morgan Luna verbirgt sich offenbar ein ziemlich ausgefeiltes und profitorientiertes Musikprojekt.
+Es ist offensichtlich, dass Stimme, Songs und Bilder KI-generiert sind. Noch absurder: Auf der offiziellen Webseite tritt Morgan Luna gleich zweimal auf, als Frau und als Mann mit Hut und grauem Bart. Im Begleittext ist folgerichtig auch nicht von einer Sängerin die Rede, sondern von einem Musikprojekt. Dazu gibt es ein umfangreiches Merch-Angebot und Songs, die man kostenpflichtig herunterladen kann. Hinter Morgan Luna verbirgt sich offenbar ein ziemlich ausgefeiltes und profitorientiertes Musikprojekt.
 
 **Wer steckt dahinter?**
 
