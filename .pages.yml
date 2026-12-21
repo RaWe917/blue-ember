@@ -22,6 +22,7 @@ content:
           values: [Neuerscheinung, Album, Hörtipp, Wissenswertes, Anderes, Region OWL, In eigener Sache]
       - { name: entdeckung, label: "Entdeckung (nur Rubrik Album: grüner Hinweis ENTDECKUNG für weniger bekannte Alben)", type: boolean }
       - { name: wegweisend, label: "Wegweisend (Reihe Wegweisende Alben: türkiser Hinweis WEGWEISEND statt Rubrik)", type: boolean }
+      - { name: kurz, label: "Kurz vorgestellt (kurze Albumvorstellung, Hinweis KURZ VORGESTELLT)", type: boolean }
       - { name: bandvorstellung, label: "Bandvorstellung (nur Rubrik Region OWL: erscheint dort unter „Bands aus OWL stellen sich vor“)", type: boolean }
       - { name: kuenstler, label: "Interpret (nur bei Alben, steht kursiv über dem Titel)", type: string }
       - { name: title, label: "Titel (Albumtitel bzw. Überschrift, steht groß)", type: string, required: true }
