@@ -5,6 +5,6 @@ stadt: Brück
 bundesland: Brandenburg
 uhrzeit: ""
 ort: "Landgasthof, Brück"
-text: "Rawcoustic Tour 2027, im Acoustic Trio."
+text: "Rawcoustic Tour 2027."
 link: "https://www.tgcopperfield.com/#Live"
 ---

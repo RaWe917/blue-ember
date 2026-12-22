@@ -5,6 +5,6 @@ stadt: Freyung
 bundesland: Bayern
 uhrzeit: ""
 ort: "Freybühne, Freyung"
-text: "Rawcoustic Tour 2027, im Acoustic Trio."
+text: "Rawcoustic Tour 2027."
 link: "https://www.tgcopperfield.com/#Live"
 ---

@@ -5,6 +5,6 @@ stadt: Freiberg
 bundesland: Sachsen
 uhrzeit: ""
 ort: "Brauhof, Freiberg"
-text: "Rawcoustic Tour 2027, im Acoustic Trio."
+text: "Rawcoustic Tour 2027."
 link: "https://www.tgcopperfield.com/#Live"
 ---
