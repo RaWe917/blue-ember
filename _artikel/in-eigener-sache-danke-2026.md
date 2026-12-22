@@ -8,6 +8,7 @@ date: 2026-12-22 16:00:00
 published: true
 angeheftet: false
 bild_seitlich: false
+artikelbild_aus: true
 ---
 Seit Anfang Dezember gibt es Blue Ember, und vom ersten Tag an haben wir viel Hilfe und Ermunterung erfahren. Das hat uns sehr gefreut, und dafür möchten wir uns herzlich bedanken. Danke auch an die Labels, Veranstalter und Bands, die uns unterstützt haben, und an unseren Partner, die Blues & Rock Garage.
 
