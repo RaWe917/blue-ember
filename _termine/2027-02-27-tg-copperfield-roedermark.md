@@ -5,6 +5,6 @@ stadt: Rödermark
 bundesland: Hessen
 uhrzeit: ""
 ort: "Kelterscheune, Rödermark"
-text: "Rawcoustic Tour 2027."
-link: ""
+text: "Rawcoustic Tour 2027, im Acoustic Trio."
+link: "https://www.tgcopperfield.com/#Live"
 ---
