@@ -43,7 +43,7 @@ title: Termine
         <h3>{{ t.title }}</h3>
         {% if t.ort and t.ort != "" %}<p>{{ t.ort }}</p>{% endif %}
         {% if t.text and t.text != "" %}<p>{{ t.text }}</p>{% endif %}
-        {% if t.link and t.link != "" %}<a class="more" href="{{ t.link }}" rel="noopener">Mehr Infos {% include pfeil.html %}</a>{% endif %}
+        {% if t.link and t.link != "" %}<a class="more" href="{{ t.link }}" rel="noopener">{% if t.linktext and t.linktext != "" %}{{ t.linktext }}{% else %}Mehr Infos{% endif %} {% include pfeil.html %}</a>{% endif %}
       </div>
     </li>
     {% endif %}{% endfor %}
