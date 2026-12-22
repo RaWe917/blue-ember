@@ -57,7 +57,7 @@
   if (tf && $('dates')) {
     tf.hidden = false;
     const suche = $('tf-suche'), region = $('tf-region');
-    const norm = t => t.toLowerCase().replace(/ß/g, 'ss').replace(/&amp;/g, '&');
+    const norm = t => t.toLowerCase().replace(/ß/g, 'ss').replace(/&amp;/g, '&').replace(/\./g, '');
     const filtern = () => {
       const q = norm(suche.value.trim()), r = region.value;
       let treffer = 0;
