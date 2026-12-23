@@ -31,7 +31,7 @@ Kaspar „Berry“ Rapkin tritt, wie hier, mit den Swampdogs als Trio auf. Zur B
 
 Neben sieben Eigenkompositionen finden sich vier Stücke aus der Blues- und Gospeltradition: Son Houses „Death Letter“, Mississippi Fred McDowells „61 Highway“ (hier „Highway 61“), Charley Pattons „Oh Death“ und das Gospellied „This Train“. Die vier Stücke werden allerdings nicht einfach nachgespielt, sondern bekommen in Rapkins Interpretation eine eigene Note. „Death Letter“ wird rockiger. „Oh Death“ bekommt durch das Cello eine ganz eigene Stimmung. Und bei „This Train“ orientiert er sich am britischen Skiffle à la Lonnie Donegan.
 
-Auch die eigenen Songs gehen in verschiedene Richtungen. „Pearly Gates“ verbindet Gospel mit Rock: Der Song kommt aus dem Gospel, hat aber einen deutlich rockigen Zug. „It Is What It Is“ ist eine Ballade mit einem Schuss Bluesrock.
+Auch die eigenen Songs gehen in verschiedene Richtungen. „Pearly Gates“ ist nah am Gospel, „It Is What It Is“ eine Ballade mit einem Schuss Bluesrock.
 
 Uns gefällt die Mischung aus Eigenkompositionen und neu interpretiertem traditionellem Blues, ebenso wie die eher ungewohnte Besetzung mit Cello.
 
