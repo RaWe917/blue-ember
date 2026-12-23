@@ -13,6 +13,10 @@ Wir informieren möglichst jede Woche über Neuerscheinungen und Vorankündigung
 
 Regelmäßig blicken wir zurück und stellen Alben vor, die den Blues geprägt haben. Denn wer den Blues von heute hört, versteht ihn besser, wenn er weiß, woher er kommt.
 
+## Wissenswertes
+
+Hier geht es um die Menschen und Geschichten hinter der Musik: um Jahrestage und Lebenswege, um neue Bücher, Tourneen und Hintergründe aus der Welt des Blues.
+
 ## Konzerte
 
 Den Blues zu entdecken heißt auch, ihn live zu erleben. Deshalb gibt es bei uns eine ausführliche Terminliste mit Konzerten und Veranstaltungen aus der Region und darüber hinaus.
