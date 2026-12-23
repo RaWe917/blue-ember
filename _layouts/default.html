@@ -42,12 +42,13 @@
   <div class="wrap menuzeile">
     <nav id="menu" aria-label="Hauptmenü">
       <ul>
-        <li><a href="{{ '/neuerscheinungen/' | relative_url }}">Alben</a></li>
-        <li><a href="{{ '/wissenswertes/' | relative_url }}">Wissenswertes</a></li>
-        <li><a href="{{ '/termine/' | relative_url }}">Termine</a></li>
-        <li><a href="{{ '/ueber-uns/' | relative_url }}">Über uns</a></li>
-        <li class="extra"><a href="{{ '/region-owl/' | relative_url }}">Blues vor Ort</a></li>
-        <li class="extra"><a href="{{ '/anderes/' | relative_url }}">{{ site.data.seiten.anderes.titel }}</a></li>
+        {%- assign u = page.url -%}
+        <li><a href="{{ '/alben/' | relative_url }}"{% if u contains '/alben/' or u contains '/neuerscheinungen/' or u contains '/wegweisende-alben/' %} aria-current="page"{% endif %}>Alben</a></li>
+        <li><a href="{{ '/wissenswertes/' | relative_url }}"{% if u contains '/wissenswertes/' %} aria-current="page"{% endif %}>Wissenswertes</a></li>
+        <li><a href="{{ '/termine/' | relative_url }}"{% if u contains '/termine/' %} aria-current="page"{% endif %}>Termine</a></li>
+        <li><a href="{{ '/ueber-uns/' | relative_url }}"{% if u contains '/ueber-uns/' %} aria-current="page"{% endif %}>Über uns</a></li>
+        <li class="extra"><a href="{{ '/region-owl/' | relative_url }}"{% if u contains '/region-owl/' %} aria-current="page"{% endif %}>Blues vor Ort</a></li>
+        <li class="extra"><a href="{{ '/anderes/' | relative_url }}"{% if u contains '/anderes/' %} aria-current="page"{% endif %}>{{ site.data.seiten.anderes.titel }}</a></li>
       </ul>
     </nav>
     <div class="icons">

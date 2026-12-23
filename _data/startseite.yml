@@ -14,7 +14,7 @@ kacheln:
   - titel: Alben
     untertitel: Neuheiten, Wegweisendes, Entdeckungen
     bild: /assets/img/neu-plattenkiste.jpg
-    link: /neuerscheinungen/
+    link: /alben/
   - titel: Termine
     untertitel: Konzerte & Events
     bild: /assets/img/termine-konzert.jpg
