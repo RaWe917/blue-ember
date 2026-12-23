@@ -7,7 +7,7 @@
   {% if album %}
   <h3>{{ e.kuenstler }}</h3>
   <p class="album">{{ e.title }}</p>
-  <p class="meta">{% if e.label and e.label != "" %}{{ e.label }}<br>{% endif %}{% if e.vo %}VÖ: {{ e.vo | date: "%d.%m.%Y" }}{% endif %}</p>
+  <p class="meta">{% if e.label and e.label != "" %}{{ e.label }}{% if e.vo %}<br class="mbr"><span class="mpkt"> · </span>{% endif %}{% endif %}{% if e.vo %}VÖ: {{ e.vo | date: "%d.%m.%Y" }}{% endif %}</p>
   {% else %}
   <h3>{{ e.title }}</h3>
   {% endif %}
