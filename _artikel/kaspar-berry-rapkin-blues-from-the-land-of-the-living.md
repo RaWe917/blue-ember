@@ -6,7 +6,7 @@ kuenstler: Kaspar „Berry“ Rapkin & The Swampdogs
 title: Blues From the Land of the Living
 label: Juke Joint In The Woods Records
 vo: 2026-09-04
-artikel_titel: "Ein Cello im Juke Joint"
+artikel_titel: "Mit Gitarre und Cello im Juke Joint"
 links:
   - titel: Kaspar „Berry“ Rapkin – offizielle Website
     url: https://kbrblues.com
@@ -15,8 +15,8 @@ plattenschrank: Ein Tipp für Neugierige
 bild: /assets/img/symbol-blues-from-the-land-of-the-living.jpg
 bildnachweis: Symbolbild
 kurztext: "Eine gelungene Zusammenstellung eigener und traditioneller Songs, die eine eigene Note bekommen. Zudem findet hier das Cello seinen Weg in den Blues."
-date: 2026-12-19
-published: false
+date: 2026-12-23 11:00:00
+published: true
 angeheftet: false
 bild_seitlich: false
 artikelbild_aus: false
