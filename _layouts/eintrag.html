@@ -6,6 +6,63 @@ layout: default
 {%- assign seitlich = album -%}{%- if page.angeheftet == true or page.bild_seitlich == true -%}{%- assign seitlich = true -%}{%- endif -%}
 {%- comment -%} Hörtipp: Stimmungsbild groß oben über dem Beitrag, Cover (falls freigegeben) links neben dem Text {%- endcomment -%}
 {%- assign hoertipp = false -%}{%- if page.rubrik == "Hörtipp" -%}{%- assign hoertipp = true -%}{%- assign seitlich = false -%}{%- endif -%}
+{%- if album and hoertipp == false -%}
+{%- comment -%} Albumseite (neues Design 2027): Kopf mit Cover, Text in Lesespalte, Plattenschrank, Anspieltipp-Kasten, weitere Rezension {%- endcomment -%}
+{%- case page.plattenschrank -%}{%- when "Ja, unter Umständen" -%}{%- assign ps = "ja-unter-umstaenden" -%}{%- when "Es kann sich lohnen" -%}{%- assign ps = "kann-sich-lohnen" -%}{%- when "Ein Tipp für Neugierige" -%}{%- assign ps = "tipp-fuer-neugierige" -%}{%- when "Interessant, aber kein Muss" -%}{%- assign ps = "interessant-kein-muss" -%}{%- when "Wir nehmen es leider nicht auf" -%}{%- assign ps = "nehmen-wir-nicht-auf" -%}{%- else -%}{%- assign ps = "ja-definitiv" -%}{%- endcase -%}
+{%- assign marke = "" -%}{%- assign titel_box = "" -%}
+{%- if content contains '<p><strong>Unser Anspieltipp' -%}{%- assign marke = '<p><strong>Unser Anspieltipp' -%}{%- assign titel_box = "Unser Anspieltipp" -%}
+{%- elsif content contains '<p><strong>Unsere Hörempfehlung' -%}{%- assign marke = '<p><strong>Unsere Hörempfehlung' -%}{%- assign titel_box = "Unsere Hörempfehlung" -%}
+{%- elsif content contains '<p><strong>Hörempfehlung' -%}{%- assign marke = '<p><strong>Hörempfehlung' -%}{%- assign titel_box = "Hörempfehlung" -%}{%- endif -%}
+{%- if marke != "" -%}{%- assign teile = content | split: marke -%}{%- assign haupt = teile[0] -%}{%- capture box -%}{% for t in teile offset:1 %}{{ t }}{% endfor %}{%- endcapture -%}{%- assign box = box | remove_first: ":</strong>" | remove_first: "</strong>" | prepend: "<p>" -%}{%- else -%}{%- assign haupt = content -%}{%- assign box = "" -%}{%- endif -%}
+{%- if page.kartenbild and page.kartenbild != "" and page.bild == nil -%}{%- assign cov = page.kartenbild -%}{%- else -%}{%- assign cov = page.bild -%}{%- endif -%}
+<div class="wrap page albumseite">
+  <p class="brot"><a href="{{ '/alben/' | relative_url }}">Alben</a> / {% if page.wegweisend == true %}Wegweisendes Album{% elsif page.kurz == true %}Kurz vorgestellt{% else %}Albumrezension{% endif %}</p>
+  <header class="al-kopf">
+    {% if cov and cov != "" %}<figure class="al-cover"><img src="{{ cov | relative_url }}" alt="Cover: {{ page.kuenstler | escape }} – {{ page.title | escape }}">{% if page.bildnachweis and page.bildnachweis != "" %}<figcaption>{{ page.bildnachweis }}</figcaption>{% endif %}</figure>{% endif %}
+    <div>
+      <p class="rubrik">{% if page.vo %}<span class="bald" data-vo="{{ page.vo | date: '%Y-%m-%d' }}" hidden>DEMNÄCHST · </span>{% endif %}{% if page.vo %}<span class="neu neu-frisch" data-vo="{{ page.vo | date: '%Y-%m-%d' }}" hidden>NEU · </span>{% endif %}{% if page.entdeckung == true %}Entdeckung · {% elsif page.wegweisend == true %}Wegweisend · {% elsif page.kurz == true %}Kurz vorgestellt · {% endif %}Album <time class="dt" datetime="{{ page.date | date: '%Y-%m-%d' }}">{{ page.date | date: "%d.%m.%Y" }}</time></p>
+      <p class="al-kuenstler">{{ page.kuenstler }}</p>
+      <h1>{{ page.title }}</h1>
+      <p class="meta">{% if page.label %}{{ page.label }}{% endif %}{% if page.label and page.vo %} · {% endif %}{% if page.vo %}VÖ: {{ page.vo | date: "%d.%m.%Y" }}{% endif %}</p>
+    </div>
+  </header>
+  <article class="al-text">
+    {% if page.artikel_titel and page.artikel_titel != "" %}<h2 class="al-titel">{{ page.artikel_titel }}</h2>{% endif %}
+    {{ haupt }}
+    {% if page.plattenschrank and page.plattenschrank != "" %}<div class="al-schild"><img class="plattenschrank" src="{{ '/assets/img/plattenschrank-farbig-' | append: ps | append: '.png' | relative_url }}" alt="Gehört es in den Plattenschrank? {{ page.plattenschrank }}"></div>{% endif %}
+    {% if box != "" or page.youtube and page.youtube != "" %}
+    <section class="anspiel">
+      <h2>{% if titel_box != "" %}{{ titel_box }}{% else %}Reinhören{% endif %}</h2>
+      {{ box }}
+      {% if page.youtube and page.youtube != "" %}
+      <div class="yt" data-yt="{{ page.youtube | escape }}"{% if page.youtube_vorschau and page.youtube_vorschau != "" %} style="background-image:url('{{ page.youtube_vorschau | relative_url }}')"{% endif %}>
+        <button type="button"><span class="play" aria-hidden="true"></span>
+          <strong class="yt-titel">Video laden und abspielen</strong>
+          <small>Mit diesem Klick willigst du ein, dass das Video von YouTube (Google) geladen wird. Dabei werden personenbezogene Daten wie deine IP-Adresse an YouTube übertragen. Zudem können Cookies gesetzt und Informationen auf deinem Endgerät gespeichert oder ausgelesen werden.</small>
+          <a class="yt-info" href="{{ '/datenschutz/' | relative_url }}">Weitere Informationen in der Datenschutzerklärung.</a>
+        </button>
+      </div>
+      {% endif %}
+    </section>
+    {% endif %}
+    {% if page.links and page.links.size > 0 %}
+    <h2 class="al-h">Weiterlesen</h2>
+    <ul class="links">
+      {% for l in page.links %}<li><a href="{{ l.url }}" rel="noopener">{{ l.titel | default: l.url }}</a></li>{% endfor %}
+    </ul>
+    {% endif %}
+    {%- assign andere = site.artikel | where: "rubrik", "Album" | where_exp: "a", "a.url != page.url" | sort: "date" | reverse -%}
+    {%- assign weitere = nil -%}{%- for a in andere -%}{%- if a.date < page.date -%}{%- assign weitere = a -%}{%- break -%}{%- endif -%}{%- endfor -%}
+    {%- unless weitere -%}{%- assign weitere = andere.first -%}{%- endunless -%}
+    {% if weitere %}{%- if weitere.kartenbild and weitere.kartenbild != "" -%}{%- assign wb = weitere.kartenbild -%}{%- else -%}{%- assign wb = weitere.bild -%}{%- endif -%}
+    <div class="al-weitere">
+      <h2 class="al-h">Weitere Albumrezension</h2>
+      <a href="{{ weitere.url | relative_url }}"><img src="{% include kartenbild.html bild=wb %}" alt="" loading="lazy"><span><small>{{ weitere.kuenstler }}</small><strong>{{ weitere.title }}</strong></span></a>
+    </div>
+    {% endif %}
+  </article>
+</div>
+{%- else -%}
 <div class="wrap page{% if page.rubrik == "Hörtipp" %} hoertipp-seite{% endif %}">
   {% if hoertipp and page.bild and page.bild != "" %}{%- assign mitcover = false -%}{%- if page.cover and page.cover != "" -%}{%- assign mitcover = true -%}{%- endif -%}
   <div class="hoer-kopf">
@@ -88,3 +145,4 @@ layout: default
     </div>
   </article>
 </div>
+{%- endif -%}
