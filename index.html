@@ -3,17 +3,25 @@ layout: default
 title: Startseite
 ---
 {%- assign s = site.data.startseite -%}{%- assign heute0 = site.time | date: "%Y-%m-%d" -%}
-<section class="hero{% if s.hero.text_unten %} unten{% endif %}{% if s.hero.abtoenen %} abgetoent{% endif %}" id="neuheiten">
-  {%- comment -%} Das Startbild wird nie beschnitten: volle Breite, Höhe automatisch {%- endcomment -%}
-  <picture>{% if s.hero.bild_handy and s.hero.bild_handy != "" %}<source media="(max-width:900px)" srcset="{{ s.hero.bild_handy | relative_url }}">{% endif %}<img src="{{ s.hero.bild | relative_url }}" alt="{{ s.hero.bildbeschreibung | escape }}"></picture>
-  <div class="hero-text">
-    <h1>{{ s.hero.titel }}</h1>
-    <p>{{ s.hero.text | escape | newline_to_br }}</p>
-    {% if s.hero.button != "" %}<a class="btn" href="{% include link.html url=s.hero.button_link %}">{{ s.hero.button }} {% include pfeil.html %}</a>{% endif %}
-  </div>
-</section>
-
+{%- comment -%} Aufmacher: Beitrag mit Häkchen „Aufmacher“ (der neueste davon), sonst die neueste Albumvorstellung {%- endcomment -%}
+{%- assign am = site.artikel | where: "aufmacher", true | sort: "date" | last -%}
+{%- unless am -%}{%- assign am = site.artikel | where: "rubrik", "Album" | sort: "date" | last -%}{%- endunless -%}
+{%- assign am_url = am.url -%}
 <div class="wrap">
+  {%- if am -%}{%- assign am_album = false -%}{%- if am.kuenstler and am.kuenstler != "" -%}{%- assign am_album = true -%}{%- endif -%}
+  {%- if am.kartenbild and am.kartenbild != "" -%}{%- assign am_bild = am.kartenbild -%}{%- else -%}{%- assign am_bild = am.bild -%}{%- endif -%}
+  <article class="aufmacher">
+    <a class="am-bild" href="{{ am.url | relative_url }}"><img src="{{ am_bild | relative_url }}" alt="{% if am_album %}Cover: {{ am.kuenstler | escape }} – {{ am.title | escape }}{% endif %}">{% if am.bildnachweis contains "Symbolbild" %}<span class="am-hinweis">Symbolbild</span>{% endif %}</a>
+    <div class="am-text">
+      <p class="am-kicker">{% if am.entdeckung == true %}Entdeckung{% elsif am.wegweisend == true %}Wegweisend{% elsif am.kurz == true %}Kurz vorgestellt{% elsif am.rubrik == "Anderes" %}{{ site.data.seiten.anderes.titel }}{% elsif am.rubrik == "Hörtipp" %}Hörtipp fürs Wochenende{% else %}{{ am.rubrik }}{% endif %} · {{ am.date | date: "%d.%m.%Y" }}</p>
+      <h1><a href="{{ am.url | relative_url }}">{% if am.artikel_titel and am.artikel_titel != "" %}{{ am.artikel_titel }}{% elsif am_album %}{{ am.kuenstler }}{% else %}{{ am.title }}{% endif %}</a></h1>
+      {% if am_album and am.artikel_titel and am.artikel_titel != "" %}<p class="am-kuenstler">{{ am.kuenstler }}</p><p class="am-album">{{ am.title }}</p>{% elsif am_album %}<p class="am-album">{{ am.title }}</p>{% endif %}
+      {% if am.kurztext %}<p class="am-kurz">{{ am.kurztext }}</p>{% endif %}
+      <a class="am-mehr" href="{{ am.url | relative_url }}">{% if am_album %}Zur Rezension{% else %}Weiterlesen{% endif %}</a>
+    </div>
+  </article>
+  {%- endif %}
+
   <div class="tiles">
     {% for k in s.kacheln %}
     <a class="tile" href="{% include link.html url=k.link %}"><img src="{% include kartenbild.html bild=k.bild %}" alt=""><span><strong>{{ k.titel }}</strong><em>{{ k.untertitel }}</em></span></a>
@@ -35,15 +43,15 @@ title: Startseite
 
   <section id="aktuelles">
     <div class="head">
-      <h2>{{ site.data.seiten.aktuelles.titel }}</h2><span class="line"></span>
+      <h2>{{ site.data.seiten.aktuelles.titel }}</h2>
       <a href="{{ '/aktuelles/' | relative_url }}">Alle Artikel {% include pfeil.html %}</a>
     </div>
     <ul class="cards recs">
       {%- comment -%} Hörtipp: nur der neueste, sichtbar ab seinem Datum 12 Uhr bis Montag 0 Uhr, direkt nach den angehefteten Karten (Steuerung in main.js) {%- endcomment -%}
       {% assign tipps = site.artikel | where: "rubrik", "Hörtipp" | sort: "date" | reverse %}{% assign tipp1 = tipps.first %}
-      {% assign liste = site.artikel | where_exp: "a", "a.rubrik != 'Hörtipp'" | sort: "date" | reverse %}{% assign oben = liste | where: "angeheftet", true %}{% assign rest = liste | where_exp: "a", "a.angeheftet != true" %}{% assign liste = oben | concat: rest %}
+      {% assign liste = site.artikel | where_exp: "a", "a.rubrik != 'Hörtipp'" | where_exp: "a", "a.url != am_url" | sort: "date" | reverse %}{% assign oben = liste | where: "angeheftet", true %}{% assign rest = liste | where_exp: "a", "a.angeheftet != true" %}{% assign liste = oben | concat: rest %}
       {% if tipps.size > 0 and oben.size == 0 %}{% include karte-artikel.html e=tipp1 tipp=true %}{% endif %}
-      {% for k in liste limit: 4 %}{% include karte-artikel.html e=k platz=forloop.index %}{% if tipps.size > 0 and forloop.index == oben.size %}{% include karte-artikel.html e=tipp1 tipp=true %}{% endif %}{% endfor %}
+      {% for k in liste limit: 3 %}{% include karte-artikel.html e=k platz=forloop.index %}{% if tipps.size > 0 and forloop.index == oben.size %}{% include karte-artikel.html e=tipp1 tipp=true %}{% endif %}{% endfor %}
       {%- assign heute = site.time | date: "%Y-%m-%d" -%}
       {%- assign termine = site.termine | sort: "datum" -%}
       <li class="card tkarte" id="tkarte">
@@ -62,9 +70,9 @@ title: Startseite
           <span class="more">Alle Termine {% include pfeil.html %}</span>
         </a>
       </li>
-      {% for e in liste offset: 4 limit: 4 %}{% include karte-artikel.html e=e %}{% endfor %}
+      {% for e in liste offset: 3 limit: 3 %}{% include karte-artikel.html e=e %}{% endfor %}
       {%- comment -%} Nur am PC: dritte Reihe mit vier weiteren Artikeln {%- endcomment -%}
-      {% for e in liste offset: 8 limit: 4 %}{% include karte-artikel.html e=e extra=true %}{% endfor %}
+      {% for e in liste offset: 6 limit: 3 %}{% include karte-artikel.html e=e extra=true %}{% endfor %}
     </ul>
   </section>
 </div>

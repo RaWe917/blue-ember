@@ -13,7 +13,7 @@
 3. Facebook-Bilder in assets/og: Facebook zeigt Linkvorschauen im Querformat
    (1200 x 630) und schneidet quadratische Bilder oben und unten ab. Darum wird
    für jedes nicht breite Bild eine Querformat-Fassung angelegt: das ganze Bild
-   in der Mitte, links und rechts Blue-Ember-Blau. Das Layout nimmt sie für
+   in der Mitte, links und rechts das Creme des Seitenhintergrunds. Das Layout nimmt sie für
    og:image, wenn es sie gibt. Breite Bilder bleiben, wie sie sind.
 
 Läuft automatisch über .github/workflows/bilder.yml, sobald neue Bilder hochgeladen werden.
@@ -29,7 +29,7 @@ KARTEN = "assets/karten"
 KARTE_BREITE = 640
 OG = "assets/og"
 OG_W, OG_H = 1200, 630
-OG_FARBE = (14, 27, 44)  # Blue-Ember-Blau
+OG_FARBE = (0xf7, 0xf2, 0xec)  # Creme wie der Seitenhintergrund (neues Design 2027)
 JPG_QUALITAET = 80
 MIN_ERSPARNIS = 0.10  # nur ersetzen, wenn mindestens 10 % kleiner
 
