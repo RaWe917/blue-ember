@@ -58,37 +58,53 @@
     tf.hidden = false;
     const suche = $('tf-suche'), region = $('tf-region');
     const norm = t => t.toLowerCase().replace(/ß/g, 'ss').replace(/&amp;/g, '&').replace(/\./g, '');
+    let monat = '';  // gewählter Monat aus der Monatsübersicht ('' = alle)
     const filtern = () => {
       const q = norm(suche.value.trim()), r = region.value;
       let treffer = 0;
+      const proMonat = {};
       document.querySelectorAll('#dates .date').forEach(li => {
         // Jedes Suchwort muss am Anfang eines Wortes stehen (so reagiert die Liste schon beim ersten Buchstaben sichtbar)
         const woerter = norm(li.dataset.suche).split(/[^0-9a-zäöüßéèáàçñ]+/);
         const passt = !q || q.split(/\s+/).every(w => woerter.some(x => x.startsWith(w)));
         const ok = (r === 'alle' || li.dataset.region.split(' ').includes(r)) && passt;
-        li.hidden = !ok; if (ok) treffer++;
+        const mid = li.closest('.monat').id;
+        if (ok) proMonat[mid] = (proMonat[mid] || 0) + 1;
+        const zeigen = ok && (!monat || mid === monat);
+        li.hidden = !zeigen; if (zeigen) treffer++;
       });
-      document.querySelectorAll('#dates .monat').forEach(m => { m.hidden = !m.querySelector('.date:not([hidden])'); });
+      if (monat && !proMonat[monat]) { monat = ''; return filtern(); }
+      document.querySelectorAll('#dates .monat').forEach(m => {
+        m.hidden = !m.querySelector('.date:not([hidden])');
+        const k = m.querySelector('.mk-anz'), n = proMonat[m.id] || 0; if (k) k.textContent = n === 1 ? '1 Termin' : n + ' Termine';
+      });
       $('tf-leer').hidden = treffer > 0;
-      const anz = $('tf-anzahl');
-      // Ohne Auswahl: Gesamtzahl aller kommenden Termine, sonst Trefferzahl
-      // Monatsübersicht rechts und Anzahl je Monat (nur sichtbare Termine)
+      // Monatsübersicht rechts: Filter nach Monat, Zahlen richten sich nach Suche und Region
       const ml = $('monatsliste');
       if (ml) {
         const ul = ml.querySelector('ul'); ul.replaceChildren();
-        document.querySelectorAll('#dates .monat').forEach(m => {
-          const n = m.querySelectorAll('.date:not([hidden])').length;
-          const k = m.querySelector('.mk-anz'); if (k) k.textContent = n === 1 ? '1 Termin' : n + ' Termine';
-          if (!n) return;
+        const eintrag = (id, text, n) => {
           const li = document.createElement('li'), a = document.createElement('a');
-          a.href = '#' + m.id; a.innerHTML = '<span></span><small></small>';
-          a.firstChild.textContent = m.querySelector('.mk-name').textContent; a.lastChild.textContent = n;
+          a.href = '#'; a.dataset.monat = id; a.innerHTML = '<span></span><small></small>';
+          a.firstChild.textContent = text; a.lastChild.textContent = n;
+          if (id === monat) a.setAttribute('aria-current', 'true');
           li.append(a); ul.append(li);
-        });
-        ml.hidden = !ul.children.length;
+        };
+        const gesamt = Object.values(proMonat).reduce((x, y) => x + y, 0);
+        if (gesamt) eintrag('', 'Alle Monate', gesamt);
+        document.querySelectorAll('#dates .monat').forEach(m => { if (proMonat[m.id]) eintrag(m.id, m.querySelector('.mk-name').textContent, proMonat[m.id]); });
+        ml.hidden = !gesamt;
       }
-      anz.textContent = (q || r !== 'alle') ? (treffer === 1 ? '1 Termin gefunden' : treffer + ' Termine gefunden') : (treffer === 1 ? 'Insgesamt 1 Termin' : 'Insgesamt ' + treffer + ' Termine');
+      const anz = $('tf-anzahl');
+      // Ohne Auswahl: Gesamtzahl aller kommenden Termine, sonst Trefferzahl
+      anz.textContent = (q || r !== 'alle' || monat) ? (treffer === 1 ? '1 Termin gefunden' : treffer + ' Termine gefunden') : (treffer === 1 ? 'Insgesamt 1 Termin' : 'Insgesamt ' + treffer + ' Termine');
     };
+    const mlk = $('monatsliste');
+    if (mlk) mlk.addEventListener('click', ev => {
+      const a = ev.target.closest('a[data-monat]'); if (!a) return;
+      ev.preventDefault(); monat = a.dataset.monat; filtern();
+      const top = $('dates').getBoundingClientRect().top + scrollY - 16; if (scrollY > top) scrollTo({ top, behavior: 'smooth' });
+    });
     ['input', 'keyup', 'search', 'change'].forEach(ev => suche.addEventListener(ev, filtern));
     region.addEventListener('change', filtern);
     // Enter: Filter anwenden und Tastatur auf dem Handy schließen
