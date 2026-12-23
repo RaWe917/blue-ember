@@ -544,3 +544,39 @@ nav a[aria-current]{color:var(--akzent);box-shadow:inset 0 -3px 0 var(--akzent)}
 @media (max-width:900px){.zeilen{grid-template-columns:1fr}}
 @media (max-width:640px){.zeilen .card{grid-template-columns:110px minmax(0,1fr)}.zeilen .card.angeheftet{grid-template-columns:80px minmax(0,1fr);padding:20px 16px}.zeilen{margin-top:12px}}
 .zeilen .card{align-content:start;grid-template-columns:minmax(0,170px) minmax(0,1fr)}.zeilen .card.angeheftet{grid-template-columns:150px minmax(0,1fr)}@media (max-width:640px){.zeilen .card{grid-template-columns:110px minmax(0,1fr)}.zeilen .card.angeheftet{grid-template-columns:80px minmax(0,1fr)}}
+/* Terminseite */
+.tkopf{display:flex;align-items:baseline;gap:10px 28px;flex-wrap:wrap;padding-bottom:22px;border-bottom:1px solid #14243a59}
+.tkopf h1{margin:10px 0 0!important}
+.tkopf .lead{font:400 clamp(20px,2.2vw,30px)/1.2 var(--serif)!important;color:var(--muted)!important;margin:0!important}
+.termine-seite .tfilter{max-width:none;align-items:flex-end;gap:16px 20px;margin:26px 0 0;padding-bottom:26px;border-bottom:1px solid var(--linie);flex-wrap:wrap}
+.tf-feld{display:flex;flex-direction:column;gap:8px;font-weight:600;font-size:14px;color:var(--ink)}
+.tf-such{flex:1 1 320px}
+.termine-seite .tfilter input,.termine-seite .tfilter select{border-radius:0;border:1px solid #14243a40;background:#fbf9f6;font-size:16px;padding:12px 14px;min-height:48px}
+.termine-seite .tfilter select{min-width:220px}
+.termine-seite .tf-anzahl{flex:0 0 auto;flex-basis:auto;align-self:center;margin:0 0 0 auto;padding-top:26px;font-size:15px}
+.tspalten{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:clamp(24px,3vw,48px);align-items:start;margin-top:30px}
+.termine-seite .dates{max-width:none;margin:0}
+.termine-seite .monat-kopf{max-width:none;display:flex;align-items:baseline;justify-content:space-between;gap:12px;background:var(--hell);border-top:3px solid var(--ember);border-bottom:0;padding:16px 22px;margin:34px 0 0;font:500 clamp(26px,2.6vw,36px)/1.1 var(--serif);scroll-margin-top:16px}
+.termine-seite .monat:first-child .monat-kopf{margin-top:0}
+.mk-anz{font:400 15px "Fira Sans",sans-serif;color:var(--muted)}
+.termine-seite .date{grid-template-columns:200px minmax(0,1fr);padding:20px 22px;border-bottom:1px solid var(--linie);transition:background .15s}
+.termine-seite .date:hover{background:#ece8e1}
+.termine-seite .date time{font-size:18px}
+.termine-seite .date time .stadt{color:var(--muted);font-weight:500;font-size:16px}
+.termine-seite .date time .owl{color:var(--akzent)}
+.termine-seite .date h3{font:500 clamp(22px,2.2vw,30px)/1.15 var(--serif);color:var(--ink)}
+.termine-seite .date p{font-size:16px;color:var(--ink)}
+.termine-seite .date p+p{color:var(--muted)}
+.termine-seite .date .more{margin-top:10px}
+.monatsliste{position:sticky;top:16px;background:var(--hell);border-top:3px solid var(--ember);padding:22px 24px 14px}
+.monatsliste[hidden]{display:none}
+.monatsliste h2{font:500 30px/1.1 var(--serif);color:var(--ink);margin:0 0 10px;padding-bottom:14px;border-bottom:1px solid var(--linie)}
+.monatsliste ul{list-style:none;margin:0;padding:0}
+.monatsliste a{display:flex;justify-content:space-between;gap:10px;padding:11px 0;border-bottom:1px solid var(--linie);text-decoration:none;color:var(--ink);font-size:16px}
+.monatsliste li:last-child a{border-bottom:0}
+.monatsliste a:hover span{color:var(--akzent)}
+.monatsliste small{color:var(--muted);font-size:14px}
+@media (max-width:900px){.tspalten{grid-template-columns:1fr}.monatsliste{display:none}.termine-seite .tf-anzahl{margin-left:0;padding-top:0;flex-basis:100%}}
+@media (max-width:640px){.termine-seite .date{grid-template-columns:1fr;gap:6px;padding:16px 12px}.termine-seite .monat-kopf{padding:12px 14px;font-size:24px}.termine-seite .tfilter select{min-width:0;width:100%}.tf-feld{flex:1 1 100%}}
+.tkopf h1{font:500 clamp(44px,6vw,84px)/1 var(--serif);letter-spacing:-.02em;color:var(--ink)}
+.tf-feld input,.tf-feld select{flex:none!important;font-weight:400!important;width:100%}

@@ -72,6 +72,21 @@
       $('tf-leer').hidden = treffer > 0;
       const anz = $('tf-anzahl');
       // Ohne Auswahl: Gesamtzahl aller kommenden Termine, sonst Trefferzahl
+      // Monatsübersicht rechts und Anzahl je Monat (nur sichtbare Termine)
+      const ml = $('monatsliste');
+      if (ml) {
+        const ul = ml.querySelector('ul'); ul.replaceChildren();
+        document.querySelectorAll('#dates .monat').forEach(m => {
+          const n = m.querySelectorAll('.date:not([hidden])').length;
+          const k = m.querySelector('.mk-anz'); if (k) k.textContent = n === 1 ? '1 Termin' : n + ' Termine';
+          if (!n) return;
+          const li = document.createElement('li'), a = document.createElement('a');
+          a.href = '#' + m.id; a.innerHTML = '<span></span><small></small>';
+          a.firstChild.textContent = m.querySelector('.mk-name').textContent; a.lastChild.textContent = n;
+          li.append(a); ul.append(li);
+        });
+        ml.hidden = !ul.children.length;
+      }
       anz.textContent = (q || r !== 'alle') ? (treffer === 1 ? '1 Termin gefunden' : treffer + ' Termine gefunden') : (treffer === 1 ? 'Insgesamt 1 Termin' : 'Insgesamt ' + treffer + ' Termine');
     };
     ['input', 'keyup', 'search', 'change'].forEach(ev => suche.addEventListener(ev, filtern));

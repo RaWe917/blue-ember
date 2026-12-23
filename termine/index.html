@@ -4,8 +4,8 @@ title: Termine
 ---
 {%- assign heute = site.time | date: "%Y-%m-%d" -%}
 {%- assign liste = site.termine | sort: "datum" -%}
-<div class="wrap page">
-  {% include seitenkopf.html seite="termine" %}
+<div class="wrap page termine-seite">
+  <div class="tkopf">{% include seitenkopf.html seite="termine" %}</div>
   {%- assign monate = "Januar,Februar,März,April,Mai,Juni,Juli,August,September,Oktober,November,Dezember" | split: "," -%}
   {%- assign letzter = "" -%}
   {%- comment -%} Bundesländer, für die es kommende Termine gibt (nur diese erscheinen in der Auswahl) {%- endcomment -%}
@@ -17,8 +17,8 @@ title: Termine
   {%- endif -%}{%- endfor -%}
   {%- assign laender = laender | split: "|" | uniq | sort -%}
   <form class="tfilter" id="tfilter" role="search" hidden>
-    <input type="search" id="tf-suche" placeholder="Stadt, Künstler, Veranstaltungsort" aria-label="Termine durchsuchen">
-    <select id="tf-region" aria-label="Region">
+    <label class="tf-feld tf-such"><span>Suche</span><input type="search" id="tf-suche" placeholder="Künstler, Ort oder Veranstaltungsort"></label>
+    <label class="tf-feld"><span>Region</span><select id="tf-region">
       <option value="alle">Alle Termine</option>
       <option value="de">Ganz Deutschland</option>
       <option value="owl">OWL</option>
@@ -26,14 +26,15 @@ title: Termine
       <option value="{{ l | slugify }}">{{ l }}</option>
       {%- endfor %}
       <option value="ausland">Ausland</option>
-    </select>
+    </select></label>
     <p class="tf-anzahl" id="tf-anzahl" aria-live="polite"></p>
   </form>
+  <div class="tspalten">
   <div id="dates">
     {% for t in liste %}{% assign tag = t.bis | default: t.datum | date: "%Y-%m-%d" %}{% if tag >= heute %}{% assign monat = t.datum | date: "%Y-%m" %}
     {% if monat != letzter %}{% unless letzter == "" %}</ul></section>{% endunless %}{% assign mi = t.datum | date: "%-m" | minus: 1 %}
-    <section class="monat">
-    <h2 class="monat-kopf">{{ monate[mi] }} {{ t.datum | date: "%Y" }}</h2>
+    <section class="monat" id="m-{{ monat }}">
+    <h2 class="monat-kopf"><span class="mk-name">{{ monate[mi] }} {{ t.datum | date: "%Y" }}</span><span class="mk-anz"></span></h2>
     <ul class="dates">{% assign letzter = monat %}{% endif %}
     {%- assign istowl = false -%}{%- if site.data.owl.staedte contains t.stadt -%}{%- assign istowl = true -%}{%- endif -%}
     {%- assign land = t.bundesland | default: "" -%}{%- if land == "" and istowl -%}{%- assign land = "Nordrhein-Westfalen" -%}{%- endif %}
@@ -48,6 +49,11 @@ title: Termine
     </li>
     {% endif %}{% endfor %}
     {% unless letzter == "" %}</ul></section>{% endunless %}
+  </div>
+  <aside class="monatsliste" id="monatsliste" hidden>
+    <h2>Monatsübersicht</h2>
+    <ul></ul>
+  </aside>
   </div>
   <p id="nodates" hidden>Zurzeit keine Termine.</p>
   <p id="tf-leer" hidden>Keine Termine für diese Auswahl.</p>
