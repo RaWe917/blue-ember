@@ -99,6 +99,12 @@
     filtern();
   }
 
+  // Blues vor Ort: die nächsten Termine in OWL
+  document.querySelectorAll('.owl-termine').forEach(box => {
+    const n = +box.dataset.anzahl || 5;
+    [...box.querySelectorAll('li[data-tag]')].filter(li => { const [y, m, d] = li.dataset.tag.split('-').map(Number); return new Date(y, m - 1, d) >= heute; }).slice(0, n).forEach(li => { li.hidden = false; });
+  });
+
   // Startseite: die nächsten kommenden Termine anzeigen (PC: sechs in der hohen Kachel, sonst zwei), Rest am selben Tag als Hinweis
   const tk = $('tkarte');
   if (tk) {

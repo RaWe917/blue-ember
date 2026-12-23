@@ -1,0 +1,28 @@
+---
+layout: default
+title: Region OWL (Variante B)
+permalink: /region-owl-b/
+sitemap: false
+---
+<div class="wrap page owl-seite">
+  <div class="tkopf"><h1>Blues vor Ort</h1><p class="lead">Region OWL</p></div>
+  {% include owl-termine.html anzahl=4 quer=true %}
+  {%- assign bands = site.artikel | where: "rubrik", "Region OWL" | where: "bandvorstellung", true -%}
+  <div class="owl-spalten zwei">
+    <section>
+      <div class="head"><h2>Aus der Region</h2></div>
+      {% include artikelliste.html rubrik="Region OWL" band="ohne" klasse="zeilen wissen eins" %}
+    </section>
+    <section class="bands-owl">
+      <div class="head"><h2>Wir sind …</h2><span class="head-unter">Bands aus OWL stellen sich vor</span></div>
+      {% if bands.size > 0 %}{% include artikelliste.html rubrik="Region OWL" band="nur" klasse="zeilen wissen eins" %}{% endif %}
+    </section>
+  </div>
+  {%- assign owl = site.data.partner.partner | where: "owl", true -%}
+  {% if owl.size > 0 %}
+  <section class="partner-owl">
+    <div class="head"><h2>Partner in OWL</h2></div>
+    {% include partnerliste.html owl=true %}
+  </section>
+  {% endif %}
+</div>

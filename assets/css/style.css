@@ -609,3 +609,26 @@ nav a[aria-current]{color:var(--akzent);box-shadow:inset 0 -3px 0 var(--akzent)}
   .ueber-uns .text>p:first-of-type,.ueber-uns .text>h1+p+p{grid-column:1 / -1}
   .ueber-uns hr{grid-column:1 / -1;max-width:none}
 }
+/* Blues vor Ort */
+.owl-seite .head{margin:36px 0 4px}
+.owl-seite .head h2{font-size:clamp(28px,3vw,40px)}
+.head-unter{font:400 19px var(--serif);color:var(--muted);margin-right:auto}
+.owl-spalten{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:clamp(24px,3vw,48px);align-items:start}
+.owl-spalten.zwei{grid-template-columns:repeat(2,minmax(0,1fr))}
+.owl-spalten aside{margin-top:36px;position:sticky;top:16px}
+.zeilen.eins{grid-template-columns:1fr}
+.owl-spalten.zwei .zeilen.eins .card{grid-template-columns:minmax(0,150px) minmax(0,1fr)}
+.owl-termine{background:var(--hell);border-top:5px solid var(--ember);padding:24px 24px 22px;display:flex;flex-direction:column}
+.owl-termine ul{list-style:none;margin:0;padding:0}
+.owl-termine li a{display:flex;flex-direction:column;gap:3px;padding:14px 0;border-bottom:1px solid var(--linie);text-decoration:none;color:var(--ink)}
+.owl-termine li[hidden]{display:none}
+.owl-termine li a:hover .tname{text-decoration:underline}
+.owl-termine .more{align-self:flex-start;margin-top:16px}
+.owl-termine.quer{margin-top:30px;padding:22px 26px}
+.owl-termine.quer .tlabel{border-bottom:0;padding-bottom:6px}
+.owl-termine.quer ul{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0 24px;border-top:1px solid var(--linie)}
+.owl-termine.quer li a{border-bottom:0}
+.owl-seite .bands-owl{margin-top:0}
+.owl-seite .partner-owl{margin-top:20px}
+@media (max-width:900px){.owl-spalten,.owl-spalten.zwei{grid-template-columns:1fr}.owl-spalten aside{position:static}.owl-termine.quer ul{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.owl-seite .head{align-items:baseline}.owl-seite .head h2{margin:0}.owl-seite section>.head:first-child{margin-top:36px}

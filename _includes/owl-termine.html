@@ -1,0 +1,12 @@
+{%- comment -%} Die nächsten Termine in OWL (vergangene entfernt main.js, es bleiben die ersten {{ include.anzahl }}) {%- endcomment -%}
+{%- assign heute = site.time | date: "%Y-%m-%d" -%}{%- assign ts = site.termine | sort: "datum" -%}
+<div class="owl-termine{% if include.quer %} quer{% endif %}" data-anzahl="{{ include.anzahl | default: 5 }}">
+  <span class="tkurz">Termine in OWL</span>
+  <span class="tlabel">Blues erleben</span>
+  <ul>
+  {%- for t in ts -%}{%- assign tag = t.bis | default: t.datum | date: "%Y-%m-%d" -%}{%- if tag >= heute and site.data.owl.staedte contains t.stadt -%}
+    <li data-tag="{{ tag }}" hidden><a href="{{ '/termine/?region=owl' | relative_url }}"><span class="tdatum">{{ t.datum | date: "%d.%m.%Y" }}</span><span class="tstadt">{{ t.stadt }}</span><span class="tname">{{ t.title }}</span>{% if t.ort and t.ort != "" %}<span class="tort">{{ t.ort }}</span>{% endif %}</a></li>
+  {%- endif -%}{%- endfor -%}
+  </ul>
+  <a class="more" href="{{ '/termine/?region=owl' | relative_url }}">Alle Termine in OWL {% include pfeil.html %}</a>
+</div>
