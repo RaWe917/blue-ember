@@ -10,6 +10,11 @@
 2. Kartenbilder in assets/karten: kleine Fassung jedes Fotos (640 px breit) für
    Artikelkarten und Startseiten-Kacheln. Die Seite nimmt automatisch die kleine
    Fassung, wenn es sie gibt, sonst das Original.
+3. Facebook-Bilder in assets/og: Facebook zeigt Linkvorschauen im Querformat
+   (1200 x 630) und schneidet quadratische Bilder oben und unten ab. Darum wird
+   für jedes nicht breite Bild eine Querformat-Fassung angelegt: das ganze Bild
+   in der Mitte, links und rechts Blue-Ember-Blau. Das Layout nimmt sie für
+   og:image, wenn es sie gibt. Breite Bilder bleiben, wie sie sind.
 
 Läuft automatisch über .github/workflows/bilder.yml, sobald neue Bilder hochgeladen werden.
 Bereits bearbeitete Bilder werden nicht erneut verschlechtert.
@@ -22,6 +27,9 @@ from PIL import Image, ImageOps
 ORDNER = "assets/img"
 KARTEN = "assets/karten"
 KARTE_BREITE = 640
+OG = "assets/og"
+OG_W, OG_H = 1200, 630
+OG_FARBE = (14, 27, 44)  # Blue-Ember-Blau
 JPG_QUALITAET = 80
 MIN_ERSPARNIS = 0.10  # nur ersetzen, wenn mindestens 10 % kleiner
 
@@ -90,8 +98,34 @@ def karte_anlegen(pfad, name):
     print(f"Kartenbild: {name}  {os.path.getsize(pfad) // 1024} KB -> {len(daten) // 1024} KB")
 
 
+def og_name(name):
+    return os.path.splitext(name)[0] + ".jpg"
+
+
+def og_anlegen(pfad, name):
+    ziel = os.path.join(OG, og_name(name))
+    if os.path.exists(ziel) and os.path.getmtime(ziel) >= os.path.getmtime(pfad):
+        return
+    im = ImageOps.exif_transpose(Image.open(pfad))
+    w, h = im.size
+    if w / h >= 1.6:
+        return  # schon Querformat, Facebook zeigt es fast vollständig
+    if im.mode in ("RGBA", "LA", "P"):
+        im = im.convert("RGBA")
+        grund = Image.new("RGBA", im.size, OG_FARBE + (255,))
+        im = Image.alpha_composite(grund, im)
+    im = im.convert("RGB")
+    im.thumbnail((OG_W, OG_H), Image.LANCZOS)
+    bild = Image.new("RGB", (OG_W, OG_H), OG_FARBE)
+    bild.paste(im, ((OG_W - im.width) // 2, (OG_H - im.height) // 2))
+    with open(ziel, "wb") as f:
+        f.write(jpg_bytes(bild))
+    print(f"Facebook-Bild: {og_name(name)}")
+
+
 def main():
     os.makedirs(KARTEN, exist_ok=True)
+    os.makedirs(OG, exist_ok=True)
     gespart = 0
     for name in sorted(os.listdir(ORDNER)):
         if not name.lower().endswith((".jpg", ".jpeg", ".png")):
@@ -101,6 +135,7 @@ def main():
             gespart += original_pruefen(pfad, name)
             if not name.startswith("plattenschrank"):
                 karte_anlegen(pfad, name)
+                og_anlegen(pfad, name)
         except Exception as e:  # ein defektes Bild soll den Rest nicht aufhalten
             print(f"übersprungen: {name} ({e})", file=sys.stderr)
     # Kartenbilder, deren Original gelöscht wurde, wieder entfernen
@@ -108,6 +143,11 @@ def main():
         if not os.path.exists(os.path.join(ORDNER, name)):
             os.remove(os.path.join(KARTEN, name))
             print(f"entfernt: {KARTEN}/{name}")
+    originale = {og_name(n) for n in os.listdir(ORDNER)}
+    for name in os.listdir(OG):
+        if name not in originale:
+            os.remove(os.path.join(OG, name))
+            print(f"entfernt: {OG}/{name}")
     print(f"Originale insgesamt {gespart // 1024} KB kleiner.")
 
 

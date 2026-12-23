@@ -26,7 +26,7 @@ jobs:
       - run: python _werkzeuge/bilder.py
       - name: Änderungen speichern
         run: |
-          git add -A assets/img assets/karten
+          git add -A assets/img assets/karten assets/og
           if git diff --cached --quiet; then echo "Nichts zu tun."; exit 0; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898699+github-actions[bot]@users.noreply.github.com"
