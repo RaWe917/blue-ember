@@ -6,7 +6,7 @@ kuenstler: Kaspar „Berry“ Rapkin & The Swampdogs
 title: Blues From the Land of the Living
 label: Juke Joint In The Woods Records
 vo: 2026-09-04
-artikel_titel: "[BAFFI: Überschrift]"
+artikel_titel: "Ein Cello im Juke Joint"
 links:
   - titel: Kaspar „Berry“ Rapkin – offizielle Website
     url: https://kbrblues.com
@@ -25,7 +25,7 @@ Ein redaktionelles Versprechen möchten wir noch vor den Feiertagen einlösen, u
 
 Wir haben angekündigt, den Blick gelegentlich ein wenig schweifen zu lassen und Ausschau nach Alben zu halten, die noch nicht so sehr im Fokus der (deutschen) Medien stehen. Heute tun wir das zum ersten Mal: Mit Kaspar „Berry“ Rapkins Album „Blues From the Land of the Living“ eröffnen wir unsere neue Reihe „Entdeckung“.
 
-Rapkin kommt aus London. Mit zwölf griff er zur Gitarre, über Stevie Ray Vaughan kam er zum Blues, mit 18 stand er schon in New Orleans auf der Bühne. Ende 2024 fuhr er mit seinen Bandkollegen Ian Davidson und Mia Casey durch die Südstaaten. Besonders wichtig war ihm dabei Bentonia in Mississippi, wo die Band im Blue Front Café von Jimmy „Duck“ Holmes spielte. Diesem Abend hat er den Song „Bentonia“ gewidmet.
+Rapkin kommt aus London. Mit zwölf griff er zur Gitarre, über Stevie Ray Vaughan kam er zum Blues, mit 18 stand er schon in New Orleans auf der Bühne. Ende 2024 fuhr er mit seinen Bandkollegen Ian Davidson und Mia Casey durch die Südstaaten. Besonders wichtig war ihm dabei Bentonia in Mississippi, wo die Band im Blue Front Café von Jimmy „Duck“ Holmes spielte. Diesem Ort hat er den Song „Bentonia“ gewidmet.
 
 Kaspar „Berry“ Rapkin tritt, wie hier, mit den Swampdogs als Trio auf. Zur Band gehören üblicherweise Ian Davidson am Bass oder Cello und Mia Casey am Schlagzeug oder Waschbrett. Auf diesem Album ist zudem Patrick Kenneally an der Hammondorgel zu hören (unter anderem bei „Highway 61“).
 
