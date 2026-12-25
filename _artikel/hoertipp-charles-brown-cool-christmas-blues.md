@@ -4,6 +4,7 @@ kuenstler: Charles Brown
 title: Charles Brown’s Cool Christmas Blues
 label: Bullseye Blues, 1994
 artikel_titel: Hörtipp fürs Wochenende
+youtube: https://www.youtube.com/watch?v=B7Y32kP-bgs
 bild: /assets/img/hoertipp-karte-weihnachten.jpg
 bildnachweis: Symbolbild
 kopfbild: /assets/img/hoertipp-kopf-weihnachten-streifen.jpg
