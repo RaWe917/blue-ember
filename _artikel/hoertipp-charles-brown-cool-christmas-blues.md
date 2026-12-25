@@ -23,4 +23,4 @@ Auf dem Album von 1994 singt Charles Brown einige seiner eigenen Weihnachtsliede
 
 **Anspieltipp: „Please Come Home for Christmas“**
 
-Wir alle wünschen uns, die besinnliche Zeit an der Seite derer zu verbringen, die uns wichtig sind. Schön, wenn sie an Weihnachten bei uns sind.
+Wir alle wünschen uns, die besinnliche Zeit an der Seite derer zu verbringen, die uns wichtig sind. Es wäre schön, wenn sie an Weihnachten bei uns wären.
