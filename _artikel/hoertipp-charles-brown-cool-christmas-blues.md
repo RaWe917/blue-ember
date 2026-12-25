@@ -6,7 +6,7 @@ label: Bullseye Blues, 1994
 artikel_titel: Hörtipp fürs Wochenende
 bild: /assets/img/hoertipp-karte-weihnachten.jpg
 bildnachweis: Symbolbild (KI)
-kopfbild: /assets/img/hoertipp-kopf-weihnachten.jpg
+kopfbild: /assets/img/hoertipp-kopf-weihnachten-streifen.jpg
 cover: /assets/img/charles-brown-cool-christmas-blues-cover.jpg
 cover_nachweis: "Cover: Charles Brown, Bullseye Blues / Craft Recordings (Concord/BMG), mit freundlicher Genehmigung"
 kurztext: >-
