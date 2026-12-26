@@ -14,20 +14,25 @@ layout: default
 {%- elsif content contains '<p><strong>Unsere Hörempfehlung' -%}{%- assign marke = '<p><strong>Unsere Hörempfehlung' -%}{%- assign titel_box = "Unsere Hörempfehlung" -%}
 {%- elsif content contains '<p><strong>Hörempfehlung' -%}{%- assign marke = '<p><strong>Hörempfehlung' -%}{%- assign titel_box = "Hörempfehlung" -%}{%- endif -%}
 {%- if marke != "" -%}{%- assign teile = content | split: marke -%}{%- assign haupt = teile[0] -%}{%- capture box -%}{% for t in teile offset:1 %}{{ t }}{% endfor %}{%- endcapture -%}{%- assign box = box | remove_first: ":</strong>" | remove_first: "</strong>" | prepend: "<p>" -%}{%- else -%}{%- assign haupt = content -%}{%- assign box = "" -%}{%- endif -%}
+{%- assign quellen = "" -%}{%- if box contains '<p><strong>Quellen' -%}{%- assign qt = box | split: '<p><strong>Quellen' -%}{%- assign box = qt[0] -%}{%- capture quellen -%}<p><strong>Quellen{% for t in qt offset:1 %}{{ t }}{% endfor %}{%- endcapture -%}{%- endif -%}
+{%- assign ww = false -%}{%- if page.wegweisend == true -%}{%- assign ww = true -%}{%- endif -%}
+{%- assign jahr = "" -%}{%- assign label_ohne = page.label -%}{%- if ww and page.label -%}{%- assign lt = page.label | split: ", " -%}{%- assign lj = lt.last | strip -%}{%- assign ljn = lj | plus: 0 -%}{%- if lj.size == 4 and ljn > 1800 -%}{%- assign jahr = lj -%}{%- assign sfx = ", " | append: lj -%}{%- assign label_ohne = page.label | remove: sfx -%}{%- endif -%}{%- endif -%}
 {%- if page.kartenbild and page.kartenbild != "" and page.bild == nil -%}{%- assign cov = page.kartenbild -%}{%- else -%}{%- assign cov = page.bild -%}{%- endif -%}
 <div class="wrap page albumseite">
-  <p class="brot"><a href="{{ '/alben/' | relative_url }}">Alben</a> / {% if page.wegweisend == true %}Wegweisendes Album{% elsif page.kurz == true %}Kurz vorgestellt{% else %}Albumrezension{% endif %}</p>
-  <header class="al-kopf">
+  <p class="brot"><a href="{{ '/alben/' | relative_url }}">Alben</a> / {% if ww %}<a href="{{ '/wegweisende-alben/' | relative_url }}">Wegweisende Alben</a>{% elsif page.kurz == true %}Kurz vorgestellt{% else %}Albumrezension{% endif %}</p>
+  <header class="al-kopf{% if ww %} ww{% endif %}">
     {% if cov and cov != "" %}<figure class="al-cover"><img src="{{ cov | relative_url }}" alt="Cover: {{ page.kuenstler | escape }} – {{ page.title | escape }}">{% if page.bildnachweis and page.bildnachweis != "" %}<figcaption>{{ page.bildnachweis }}</figcaption>{% endif %}</figure>{% endif %}
     <div>
-      <p class="rubrik">{% if page.vo %}<span class="bald" data-vo="{{ page.vo | date: '%Y-%m-%d' }}" hidden>DEMNÄCHST · </span>{% endif %}{% if page.vo %}<span class="neu neu-frisch" data-vo="{{ page.vo | date: '%Y-%m-%d' }}" hidden>NEU · </span>{% endif %}{% if page.entdeckung == true %}Entdeckung · {% elsif page.wegweisend == true %}Wegweisend · {% elsif page.kurz == true %}Kurz vorgestellt · {% endif %}Album <time class="dt" datetime="{{ page.date | date: '%Y-%m-%d' }}">{{ page.date | date: "%d.%m.%Y" }}</time></p>
+      <p class="rubrik">{% if page.vo %}<span class="bald" data-vo="{{ page.vo | date: '%Y-%m-%d' }}" hidden>DEMNÄCHST · </span>{% endif %}{% if page.vo %}<span class="neu neu-frisch" data-vo="{{ page.vo | date: '%Y-%m-%d' }}" hidden>NEU · </span>{% endif %}{% if page.entdeckung == true %}Entdeckung · {% elsif ww %}Wegweisende Alben{% elsif page.kurz == true %}Kurz vorgestellt · {% endif %}{% unless ww %}Album{% endunless %} <time class="dt" datetime="{{ page.date | date: '%Y-%m-%d' }}">{{ page.date | date: "%d.%m.%Y" }}</time></p>
       <p class="al-kuenstler">{{ page.kuenstler }}</p>
       <h1>{{ page.title }}</h1>
-      <p class="meta">{% if page.label %}{{ page.label }}{% endif %}{% if page.label and page.vo %} · {% endif %}{% if page.vo %}VÖ: {{ page.vo | date: "%d.%m.%Y" }}{% endif %}</p>
+      <p class="meta">{% if label_ohne %}{{ label_ohne }}{% endif %}{% if label_ohne and page.vo %} · {% endif %}{% if page.vo %}VÖ: {{ page.vo | date: "%d.%m.%Y" }}{% endif %}</p>
     </div>
+    {% if jahr != "" %}<div class="al-jahr"><strong>{{ jahr }}</strong><span>Erscheinungsjahr</span></div>{% endif %}
   </header>
   <article class="al-text">
     {% if page.artikel_titel and page.artikel_titel != "" %}<h2 class="al-titel">{{ page.artikel_titel }}</h2>{% endif %}
+    {% if ww %}<nav class="im-artikel" aria-label="Im Artikel" hidden><span>Im Artikel</span></nav>{% endif %}
     {{ haupt }}
     {% if box != "" or page.youtube and page.youtube != "" %}
     <section class="anspiel">
@@ -44,6 +49,7 @@ layout: default
       {% endif %}
     </section>
     {% endif %}
+    {% if quellen != "" %}<section class="quellen">{{ quellen }}</section>{% endif %}
     {% if page.links and page.links.size > 0 %}
     <h2 class="al-h">Weiterlesen</h2>
     <ul class="links">
@@ -53,6 +59,7 @@ layout: default
     {%- assign andere = site.artikel | where: "rubrik", "Album" | where_exp: "a", "a.url != page.url" | sort: "date" | reverse -%}
     {%- assign weitere = nil -%}{%- for a in andere -%}{%- if a.date < page.date -%}{%- assign weitere = a -%}{%- break -%}{%- endif -%}{%- endfor -%}
     {%- unless weitere -%}{%- assign weitere = andere.first -%}{%- endunless -%}
+    {% if ww %}<p class="al-zurueck"><a href="{{ '/wegweisende-alben/' | relative_url }}">Zurück zu Wegweisende Alben</a></p>{% assign weitere = nil %}{% endif %}
     {% if weitere %}{%- if weitere.kartenbild and weitere.kartenbild != "" -%}{%- assign wb = weitere.kartenbild -%}{%- else -%}{%- assign wb = weitere.bild -%}{%- endif -%}
     <div class="al-weitere">
       <h2 class="al-h">Weitere Albumrezension</h2>

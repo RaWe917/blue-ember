@@ -210,3 +210,43 @@
     }
   });
 }
+
+/* Albumseite (neues Design): fette Absatzzeilen als Zwischenüberschriften, Sprungzeile „Im Artikel“, „Kurz gesagt“ abgesetzt, Anspieltipp-Titel */
+(function () {
+  document.querySelectorAll('.albumseite .al-text').forEach(function (at) {
+    var nav = at.querySelector('.im-artikel'), n = 0;
+    at.querySelectorAll(':scope > p, :scope > .quellen > p').forEach(function (p) {
+      var st = p.firstElementChild, t = p.textContent.trim();
+      if (!st || p.children.length !== 1 || st.tagName !== 'STRONG' || st.textContent.trim() !== t || t.indexOf(' – ') > -1) return;
+      var h = document.createElement('h2');
+      h.className = 'zw'; h.textContent = t;
+      h.id = t.toLowerCase().replace(/ä/g, 'ae').replace(/ö/g, 'oe').replace(/ü/g, 'ue').replace(/ß/g, 'ss').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+      p.replaceWith(h);
+      if (t === 'Kurz gesagt') {
+        var box = document.createElement('div'); box.className = 'kurz';
+        h.before(box); box.appendChild(h);
+        while (box.nextElementSibling && box.nextElementSibling.tagName === 'P' && !box.nextElementSibling.matches('.zw')) {
+          var nx = box.nextElementSibling;
+          if (nx.firstElementChild && nx.firstElementChild.tagName === 'STRONG' && nx.children.length === 1 && nx.firstElementChild.textContent.trim() === nx.textContent.trim()) break;
+          box.appendChild(nx);
+        }
+        return;
+      }
+      if (nav) {
+        var a = document.createElement('a');
+        a.href = '#' + h.id; a.textContent = t.split(':')[0];
+        nav.appendChild(a); n++;
+      }
+    });
+    if (nav && n > 1) nav.hidden = false;
+    var ap = at.querySelector('.anspiel > p');
+    if (ap) {
+      var m = ap.innerHTML.match(/^\s*(„[^“]+“)\s*[–-]\s*([\s\S]*)$/);
+      if (m) {
+        var s = document.createElement('p'); s.className = 'an-song'; s.textContent = m[1];
+        ap.before(s);
+        ap.innerHTML = m[2].charAt(0).toUpperCase() + m[2].slice(1);
+      }
+    }
+  });
+})();

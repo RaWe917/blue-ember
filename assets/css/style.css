@@ -683,3 +683,37 @@ nav a[aria-current]{color:var(--akzent);box-shadow:inset 0 -3px 0 var(--akzent)}
 @media (min-width:1001px){.al-text{max-width:860px}}
 /* Kein Strich unter dem Schriftzug (Baffi 24.12., einheitlich mit der HTML-Mail) */
 .top .logo b,footer .logo b{border-bottom:0;padding-bottom:0}
+/* Albumseite Wegweisende Alben (Baffis Entwurf 26.12.) */
+.al-kopf.ww{grid-template-columns:220px minmax(0,1fr) auto;max-width:none;align-items:stretch;border-bottom:2px solid var(--ink);padding-bottom:36px}
+.al-kopf.ww>div:not(.al-jahr){display:flex;flex-direction:column;justify-content:flex-start}
+.al-kopf.ww .meta{margin-top:auto;padding-top:14px;font-size:15px}
+.albumseite .al-kopf.ww h1{font-size:clamp(40px,5.4vw,76px);line-height:1}
+.al-kopf.ww .al-kuenstler{font-size:24px}
+.al-jahr{border-left:1px solid var(--linie);padding:0 0 0 clamp(24px,3vw,44px);display:flex;flex-direction:column;justify-content:center;min-width:150px}
+.al-jahr strong{font:500 clamp(48px,5.6vw,80px)/1 var(--serif);color:var(--ink)}
+.al-jahr span{font-size:14px;font-weight:500;color:var(--muted);margin-top:12px}
+.im-artikel{display:flex;flex-wrap:wrap;gap:8px 34px;border-top:1px solid var(--linie);border-bottom:1px solid var(--linie);padding:14px 0;margin:20px 0 32px;font-size:15px}
+.im-artikel span{font-weight:600;color:var(--muted)}
+.im-artikel a{color:var(--akzent);text-decoration:none;font-weight:500}
+.im-artikel a:hover{text-decoration:underline}
+.al-text h2.zw{font:500 28px/1.2 var(--serif);color:var(--ink);margin:38px 0 10px;scroll-margin-top:20px}
+.al-text .kurz{border-left:3px solid var(--ember);padding:2px 0 2px 26px;margin:38px 0}
+.al-text .kurz h2.zw{margin-top:0}
+.al-text .kurz p{font:400 19px/1.65 var(--serif);color:var(--text);margin:0}
+.anspiel .an-song{font-weight:600;font-size:18px;color:var(--ink);margin:4px 0 2px}
+.quellen{border-top:1px solid var(--ink);margin-top:38px;padding-top:4px}
+.quellen h2.zw{margin-top:20px}
+.quellen ul{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:1fr 1fr;gap:0 32px}
+.quellen li{border-top:1px solid var(--linie);padding:14px 0;font-size:16px!important;font-family:inherit!important}
+.al-zurueck{border-top:1px solid var(--linie);margin-top:34px;padding-top:22px;font-size:15px;font-weight:600}
+.al-zurueck a{color:var(--akzent);text-decoration:none}
+@media (max-width:640px){
+.al-kopf.ww{grid-template-columns:110px minmax(0,1fr);align-items:start}
+.al-jahr{grid-column:1/-1;border-left:0;border-top:1px solid var(--linie);padding:12px 0 0;flex-direction:row;align-items:baseline;gap:12px}
+.al-jahr strong{font-size:40px}.al-jahr span{margin:0}
+.albumseite .al-kopf.ww h1{font-size:34px}.al-kopf.ww .al-kuenstler{font-size:18px}
+.im-artikel{gap:6px 20px}.quellen ul{grid-template-columns:1fr}}
+.al-text .im-artikel{align-items:baseline}
+.al-text .im-artikel a,.al-text .im-artikel span{padding:0;margin:0;border:0;display:inline;line-height:1.5}
+.albumseite .al-kopf.ww~.al-text .al-titel{font-size:clamp(30px,3.6vw,48px);line-height:1.1;margin-bottom:6px}
+@media (max-width:640px){.al-jahr{justify-content:flex-start}}
