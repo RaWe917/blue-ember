@@ -717,3 +717,10 @@ nav a[aria-current]{color:var(--akzent);box-shadow:inset 0 -3px 0 var(--akzent)}
 .al-text .im-artikel a,.al-text .im-artikel span{padding:0;margin:0;border:0;display:inline;line-height:1.5}
 .albumseite .al-kopf.ww~.al-text .al-titel{font-size:clamp(30px,3.6vw,48px);line-height:1.1;margin-bottom:6px}
 @media (max-width:640px){.al-jahr{justify-content:flex-start}}
+.al-text .im-artikel{position:relative;padding-left:118px;gap:8px 34px}
+.al-text .im-artikel span{position:absolute;left:0;top:14px}
+@media (max-width:640px){.al-text .im-artikel{padding-left:0}.al-text .im-artikel span{position:static;flex-basis:100%}}
+.al-text .im-artikel span,.al-text .im-artikel a{font-size:15px;line-height:1.5}
+.al-text .im-artikel span{top:15px}
+@media (max-width:640px){.al-text .im-artikel{flex-direction:column;gap:6px}}
+.al-text .im-artikel span{top:14px}
