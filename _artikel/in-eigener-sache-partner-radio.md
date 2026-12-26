@@ -19,4 +19,4 @@ Herzlich willkommen und vielen Dank für die Partnerschaft!
 - [Reinhören bei laut.fm](https://laut.fm/bluesundrockgarage)
 - [Zur Webseite des Senders](https://bluesundrockgarage.de/)
 
-Unsere Partner finden Sie auf unserer [Partnerseite](/partner/) und dauerhaft eingeblendet im Seitenfuß, ganz unten auf jeder Seite.
+Unsere Partner findest du auf unserer [Partnerseite](/partner/) und dauerhaft eingeblendet im Seitenfuß, ganz unten auf jeder Seite.

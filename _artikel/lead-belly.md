@@ -11,7 +11,7 @@ links:
 bild: /assets/img/lead-belly.jpg
 bild_seitlich: true
 bildnachweis: "Foto: Lead Belly mit Akkordeon, um 1942. Quelle: Wikimedia Commons (gemeinfrei)"
-kurztext: Hat sich Lead Belly zweimal aus dem Gefängnis gesungen? Was stimmt und was Legende ist, lesen Sie hier.
+kurztext: Hat sich Lead Belly zweimal aus dem Gefängnis gesungen? Was stimmt und was Legende ist, liest du hier.
 date: 2026-12-06
 angeheftet: false
 ---

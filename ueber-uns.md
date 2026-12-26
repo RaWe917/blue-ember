@@ -25,16 +25,16 @@ Da wir in Ostwestfalen-Lippe zu Hause sind, liegt ein Schwerpunkt unserer Konzer
 
 Sehr gern nehmen wir auch Termine aus ganz Deutschland und den Nachbarländern auf, sofern sie einen erkennbaren Bezug zum Blues haben. Dazu gehören musikalische Grenzgänge in Richtung Soul oder Jazz.
 
-Schicken Sie uns dafür am besten Ort, Datum und Uhrzeit der Veranstaltung und, wenn vorhanden, einen Link. Sie erreichen uns per E-Mail unter [info@blue-ember.de](mailto:info@blue-ember.de) oder über den Link „Kontakt“ unten auf der Seite. Wir freuen uns über jede Nachricht. Bitte haben Sie aber Verständnis dafür, dass die Aufnahme in die Terminliste eine redaktionelle Entscheidung bleibt.
+Schickt uns dafür am besten Ort, Datum und Uhrzeit der Veranstaltung und, wenn vorhanden, einen Link. Ihr erreicht uns per E-Mail unter [info@blue-ember.de](mailto:info@blue-ember.de) oder über den Link „Kontakt“ unten auf der Seite. Wir freuen uns über jede Nachricht. Bitte habt aber Verständnis dafür, dass die Aufnahme in die Terminliste eine redaktionelle Entscheidung bleibt.
 
 ## Über den Blues hinaus
 
 In dieser offenen Rubrik ist Platz für Gedanken, Geschichten und Entdeckungen aus der Welt der Musik.
 
-## Schreiben Sie uns
+## Schreib uns
 
-Sie sind Musikerin oder Musiker und möchten Ihre Band oder Ihr neues Album vorstellen? Gerade kleinere und regionale Bands ermuntern wir ausdrücklich, sich bei uns zu melden. Schicken Sie uns gern Links zu Videos, Hörproben oder Ihrer Webseite. Sie haben einen Tipp, eine Frage, eine Anregung oder Kritik? Oder Sie möchten einfach Ihre Begeisterung für den Blues mit uns teilen? Ganz gleich, worum es geht: Schreiben Sie uns an [info@blue-ember.de](mailto:info@blue-ember.de). Wir sind gespannt, von Ihnen zu hören.
+Du bist Musikerin oder Musiker und möchtest deine Band oder dein neues Album vorstellen? Gerade kleinere und regionale Bands ermuntern wir ausdrücklich, sich bei uns zu melden. Schick uns gern Links zu Videos, Hörproben oder deiner Webseite. Du hast einen Tipp, eine Frage, eine Anregung oder Kritik? Oder du möchtest einfach deine Begeisterung für den Blues mit uns teilen? Ganz gleich, worum es geht: Schreib uns an [info@blue-ember.de](mailto:info@blue-ember.de). Wir sind gespannt, von dir zu hören.
 
 ---
 
-Ihr Blue-Ember-Team
+Euer Blue-Ember-Team
