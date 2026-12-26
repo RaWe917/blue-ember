@@ -37,7 +37,10 @@ title: Termine
     </select>
     <p class="tf-anzahl" id="tf-anzahl" aria-live="polite"></p>
   </form>
-  <p class="t-gewaehr">Alle Angaben ohne Gewähr. Termine können sich ändern oder ausfallen, bitte vor dem Besuch beim Veranstalter nachsehen. Euer Blueskonzert oder Event fehlt in unserer Liste, oder Ihr habt einen Fehler entdeckt? Dann schreibt uns bitte eine Mail: <a href="mailto:info@blue-ember.de">info@blue-ember.de</a></p>
+  <div class="t-gewaehr">
+    <p><strong>Euer Blueskonzert oder Event fehlt in unserer Liste, oder Ihr habt einen Fehler entdeckt? Dann schreibt uns bitte eine Mail: <a href="mailto:info@blue-ember.de">info@blue-ember.de</a></strong></p>
+    <p>Alle Angaben ohne Gewähr. Termine können sich ändern oder ausfallen, bitte vor dem Besuch beim Veranstalter nachsehen.</p>
+  </div>
   <div id="dates">
     {% for t in liste %}{% assign tag = t.bis | default: t.datum | date: "%Y-%m-%d" %}{% if tag >= heute %}{% assign monat = t.datum | date: "%Y-%m" %}
     {% if monat != letzter %}{% unless letzter == "" %}</ul></section>{% endunless %}{% assign mi = t.datum | date: "%-m" | minus: 1 %}

@@ -348,3 +348,5 @@ main:has(.hoertipp-seite){background:#e3ebf3}
 
 .t-gewaehr{font-size:14px;color:#6b6257;margin:6px 0 18px;max-width:760px}
 .t-gewaehr a{color:inherit;text-decoration:underline}
+.t-gewaehr p{margin:0 0 8px}
+.t-gewaehr strong{color:#3d362f}
