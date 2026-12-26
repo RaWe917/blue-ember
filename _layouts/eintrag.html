@@ -29,7 +29,6 @@ layout: default
   <article class="al-text">
     {% if page.artikel_titel and page.artikel_titel != "" %}<h2 class="al-titel">{{ page.artikel_titel }}</h2>{% endif %}
     {{ haupt }}
-    {% if page.plattenschrank and page.plattenschrank != "" %}<div class="al-schild"><img class="plattenschrank" src="{{ '/assets/img/plattenschrank-farbig-' | append: ps | append: '.png' | relative_url }}" alt="Gehört es in den Plattenschrank? {{ page.plattenschrank }}"></div>{% endif %}
     {% if box != "" or page.youtube and page.youtube != "" %}
     <section class="anspiel">
       <h2>{% if titel_box != "" %}{{ titel_box }}{% else %}Reinhören{% endif %}</h2>
@@ -100,7 +99,7 @@ layout: default
       {{ content }}
       {% if hoertipp and page.cover and page.cover != "" %}<figure class="bild hoer-cover"><img src="{{ page.cover | relative_url }}" alt="Cover: {{ page.kuenstler | escape }} – {{ page.title | escape }}">{% if page.cover_nachweis and page.cover_nachweis != "" %}<figcaption>{{ page.cover_nachweis }}</figcaption>{% endif %}</figure>{% endif %}
       {%- endif -%}
-      {%- elsif page.plattenschrank and page.plattenschrank != "" -%}
+      {%- elsif false -%}{%- comment -%} Plattenschrank-Schilder seit dem neuen Design ausgeblendet (Baffi 26.12.2026), CMS-Feld bleibt {%- endcomment -%}
       {%- comment -%} Plattenschrank-Schild als abschließende Bewertung: vor „Unser Anspieltipp“ (sonst am Ende des Textes) {%- endcomment -%}
       {% case page.plattenschrank %}{% when "Ja, unter Umständen" %}{% assign ps = "ja-unter-umstaenden" %}{% when "Es kann sich lohnen" %}{% assign ps = "kann-sich-lohnen" %}{% when "Ein Tipp für Neugierige" %}{% assign ps = "tipp-fuer-neugierige" %}{% when "Interessant, aber kein Muss" %}{% assign ps = "interessant-kein-muss" %}{% when "Wir nehmen es leider nicht auf" %}{% assign ps = "nehmen-wir-nicht-auf" %}{% else %}{% assign ps = "ja-definitiv" %}{% endcase %}
       {%- capture schild -%}<img class="plattenschrank" src="{{ '/assets/img/plattenschrank-farbig-' | append: ps | append: '.png' | relative_url }}" alt="Gehört es in den Plattenschrank? {{ page.plattenschrank }}">{%- endcapture -%}
