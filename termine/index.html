@@ -31,6 +31,7 @@ title: Termine
     </select></label>
     <p class="tf-anzahl" id="tf-anzahl" aria-live="polite"></p>
   </form>
+  <p class="t-gewaehr">Alle Angaben ohne Gewähr. Termine können sich ändern oder ausfallen, bitte vor dem Besuch beim Veranstalter nachsehen. Fehler entdeckt? Schreiben Sie uns: <a href="mailto:info@blue-ember.de">info@blue-ember.de</a></p>
   <div class="tspalten">
   <div id="dates">
     {% for t in liste %}{% assign tag = t.bis | default: t.datum | date: "%Y-%m-%d" %}{% if tag >= heute %}{% assign monat = t.datum | date: "%Y-%m" %}
@@ -41,10 +42,10 @@ title: Termine
     {%- assign istowl = false -%}{%- if site.data.owl.staedte contains t.stadt -%}{%- assign istowl = true -%}{%- endif -%}
     {%- assign land = t.bundesland | default: "" -%}{%- if land == "" and istowl -%}{%- assign land = "Nordrhein-Westfalen" -%}{%- endif %}
     <li class="date" data-tag="{{ tag }}" data-region="{% if t.ausland or land == "Ausland" %}ausland{% if t.ort contains "Österreich" %} oesterreich{% endif %}{% if t.ort contains "(Schweiz)" %} schweiz{% endif %}{% else %}de{% if istowl %} owl{% endif %}{% if land != "" %} {{ land | slugify }}{% endif %}{% endif %}" data-suche="{{ t.title | append: ' ' | append: t.stadt | append: ' ' | append: t.ort | append: ' ' | append: t.text | downcase | escape }}">
-      <time datetime="{{ t.datum | date: "%Y-%m-%d" }}">{% if t.bis %}{% assign m1 = t.datum | date: "%Y-%m" %}{% assign m2 = t.bis | date: "%Y-%m" %}{% if m1 == m2 %}{{ t.datum | date: "%d." }}–{{ t.bis | date: "%d.%m.%Y" }}{% else %}{{ t.datum | date: "%d.%m." }}–{{ t.bis | date: "%d.%m.%Y" }}{% endif %}{% else %}{{ t.datum | date: "%d.%m.%Y" }}{% endif %}{% if t.stadt and t.stadt != "" %}<b class="stadt">{{ t.stadt }}</b>{% if site.data.owl.staedte contains t.stadt %}<small class="owl">OWL</small>{% endif %}{% endif %}{% if t.uhrzeit and t.uhrzeit != "" %}<span>{{ t.uhrzeit }}</span>{% endif %}</time>
+      <time datetime="{{ t.datum | date: "%Y-%m-%d" }}">{% if t.bis %}{% assign m1 = t.datum | date: "%Y-%m" %}{% assign m2 = t.bis | date: "%Y-%m" %}{% if m1 == m2 %}{{ t.datum | date: "%d." }}–{{ t.bis | date: "%d.%m.%Y" }}{% else %}{{ t.datum | date: "%d.%m." }}–{{ t.bis | date: "%d.%m.%Y" }}{% endif %}{% else %}{{ t.datum | date: "%d.%m.%Y" }}{% endif %}{% if t.stadt and t.stadt != "" %}<b class="stadt">{{ t.stadt }}</b>{% assign tl = "Deutschland" %}{% if t.ausland or land == "Ausland" %}{% assign tl = "" %}{% if t.ort contains "(" %}{% assign tl = t.ort | split: "(" | last | split: ")" | first %}{% endif %}{% endif %}{% if tl != "" %}<small class="land">{{ tl }}</small>{% endif %}{% if site.data.owl.staedte contains t.stadt %}<small class="owl">OWL</small>{% endif %}{% endif %}{% if t.uhrzeit and t.uhrzeit != "" %}<span>{{ t.uhrzeit }}</span>{% endif %}</time>
       <div>
         <h3>{{ t.title }}</h3>
-        {% if t.ort and t.ort != "" %}<p>{{ t.ort }}</p>{% endif %}
+        {% if t.ort and t.ort != "" %}{% assign orttext = t.ort %}{% if t.ausland or land == "Ausland" %}{% if t.ort contains "(" %}{% assign ol = t.ort | split: "(" | last %}{% assign suf = " (" | append: ol %}{% assign orttext = t.ort | remove: suf %}{% endif %}{% endif %}<p>{{ orttext }}</p>{% endif %}
         {% if t.text and t.text != "" %}<p>{{ t.text }}</p>{% endif %}
         {% if t.link and t.link != "" %}<a class="more" href="{{ t.link }}" rel="noopener">{% if t.linktext and t.linktext != "" %}{{ t.linktext }}{% else %}Mehr Infos{% endif %} {% include pfeil.html %}</a>{% endif %}
       </div>

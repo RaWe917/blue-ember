@@ -740,3 +740,7 @@ nav a[aria-current]{color:var(--akzent);box-shadow:inset 0 -3px 0 var(--akzent)}
 .wissensseite .al-text>p strong{font-weight:600}
 @media (max-width:640px){.ws-kopf.mit-bild{grid-template-columns:1fr}.ws-bild{order:-1}.wissensseite h1{font-size:34px}.ws-kopf{margin:0}}
 .al-text>p.al-zurueck{font:inherit;font-size:15px;font-weight:600}
+
+.date time .land{display:block;color:#6b6257;font-weight:600;font-size:13px;margin-top:2px}
+.t-gewaehr{font-size:14px;color:#6b6257;margin:6px 0 18px;max-width:760px}
+.t-gewaehr a{color:inherit;text-decoration:underline}
