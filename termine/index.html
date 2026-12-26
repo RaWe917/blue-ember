@@ -8,7 +8,7 @@ title: Termine
   {% include seitenkopf.html seite="termine" %}
   {%- assign anz = 0 -%}{%- for t in liste -%}{%- assign tg = t.bis | default: t.datum | date: "%Y-%m-%d" -%}{%- if tg >= heute -%}{%- assign anz = anz | plus: 1 -%}{%- endif -%}{%- endfor -%}
   {%- assign hund = anz | divided_by: 100 | times: 100 -%}{%- assign tsd = hund | divided_by: 1000 -%}{%- assign rest = hund | modulo: 1000 -%}
-  <p class="t-umfang">Über {% if tsd > 0 %}{{ tsd }}.{% if rest == 0 %}000{% else %}{{ rest }}{% endif %}{% else %}{{ rest }}{% endif %} Blueskonzerte in Deutschland, Österreich, der Schweiz, den Niederlanden, Belgien und Dänemark. Damit ist unser Kalender einer der größten in Europa, die ausschließlich Bluesveranstaltungen und Konzerte mit Schwerpunkt Blues aufnehmen.</p>
+  <p class="t-umfang">Über {% if tsd > 0 %}{{ tsd }}.{% if rest == 0 %}000{% else %}{{ rest }}{% endif %}{% else %}{{ rest }}{% endif %} Blueskonzerte in Deutschland, Österreich, der Schweiz, den Niederlanden, Belgien und Dänemark. Damit ist unser Kalender einer der größten in Europa, die ausschließlich Bluesveranstaltungen und Konzerte mit Schwerpunkt Blues aufführen.</p>
   {%- assign monate = "Januar,Februar,März,April,Mai,Juni,Juli,August,September,Oktober,November,Dezember" | split: "," -%}
   {%- assign letzter = "" -%}
   {%- comment -%} Bundesländer, für die es kommende Termine gibt (nur diese erscheinen in der Auswahl) {%- endcomment -%}
