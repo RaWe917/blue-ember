@@ -25,12 +25,12 @@ title: Termine
       {%- for l in laender %}
       <option value="{{ l | slugify }}">{{ l }}</option>
       {%- endfor %}
+      <option value="ausland">Ausland</option>
       <option value="belgien">Belgien</option>
       <option value="daenemark">Dänemark</option>
       <option value="niederlande">Niederlande</option>
       <option value="oesterreich">Österreich</option>
       <option value="schweiz">Schweiz</option>
-      <option value="ausland">Ausland</option>
     </select>
     <p class="tf-anzahl" id="tf-anzahl" aria-live="polite"></p>
   </form>
