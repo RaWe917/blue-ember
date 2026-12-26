@@ -6,6 +6,9 @@ title: Termine
 {%- assign liste = site.termine | sort: "datum" -%}
 <div class="wrap page">
   {% include seitenkopf.html seite="termine" %}
+  {%- assign anz = 0 -%}{%- for t in liste -%}{%- assign tg = t.bis | default: t.datum | date: "%Y-%m-%d" -%}{%- if tg >= heute -%}{%- assign anz = anz | plus: 1 -%}{%- endif -%}{%- endfor -%}
+  {%- assign hund = anz | divided_by: 100 | times: 100 -%}{%- assign tsd = hund | divided_by: 1000 -%}{%- assign rest = hund | modulo: 1000 -%}
+  <p class="t-umfang">Über {% if tsd > 0 %}{{ tsd }}.{% if rest == 0 %}000{% else %}{{ rest }}{% endif %}{% else %}{{ rest }}{% endif %} Blueskonzerte in Deutschland, Österreich, der Schweiz, den Niederlanden, Belgien und Dänemark.</p>
   {%- assign monate = "Januar,Februar,März,April,Mai,Juni,Juli,August,September,Oktober,November,Dezember" | split: "," -%}
   {%- assign letzter = "" -%}
   {%- comment -%} Bundesländer, für die es kommende Termine gibt (nur diese erscheinen in der Auswahl) {%- endcomment -%}
@@ -38,7 +41,7 @@ title: Termine
     <p class="tf-anzahl" id="tf-anzahl" aria-live="polite"></p>
   </form>
   <div class="t-gewaehr">
-    <p><strong>Euer Blueskonzert oder Event fehlt in unserer Liste, oder Ihr habt einen Fehler entdeckt? Dann schreibt uns bitte eine Mail: <a href="mailto:info@blue-ember.de">info@blue-ember.de</a></strong></p>
+    <p><strong>Euer Blueskonzert oder Event fehlt in unserer Liste, oder ihr habt einen Fehler entdeckt? Dann schreibt uns bitte eine Mail: <a href="mailto:info@blue-ember.de">info@blue-ember.de</a></strong></p>
     <p>Alle Angaben ohne Gewähr. Termine können sich ändern oder ausfallen, bitte vor dem Besuch beim Veranstalter nachsehen.</p>
   </div>
   <div id="dates">

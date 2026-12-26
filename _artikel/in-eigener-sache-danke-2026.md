@@ -14,6 +14,6 @@ Seit Anfang Dezember gibt es Blue Ember, und vom ersten Tag an haben wir viel Hi
 
 Zum Jahresende noch ein Tipp zum Reinhören: Continental Record Services hat mit „2026 CRS Bluesy Favorites“ zehn Stücke aus seinem Programm dieses Jahres zusammengestellt. Dabei sind unter anderem Big Daddy Wilson, Erja Lyytinen, Bywater Call und Kai Strauss. Man kann die Zusammenstellung bei Bandcamp anhören und herunterladen. [Blues Tracks for Xmas](https://continentalrecordservices.bandcamp.com/album/2026-crs-bluesy-favorites)
 
-Wir wünschen Ihnen erholsame und besinnliche Feiertage und ein neues Jahr mit viel gutem Blues.
+Wir wünschen euch erholsame und besinnliche Feiertage und ein neues Jahr mit viel gutem Blues.
 
 *Die Blue-Ember-Redaktion*
