@@ -20,11 +20,14 @@ title: Termine
     <label class="tf-feld tf-such"><span>Suche</span><input type="search" id="tf-suche" placeholder="Künstler, Ort oder Veranstaltungsort"></label>
     <label class="tf-feld"><span>Region</span><select id="tf-region">
       <option value="alle">Alle Termine</option>
-      <option value="de">Ganz Deutschland</option>
       <option value="owl">OWL</option>
+      <option disabled>──────────</option>
+      <option value="de">Ganz Deutschland</option>
+      <option disabled>──────────</option>
       {%- for l in laender %}
       <option value="{{ l | slugify }}">{{ l }}</option>
       {%- endfor %}
+      <option disabled>──────────</option>
       <option value="ausland">Ausland</option>
       <option value="belgien">Belgien</option>
       <option value="daenemark">Dänemark</option>
