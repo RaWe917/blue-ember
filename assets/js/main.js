@@ -213,7 +213,7 @@
 
 /* Albumseite (neues Design): fette Absatzzeilen als Zwischenüberschriften, Sprungzeile „Im Artikel“, „Kurz gesagt“ abgesetzt, Anspieltipp-Titel */
 (function () {
-  document.querySelectorAll('.albumseite .al-text').forEach(function (at) {
+  document.querySelectorAll('.albumseite .al-text, .wissensseite .al-text').forEach(function (at) {
     var nav = at.querySelector('.im-artikel'), n = 0;
     at.querySelectorAll(':scope > p, :scope > .quellen > p').forEach(function (p) {
       var st = p.firstElementChild, t = p.textContent.trim();

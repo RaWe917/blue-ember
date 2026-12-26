@@ -68,6 +68,39 @@ layout: default
     {% endif %}
   </article>
 </div>
+{%- elsif page.rubrik == "Wissenswertes" -%}
+{%- comment -%} Wissenswertes (neues Design 2027): Titel links, Bild rechts, Unterzeile, Lesespalte {%- endcomment -%}
+<div class="wrap page wissensseite">
+  <header class="ws-kopf{% if page.bild and page.bild != "" and page.artikelbild_aus != true %} mit-bild{% endif %}">
+    <div>
+      <p class="rubrik">Wissenswertes <time class="dt" datetime="{{ page.date | date: '%Y-%m-%d' }}">{{ page.date | date: "%d.%m.%Y" }}</time></p>
+      <h1>{{ page.title }}</h1>
+      {% if page.artikel_titel and page.artikel_titel != "" %}<p class="ws-unter">{{ page.artikel_titel }}</p>{% endif %}
+    </div>
+    {% if page.bild and page.bild != "" and page.artikelbild_aus != true %}<figure class="ws-bild"><img src="{{ page.bild | relative_url }}" alt="">{% if page.bildnachweis and page.bildnachweis != "" %}<figcaption>{{ page.bildnachweis }}</figcaption>{% endif %}</figure>{% endif %}
+  </header>
+  <article class="al-text ws-text">
+    {{ content }}
+    {% if page.youtube and page.youtube != "" %}
+    <section class="anspiel"><h2>Reinhören</h2>
+      <div class="yt" data-yt="{{ page.youtube | escape }}"{% if page.youtube_vorschau and page.youtube_vorschau != "" %} style="background-image:url('{{ page.youtube_vorschau | relative_url }}')"{% endif %}>
+        <button type="button"><span class="play" aria-hidden="true"></span>
+          <strong class="yt-titel">Video laden und abspielen</strong>
+          <small>Mit diesem Klick willigst du ein, dass das Video von YouTube (Google) geladen wird. Dabei werden personenbezogene Daten wie deine IP-Adresse an YouTube übertragen. Zudem können Cookies gesetzt und Informationen auf deinem Endgerät gespeichert oder ausgelesen werden.</small>
+          <a class="yt-info" href="{{ '/datenschutz/' | relative_url }}">Weitere Informationen in der Datenschutzerklärung.</a>
+        </button>
+      </div>
+    </section>
+    {% endif %}
+    {% if page.links and page.links.size > 0 %}
+    <h2 class="al-h">Weiterlesen</h2>
+    <ul class="links">
+      {% for l in page.links %}<li><a href="{{ l.url }}" rel="noopener">{{ l.titel | default: l.url }}</a></li>{% endfor %}
+    </ul>
+    {% endif %}
+    <p class="al-zurueck"><a href="{{ '/wissenswertes/' | relative_url }}">Zurück zu Wissenswertes</a></p>
+  </article>
+</div>
 {%- else -%}
 <div class="wrap page{% if page.rubrik == "Hörtipp" %} hoertipp-seite{% endif %}">
   {% if hoertipp and page.bild and page.bild != "" %}{%- assign mitcover = false -%}{%- if page.cover and page.cover != "" -%}{%- assign mitcover = true -%}{%- endif -%}
