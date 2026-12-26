@@ -345,3 +345,6 @@ main:has(.hoertipp-seite){background:#e3ebf3}
 .entdeckt.wegw{color:#00838f}
 .entdeckt.kurzv{color:#8a5a2b}
 @media (max-width:640px){.reiter{gap:18px;flex-wrap:wrap}.reiter a{font-size:15px}}
+
+.t-gewaehr{font-size:14px;color:#6b6257;margin:6px 0 18px;max-width:760px}
+.t-gewaehr a{color:inherit;text-decoration:underline}
