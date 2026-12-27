@@ -115,6 +115,14 @@
     filtern();
   }
 
+  // Startseite: Anzahl der Termine ohne die inzwischen vergangenen
+  const ta = $('termin-anzahl');
+  if (ta) {
+    const d = new Date(), tag = [d.getFullYear(), String(d.getMonth() + 1).padStart(2, '0'), String(d.getDate()).padStart(2, '0')].join('-');
+    const n = ta.dataset.n - ta.dataset.tage.split(' ').filter(t => t && t < tag).length;
+    ta.textContent = 'Derzeit: ' + String(n).replace(/\B(?=(\d{3})+$)/g, '.') + (n === 1 ? ' Termin' : ' Termine');
+  }
+
   // Blues vor Ort: die nächsten Termine in OWL
   document.querySelectorAll('.owl-termine').forEach(box => {
     const n = +box.dataset.anzahl || 5;
