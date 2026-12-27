@@ -860,3 +860,6 @@ nav.krumen{position:static;border:0;padding:0;background:none}
 .am-bild{text-decoration:none}
 /* Monatsübersicht auf den Albenseiten: Kasten im hellen Ton der Albumgrafik */
 .zeilen .card.angeheftet{background:#fffdf9;border:1px solid #d8cdbd;border-left:4px solid var(--ember)}
+/* Stempel „New Releases“: helle Kachel mit feinem Rand wie die Albumgrafik, im hellen Kasten der Albenseite ohne Rand */
+img[src*="neuerscheinungen-stempel"]{border:1px solid #d8cdbd}
+.zeilen .card.angeheftet img[src*="neuerscheinungen-stempel"]{border:0}
