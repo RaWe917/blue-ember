@@ -2,6 +2,9 @@
 rubrik: Region OWL
 title: "Kai Strauss in Detmold"
 artikel_titel: Am 4. Februar 2027 im Hangar 21
+termin_zeit: "Donnerstag, 4. Februar 2027"
+termin_ort: "Kulturfabrik Hangar 21, Detmold"
+termin_link: https://www.kaistrauss.com/tour-2027/
 links:
   - titel: "Die ganze Tour 2027 unter Wissenswertes"
     url: /artikel/kai-strauss-tour-2027/

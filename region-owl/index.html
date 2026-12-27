@@ -7,7 +7,7 @@ title: Region OWL
   {% include owl-termine.html anzahl=4 quer=true titel="Die nächsten Konzerte in OWL" %}
   {%- assign bands = site.artikel | where: "rubrik", "Region OWL" | where: "bandvorstellung", true -%}
   <div class="owl-spalten zwei">
-    <section>
+    <section id="aus-der-region">
       <div class="head"><h2>Aus der Region</h2></div>
       {% include artikelliste.html rubrik="Region OWL" band="ohne" klasse="zeilen wissen eins" %}
     </section>

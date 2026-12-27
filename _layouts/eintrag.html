@@ -68,20 +68,34 @@ layout: default
     {% endif %}
   </article>
 </div>
-{%- elsif page.bandvorstellung == true -%}
-{%- comment -%} Bandvorstellung (neues Design 2027, Baffis Entwurf 27.12.) {%- endcomment -%}
+{%- elsif page.bandvorstellung == true or page.rubrik == "Region OWL" -%}
+{%- comment -%} Blues vor Ort: Bandvorstellung und Aus der Region (neues Design 2027, Baffis Entwürfe 27.12.) {%- endcomment -%}
+{%- if page.bandvorstellung == true -%}{%- assign bname = "Wir sind …" -%}{%- assign banker = "/region-owl/#wir-sind" -%}{%- assign bzurueck = "Zurück zu den Bandvorstellungen" -%}
+{%- else -%}{%- assign bname = "Aus der Region" -%}{%- assign banker = "/region-owl/#aus-der-region" -%}{%- assign bzurueck = "Zurück zu Aus der Region" -%}{%- endif -%}
 <div class="wrap page wissensseite bandseite">
-  <nav class="krumen" aria-label="Brotkrumen"><a href="{{ '/region-owl/' | relative_url }}">Blues vor Ort</a><span>/</span><a href="{{ '/region-owl/#wir-sind' | relative_url }}">Wir sind …</a><span>/</span>{{ page.title }}</nav>
+  <nav class="krumen" aria-label="Brotkrumen"><a href="{{ '/region-owl/' | relative_url }}">Blues vor Ort</a><span>/</span><a href="{{ banker | relative_url }}">{{ bname }}</a><span>/</span>{{ page.title }}</nav>
   <header class="ws-kopf{% if page.bild and page.bild != "" and page.artikelbild_aus != true %} mit-bild{% endif %}">
     <div>
-      <p class="rubrik">Wir sind … <time class="dt" datetime="{{ page.date | date: '%Y-%m-%d' }}">{{ page.date | date: "%d.%m.%Y" }}</time></p>
+      <p class="rubrik">{{ bname }} <time class="dt" datetime="{{ page.date | date: '%Y-%m-%d' }}">{{ page.date | date: "%d.%m.%Y" }}</time></p>
       <h1>{{ page.title }}</h1>
       {% if page.artikel_titel and page.artikel_titel != "" %}<p class="ws-unter">{{ page.artikel_titel }}</p>{% endif %}
     </div>
     {% if page.bild and page.bild != "" and page.artikelbild_aus != true %}<figure class="ws-bild"><img src="{{ page.bild | relative_url }}" alt="">{% if page.bildnachweis and page.bildnachweis != "" %}<figcaption>{{ page.bildnachweis }}</figcaption>{% endif %}</figure>{% endif %}
   </header>
   <article class="al-text ws-text">
-    {% if page.kurztext and page.kurztext != "" %}<p class="band-lead">{{ page.kurztext }}</p>{% endif %}
+    {% if page.kurztext and page.kurztext != "" %}<p class="band-lead{% if page.termin_zeit and page.termin_zeit != "" %} ohne-linie{% endif %}">{{ page.kurztext }}</p>{% endif %}
+    {% if page.termin_zeit and page.termin_zeit != "" %}
+    <div class="termin-kasten">
+      <div><strong>{{ page.termin_zeit }}</strong>{% if page.termin_ort and page.termin_ort != "" %}<span>{{ page.termin_ort }}</span>{% endif %}</div>
+      {% if page.termin_link and page.termin_link != "" %}<a href="{{ page.termin_link }}" rel="noopener">Informationen zur Veranstaltung</a>{% endif %}
+    </div>
+    {% endif %}
+    {% if page.programm and page.programm.size > 0 %}
+    <section class="programm">
+      <h2>Das Programm</h2>
+      <ul>{% for p in page.programm %}<li><strong>{{ p.name }}</strong>{% if p.zusatz and p.zusatz != "" %}<span>{{ p.zusatz }}</span>{% endif %}</li>{% endfor %}</ul>
+    </section>
+    {% endif %}
     {{ content }}
     {% if page.links and page.links.size > 0 %}
     <h2 class="al-h">Weiterlesen</h2>
@@ -89,14 +103,13 @@ layout: default
       {% for l in page.links %}<li><a href="{{ l.url }}" rel="noopener">{{ l.titel | default: l.url }}</a></li>{% endfor %}
     </ul>
     {% endif %}
-    <p class="band-fuss"><a href="{{ '/region-owl/#wir-sind' | relative_url }}">Zurück zu den Bandvorstellungen</a><a href="{{ '/termine/?region=owl' | relative_url }}">OWL-Konzertkalender</a></p>
+    <p class="band-fuss"><a href="{{ banker | relative_url }}">{{ bzurueck }}</a><a href="{{ '/termine/?region=owl' | relative_url }}">OWL-Konzertkalender</a></p>
   </article>
 </div>
 {%- elsif hoertipp == false -%}
 {%- comment -%} Alle übrigen Beiträge (neues Design 2027): Titel links, Bild rechts, Unterzeile, Lesespalte {%- endcomment -%}
 {%- case page.rubrik -%}
 {%- when "Wissenswertes" -%}{%- assign rname = "Wissenswertes" -%}{%- assign rlink = "/wissenswertes/" -%}
-{%- when "Region OWL" -%}{%- assign rname = "Blues vor Ort" -%}{%- assign rlink = "/region-owl/" -%}
 {%- when "Anderes" -%}{%- assign rname = site.data.seiten.anderes.titel -%}{%- assign rlink = "/anderes/" -%}
 {%- when "Neuerscheinung" -%}{%- assign rname = "Alben" -%}{%- assign rlink = "/alben/" -%}
 {%- else -%}{%- assign rname = site.data.seiten.aktuelles.titel -%}{%- assign rlink = "/aktuelles/" -%}

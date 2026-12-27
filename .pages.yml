@@ -29,6 +29,16 @@ content:
       - { name: label, label: "Label / Plattenfirma (nur bei Alben)", type: string }
       - { name: vo, label: "Veröffentlichungsdatum (nur bei Alben)", type: date }
       - { name: artikel_titel, label: "Überschrift über dem Bericht", type: string }
+      - { name: termin_zeit, label: "Termin: Tag und Uhrzeit (nur Rubrik Region OWL, optional, z. B. Samstag, 20. März 2027 · 19:30 Uhr)", type: string }
+      - { name: termin_ort, label: "Termin: Ort (z. B. Stadthalle Gütersloh)", type: string }
+      - { name: termin_link, label: "Termin: Link zur Veranstaltung (https://…)", type: string }
+      - name: programm
+        label: "Das Programm (nur Rubrik Region OWL, optional)"
+        type: object
+        list: true
+        fields:
+          - { name: name, label: Band / Künstler, type: string }
+          - { name: zusatz, label: "Zusatz (optional, z. B. Besetzung)", type: string }
       - { name: body, label: Ausführlicher Bericht, type: rich-text }
       - name: links
         label: Links (unter dem Bericht)
