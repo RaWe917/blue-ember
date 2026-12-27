@@ -12,8 +12,8 @@ links:
     url: https://kbrblues.com
 youtube: https://www.youtube.com/watch?v=HZgDZOOKyrw
 plattenschrank: Ein Tipp für Neugierige
-bild: /assets/img/symbol-blues-from-the-land-of-the-living.jpg
-bildnachweis: Symbolbild
+bild: /assets/img/albumgrafik-blues-from-the-land-of-the-living.jpg
+bildnachweis: Redaktionelle Albumgrafik
 kurztext: "Eine gelungene Zusammenstellung eigener und traditioneller Songs, die eine eigene Note bekommen. Zudem findet hier das Cello seinen Weg in den Blues."
 date: 2026-12-23 11:00:00
 published: true

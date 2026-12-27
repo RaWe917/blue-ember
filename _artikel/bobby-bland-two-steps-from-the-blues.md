@@ -11,8 +11,8 @@ links:
   - titel: Two Steps from the Blues bei Wikipedia (englisch)
     url: https://en.wikipedia.org/wiki/Two_Steps_from_the_Blues
 youtube: https://www.youtube.com/watch?v=aKq-6rhOyeA
-bild: /assets/img/symbol-two-steps-from-the-blues.jpg
-bildnachweis: Symbolbild
+bild: /assets/img/albumgrafik-two-steps-from-the-blues.jpg
+bildnachweis: Redaktionelle Albumgrafik
 kopfbild: /assets/img/wegweisende-alben-kopf.jpg
 kurztext: >-
   Kein Umbruch, aber ein Schritt nach vorn: Mit Bobby „Blue“ Blands „Two Steps
