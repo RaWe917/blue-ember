@@ -4,7 +4,7 @@ datum: 2027-01-29
 stadt: Luxemburg
 bundesland: Ausland
 uhrzeit: ""
-ort: "Sang a Klang, Luxemburg"
+ort: "Sang a Klang, Luxemburg (Luxemburg)"
 text: ""
 link: ""
 ---
