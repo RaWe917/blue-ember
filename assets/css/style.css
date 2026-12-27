@@ -309,8 +309,6 @@ a.tk-item:hover{text-decoration:underline}
 :root{--eig-bg:#e4e8dd;--eig-linie:#6f8460;--eig-text:#4d6240}
 .yt:not(:has(iframe)){aspect-ratio:auto;min-height:min(405px,56.25vw)}
 /* Hörtipp-Artikelseite im gleichen Hellblau wie die Karte */
-main:has(.hoertipp-seite){background:#e3ebf3}
-.hoertipp-seite .rubrik .rk{color:#2f5f93;font-weight:600}
 /* Hörtipp: flache Kopfleiste aus dem Stimmungsbild, Cover liegt unten links darauf */
 .hoer-kopf{margin:0 auto 28px}
 .hoer-bilder{position:relative}
@@ -770,3 +768,39 @@ nav a[aria-current]{color:var(--akzent);box-shadow:inset 0 -3px 0 var(--akzent)}
 .bandseite .krumen a{display:inline;padding:0;border:0}
 .bandseite .ws-text p.band-lead{font:400 22px/1.5 var(--serif);color:var(--ink)}
 .bandseite .ws-text .band-fuss a{font:600 15px/1.4 "Fira Sans",sans-serif;color:var(--akzent,#a8561f);text-decoration:none}
+
+/* Bandvorstellung: Trennlinien über die ganze Breite, Text in Lesespalte */
+.bandseite .al-text{max-width:1000px}
+.bandseite .al-text>p:not(.band-lead):not(.band-fuss){max-width:860px}
+/* Übrige Beiträge im neuen Design */
+.ws-kuenstler{font:400 24px/1.2 var(--serif);color:var(--ink);margin:0 0 6px}
+.ws-text h2:not(.al-h){font:500 28px/1.2 var(--serif);color:var(--ink);margin:38px 0 10px}
+.ws-text h3{font:500 23px/1.25 var(--serif);margin:28px 0 8px}
+.ws-text .kuenstler{display:grid;grid-template-columns:240px minmax(0,1fr);gap:26px;align-items:start;margin:22px 0 32px}
+.ws-text .kuenstler figure{margin:0}
+.ws-text .kuenstler img{width:100%;height:auto;display:block}
+.ws-text .kuenstler figcaption{font-size:12px;color:var(--muted);margin-top:6px;line-height:1.4}
+.ws-text .kuenstler-text p{font:400 18px/1.6 var(--serif);color:var(--text)}
+.ws-text .kuenstler-text p:first-child{margin-top:0}
+@media (max-width:640px){.ws-text .kuenstler{grid-template-columns:1fr;gap:12px}.ws-text .kuenstler figure{max-width:320px}}
+/* Hörtipp */
+.hoer-stimmung{border-radius:0}
+.hoertipp-seite .dachzeile{font:400 24px/1.2 var(--serif)}
+.hoertipp-seite h1{font:500 clamp(36px,4.4vw,60px)/1.05 var(--serif);letter-spacing:-.015em;margin:0 0 12px}
+.hoertipp-seite h2{font:500 28px/1.2 var(--serif)}
+.hoertipp-seite .text>p:not([class]){font:400 19px/1.65 var(--serif);color:var(--text)}
+.hoertipp-seite .text a{color:var(--akzent)}
+@media (max-width:640px){.hoertipp-seite .text>p:not([class]){font-size:18px}}
+/* Archiv, Partner, Impressum, Datenschutz */
+.archiv h2{font:500 28px/1.2 var(--serif);margin:36px 0 10px}
+.archiv li a{text-decoration:none}
+.archiv li a:hover{text-decoration:underline}
+.archiv .rubrik-klein{color:var(--akzent)}
+.partner h3{font:500 23px/1.25 var(--serif)}
+.partner a{color:var(--akzent)}
+.rechtliches h1{font:500 clamp(44px,6vw,84px)/1 var(--serif);letter-spacing:-.02em;margin:10px 0 26px}
+.rechtliches h2{font:500 28px/1.2 var(--serif)}
+.rechtliches h3{font:500 22px/1.25 var(--serif)}
+.yt .yt-info,.al-text .yt a,.hoertipp-seite .text .yt a{color:#fff}
+nav.krumen{position:static;border:0;padding:0;background:none}
+@media (max-width:640px){.bandseite nav.krumen{margin-left:0;margin-right:0}.rechtliches h1{font-size:38px;overflow-wrap:break-word}}

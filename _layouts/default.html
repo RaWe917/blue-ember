@@ -43,6 +43,7 @@
     <nav id="menu" aria-label="Hauptmenü">
       <ul>
         {%- assign u = page.url -%}
+        {%- if page.collection == "artikel" -%}{%- case page.rubrik -%}{%- when "Album", "Neuerscheinung" -%}{%- assign u = "/alben/" -%}{%- when "Wissenswertes" -%}{%- assign u = "/wissenswertes/" -%}{%- when "Region OWL" -%}{%- assign u = "/region-owl/" -%}{%- when "Anderes" -%}{%- assign u = "/anderes/" -%}{%- endcase -%}{%- endif -%}
         <li><a href="{{ '/alben/' | relative_url }}"{% if u contains '/alben/' or u contains '/neuerscheinungen/' or u contains '/wegweisende-alben/' %} aria-current="page"{% endif %}>Alben</a></li>
         <li><a href="{{ '/wissenswertes/' | relative_url }}"{% if u contains '/wissenswertes/' %} aria-current="page"{% endif %}>Wissenswertes</a></li>
         <li><a href="{{ '/termine/' | relative_url }}"{% if u contains '/termine/' %} aria-current="page"{% endif %}>Termine</a></li>

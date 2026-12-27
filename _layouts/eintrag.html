@@ -6,7 +6,7 @@ layout: default
 {%- assign seitlich = album -%}{%- if page.angeheftet == true or page.bild_seitlich == true -%}{%- assign seitlich = true -%}{%- endif -%}
 {%- comment -%} Hörtipp: Stimmungsbild groß oben über dem Beitrag, Cover (falls freigegeben) links neben dem Text {%- endcomment -%}
 {%- assign hoertipp = false -%}{%- if page.rubrik == "Hörtipp" -%}{%- assign hoertipp = true -%}{%- assign seitlich = false -%}{%- endif -%}
-{%- if album and hoertipp == false -%}
+{%- if album and hoertipp == false and page.rubrik != "Anderes" -%}
 {%- comment -%} Albumseite (neues Design 2027): Kopf mit Cover, Text in Lesespalte, Plattenschrank, Anspieltipp-Kasten, weitere Rezension {%- endcomment -%}
 {%- case page.plattenschrank -%}{%- when "Ja, unter Umständen" -%}{%- assign ps = "ja-unter-umstaenden" -%}{%- when "Es kann sich lohnen" -%}{%- assign ps = "kann-sich-lohnen" -%}{%- when "Ein Tipp für Neugierige" -%}{%- assign ps = "tipp-fuer-neugierige" -%}{%- when "Interessant, aber kein Muss" -%}{%- assign ps = "interessant-kein-muss" -%}{%- when "Wir nehmen es leider nicht auf" -%}{%- assign ps = "nehmen-wir-nicht-auf" -%}{%- else -%}{%- assign ps = "ja-definitiv" -%}{%- endcase -%}
 {%- assign marke = "" -%}{%- assign titel_box = "" -%}
@@ -92,12 +92,20 @@ layout: default
     <p class="band-fuss"><a href="{{ '/region-owl/#wir-sind' | relative_url }}">Zurück zu den Bandvorstellungen</a><a href="{{ '/termine/?region=owl' | relative_url }}">OWL-Konzertkalender</a></p>
   </article>
 </div>
-{%- elsif page.rubrik == "Wissenswertes" -%}
-{%- comment -%} Wissenswertes (neues Design 2027): Titel links, Bild rechts, Unterzeile, Lesespalte {%- endcomment -%}
+{%- elsif hoertipp == false -%}
+{%- comment -%} Alle übrigen Beiträge (neues Design 2027): Titel links, Bild rechts, Unterzeile, Lesespalte {%- endcomment -%}
+{%- case page.rubrik -%}
+{%- when "Wissenswertes" -%}{%- assign rname = "Wissenswertes" -%}{%- assign rlink = "/wissenswertes/" -%}
+{%- when "Region OWL" -%}{%- assign rname = "Blues vor Ort" -%}{%- assign rlink = "/region-owl/" -%}
+{%- when "Anderes" -%}{%- assign rname = site.data.seiten.anderes.titel -%}{%- assign rlink = "/anderes/" -%}
+{%- when "Neuerscheinung" -%}{%- assign rname = "Alben" -%}{%- assign rlink = "/alben/" -%}
+{%- else -%}{%- assign rname = site.data.seiten.aktuelles.titel -%}{%- assign rlink = "/aktuelles/" -%}
+{%- endcase -%}
 <div class="wrap page wissensseite">
   <header class="ws-kopf{% if page.bild and page.bild != "" and page.artikelbild_aus != true %} mit-bild{% endif %}">
     <div>
-      <p class="rubrik">Wissenswertes <time class="dt" datetime="{{ page.date | date: '%Y-%m-%d' }}">{{ page.date | date: "%d.%m.%Y" }}</time></p>
+      <p class="rubrik">{% if page.rubrik == "In eigener Sache" or page.rubrik == "Neuerscheinung" %}{{ page.rubrik }}{% else %}{{ rname }}{% endif %} <time class="dt" datetime="{{ page.date | date: '%Y-%m-%d' }}">{{ page.date | date: "%d.%m.%Y" }}</time></p>
+      {% if album %}<p class="ws-kuenstler">{{ page.kuenstler }}</p>{% endif %}
       <h1>{{ page.title }}</h1>
       {% if page.artikel_titel and page.artikel_titel != "" %}<p class="ws-unter">{{ page.artikel_titel }}</p>{% endif %}
     </div>
@@ -122,7 +130,7 @@ layout: default
       {% for l in page.links %}<li><a href="{{ l.url }}" rel="noopener">{{ l.titel | default: l.url }}</a></li>{% endfor %}
     </ul>
     {% endif %}
-    <p class="al-zurueck"><a href="{{ '/wissenswertes/' | relative_url }}">Zurück zu Wissenswertes</a></p>
+    <p class="al-zurueck"><a href="{{ rlink | relative_url }}">{% if rlink == "/aktuelles/" %}Zurück zu den neuesten Beiträgen{% else %}Zurück zu {{ rname }}{% endif %}</a></p>
   </article>
 </div>
 {%- else -%}
@@ -200,11 +208,7 @@ layout: default
       </ul>
       {% endif %}
 
-      {% if page.rubrik == "Anderes" %}
-        <a class="back" href="{{ '/anderes/' | relative_url }}">← Mehr entdecken</a>
-      {% else %}
-        <a class="back" href="{{ '/aktuelles/' | relative_url }}">← Alle Artikel</a>
-      {% endif %}
+      <p class="al-zurueck"><a href="{{ '/aktuelles/' | relative_url }}">Zurück zu den neuesten Beiträgen</a></p>
     </div>
   </article>
 </div>
