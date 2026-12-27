@@ -4,8 +4,8 @@ layout: default
 {%- assign album = false -%}{%- if page.collection == "artikel" and page.kuenstler and page.kuenstler != "" -%}{%- assign album = true -%}{%- endif -%}
 {%- comment -%} Angeheftete Übersichten: Bild klein links, Liste rechts (wie bei Alben) {%- endcomment -%}
 {%- assign seitlich = album -%}{%- if page.angeheftet == true or page.bild_seitlich == true -%}{%- assign seitlich = true -%}{%- endif -%}
-{%- comment -%} Hörtipp: Stimmungsbild groß oben über dem Beitrag, Cover (falls freigegeben) links neben dem Text {%- endcomment -%}
-{%- assign hoertipp = false -%}{%- if page.rubrik == "Hörtipp" -%}{%- assign hoertipp = true -%}{%- assign seitlich = false -%}{%- endif -%}
+{%- comment -%} Hörtipp: Cover (falls freigegeben) links neben dem Titel, dann ohne Stimmungsbild (keine KI-Bilder, Baffi 27.12.2026); ohne Cover das Bild oben {%- endcomment -%}
+{%- assign hcover = false -%}{%- assign hoertipp = false -%}{%- if page.rubrik == "Hörtipp" -%}{%- if page.cover and page.cover != "" -%}{%- assign hcover = true -%}{%- endif -%}{%- assign hoertipp = true -%}{%- assign seitlich = false -%}{%- endif -%}
 {%- if album and hoertipp == false and page.rubrik != "Anderes" -%}
 {%- comment -%} Albumseite (neues Design 2027): Kopf mit Cover, Text in Lesespalte, Plattenschrank, Anspieltipp-Kasten, weitere Rezension {%- endcomment -%}
 {%- case page.plattenschrank -%}{%- when "Ja, unter Umständen" -%}{%- assign ps = "ja-unter-umstaenden" -%}{%- when "Es kann sich lohnen" -%}{%- assign ps = "kann-sich-lohnen" -%}{%- when "Ein Tipp für Neugierige" -%}{%- assign ps = "tipp-fuer-neugierige" -%}{%- when "Interessant, aber kein Muss" -%}{%- assign ps = "interessant-kein-muss" -%}{%- when "Wir nehmen es leider nicht auf" -%}{%- assign ps = "nehmen-wir-nicht-auf" -%}{%- else -%}{%- assign ps = "ja-definitiv" -%}{%- endcase -%}
@@ -149,7 +149,7 @@ layout: default
 </div>
 {%- else -%}
 <div class="wrap page{% if page.rubrik == "Hörtipp" %} hoertipp-seite{% endif %}">
-  {% if hoertipp and page.bild and page.bild != "" %}{%- assign mitcover = false -%}{%- if page.cover and page.cover != "" -%}{%- assign mitcover = true -%}{%- endif -%}
+  {% if hoertipp and hcover == false and page.bild and page.bild != "" %}
   <div class="hoer-kopf">
     <div class="hoer-bilder">
       <img class="hoer-stimmung{% if page.kopfbild and page.kopfbild != "" %} ganz{% endif %}" src="{% if page.kopfbild and page.kopfbild != "" %}{{ page.kopfbild | relative_url }}{% else %}{{ page.bild | relative_url }}{% endif %}" alt="">
@@ -160,6 +160,7 @@ layout: default
   <article class="entry{% unless seitlich %} wide{% endunless %}">
     {% if hoertipp %}{% if seitlich %}<figure class="bild cover-klein"><img src="{{ page.cover | relative_url }}" alt="Cover: {{ page.kuenstler | escape }} – {{ page.title | escape }}">{% if page.cover_nachweis and page.cover_nachweis != "" %}<figcaption>{{ page.cover_nachweis }}</figcaption>{% endif %}</figure>{% endif %}{% elsif seitlich and page.bild %}<figure class="bild"><img src="{{ page.bild | relative_url }}" alt="{% if album %}Cover: {{ page.kuenstler | escape }} – {{ page.title | escape }}{% endif %}">{% if page.bildnachweis and page.bildnachweis != "" %}<figcaption>{{ page.bildnachweis }}</figcaption>{% endif %}</figure>{% endif %}
     <div class="text">
+      {% if hcover %}<header class="al-kopf"><figure class="al-cover"><img src="{{ page.cover | relative_url }}" alt="Cover: {{ page.kuenstler | escape }} – {{ page.title | escape }}">{% if page.cover_nachweis and page.cover_nachweis != "" %}<figcaption>{{ page.cover_nachweis }}</figcaption>{% endif %}</figure><div>{% endif %}
       <p class="rubrik">{% if page.vo %}<span class="bald" data-vo="{{ page.vo | date: '%Y-%m-%d' }}" hidden>DEMNÄCHST</span> {% endif %}{% if page.rubrik == "Album" and page.vo %}<span class="neu neu-frisch" data-vo="{{ page.vo | date: '%Y-%m-%d' }}" hidden>NEU</span> {% endif %}{% if page.entdeckung == true %}<span class="entdeckt">ENTDECKUNG</span> {% endif %}{% if page.wegweisend == true %}<span class="entdeckt wegw">WEGWEISEND</span> {% endif %}{% if page.kurz == true %}<span class="entdeckt kurzv">KURZ VORGESTELLT</span> {% endif %}{% if page.rubrik %}<span class="rk">{% if page.rubrik == "Hörtipp" %}Hörtipp fürs Wochenende{% elsif page.bandvorstellung == true %}Bandvorstellung <span class="owl-hinweis">(OWL)</span>{% elsif page.rubrik == "Anderes" %}{{ site.data.seiten.anderes.titel }}{% else %}{{ page.rubrik }}{% endif %}</span> {% endif %}<time class="dt" datetime="{{ page.date | date: '%Y-%m-%d' }}">{{ page.date | date: "%d.%m.%Y" }}</time></p>
       {% if album %}
         <p class="dachzeile">{{ page.kuenstler }}</p>
@@ -170,21 +171,12 @@ layout: default
         {%- comment -%} Mit Video-Vorschau kein zusätzliches großes Bild, sonst steht es doppelt da {%- endcomment -%}
         {% if page.bild and page.bild != "" and seitlich == false and page.artikelbild_aus != true %}{% unless page.youtube_vorschau and page.youtube_vorschau != "" %}<figure class="bild" style="margin:16px 0"><img src="{{ page.bild | relative_url }}" alt="" style="{% if page.rubrik == "In eigener Sache" %}width:180px;max-width:50%{% else %}width:100%{% endif %};height:auto">{% if page.bildnachweis and page.bildnachweis != "" %}<figcaption>{{ page.bildnachweis }}</figcaption>{% endif %}</figure>{% endunless %}{% endif %}
       {% endif %}
+      {% if hcover %}</div></header>{% endif %}
 
       {% if page.artikel_titel and page.artikel_titel != "" %}<h2 class="textkopf">{{ page.artikel_titel }}</h2>{% endif %}
 
-      {%- if hoertipp and page.cover and page.cover != "" -%}
-      {%- comment -%} Cover nach der Einleitung, vor dem Anspieltipp (sonst am Ende des Textes) {%- endcomment -%}
-      {%- assign marke = '<p><strong>Anspieltipp' -%}
-      {%- if content contains marke -%}
-      {%- assign teile = content | split: marke -%}
-      {{ teile[0] }}
-      {% if hoertipp and page.cover and page.cover != "" %}<figure class="bild hoer-cover"><img src="{{ page.cover | relative_url }}" alt="Cover: {{ page.kuenstler | escape }} – {{ page.title | escape }}">{% if page.cover_nachweis and page.cover_nachweis != "" %}<figcaption>{{ page.cover_nachweis }}</figcaption>{% endif %}</figure>{% endif %}
-      {% for t in teile offset:1 %}{{ marke }}{{ t }}{% endfor %}
-      {%- else -%}
+      {%- if hcover -%}
       {{ content }}
-      {% if hoertipp and page.cover and page.cover != "" %}<figure class="bild hoer-cover"><img src="{{ page.cover | relative_url }}" alt="Cover: {{ page.kuenstler | escape }} – {{ page.title | escape }}">{% if page.cover_nachweis and page.cover_nachweis != "" %}<figcaption>{{ page.cover_nachweis }}</figcaption>{% endif %}</figure>{% endif %}
-      {%- endif -%}
       {%- elsif false -%}{%- comment -%} Plattenschrank-Schilder seit dem neuen Design ausgeblendet (Baffi 26.12.2026), CMS-Feld bleibt {%- endcomment -%}
       {%- comment -%} Plattenschrank-Schild als abschließende Bewertung: vor „Unser Anspieltipp“ (sonst am Ende des Textes) {%- endcomment -%}
       {% case page.plattenschrank %}{% when "Ja, unter Umständen" %}{% assign ps = "ja-unter-umstaenden" %}{% when "Es kann sich lohnen" %}{% assign ps = "kann-sich-lohnen" %}{% when "Ein Tipp für Neugierige" %}{% assign ps = "tipp-fuer-neugierige" %}{% when "Interessant, aber kein Muss" %}{% assign ps = "interessant-kein-muss" %}{% when "Wir nehmen es leider nicht auf" %}{% assign ps = "nehmen-wir-nicht-auf" %}{% else %}{% assign ps = "ja-definitiv" %}{% endcase %}

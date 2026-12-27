@@ -14,7 +14,6 @@ links:
     url: https://www.soundonsound.com/sound-advice/q-why-vinyl-not-best-medium
   - titel: Loudness War bei Wikipedia (englisch)
     url: https://en.wikipedia.org/wiki/Loudness_war
-bild: /assets/img/rueckkehr-der-schallplatte.jpg
 kurztext: >-
   Schallplatten verkaufen sich seit Jahren wieder besser, obwohl Streaming
   nahezu die gesamte Musikwelt für wenig Geld verfügbar macht. Wir schauen uns
