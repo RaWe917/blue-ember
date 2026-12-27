@@ -7,7 +7,7 @@ title: Über den Blues hinaus
   <div class="tkopf untereinander">{% include seitenkopf.html seite="anderes" %}</div>
   {%- comment -%} Der neueste Beitrag steht groß oben, die übrigen zu zweit darunter {%- endcomment -%}
   <ul class="zeilen wissen anderes-liste">
-    {% for e in liste %}{% include karte-artikel.html e=e %}{% endfor %}
+    {% for e in liste %}{% include karte-artikel.html e=e gross=forloop.first %}{% endfor %}
   </ul>
   {% if liste.size == 0 %}<p>Noch keine Artikel.</p>{% endif %}
 </div>

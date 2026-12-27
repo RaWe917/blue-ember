@@ -10,7 +10,7 @@ title: Bands
   <div class="tkopf">{% include seitenkopf.html seite="bands" %}</div>
   {%- comment -%} Die neueste Vorstellung steht groß oben, die übrigen zu zweit darunter {%- endcomment -%}
   <ul class="zeilen wissen anderes-liste">
-    {% for e in liste %}{% include karte-artikel.html e=e ganz=true %}{% endfor %}
+    {% for e in liste %}{% include karte-artikel.html e=e ganz=true gross=forloop.first %}{% endfor %}
   </ul>
   {% if liste.size == 0 %}<p>Noch keine Bandvorstellungen.</p>{% endif %}
 </div>

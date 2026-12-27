@@ -842,3 +842,5 @@ nav.krumen{position:static;border:0;padding:0;background:none}
 @media (max-width:640px){.tile strong{gap:6px}.tsym{width:19px;height:19px;flex-basis:19px;stroke-width:1.6}}
 @media (max-width:640px){.tile,.tile:first-child{padding-left:11px}.tile:first-child{padding-left:0}.tile strong{gap:5px;font-size:20px}.tsym{width:17px;height:17px;flex-basis:17px}}
 @media (max-width:374px){.tile strong{font-size:18px;gap:4px}.tsym{width:15px;height:15px;flex-basis:15px}.tile em{font-size:11.5px}}
+/* Vorschaubilder unter „Neueste Beiträge“ kleiner und ruhiger (Baffi 27.12.) */
+.recs .card:not(.tkarte)>a:first-child{display:block;width:150px;max-width:70%}

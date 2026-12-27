@@ -11,7 +11,7 @@ title: Startseite
   {%- if am -%}{%- assign am_album = false -%}{%- if am.kuenstler and am.kuenstler != "" -%}{%- assign am_album = true -%}{%- endif -%}
   {%- if am.kartenbild and am.kartenbild != "" -%}{%- assign am_bild = am.kartenbild -%}{%- else -%}{%- assign am_bild = am.bild -%}{%- endif -%}
   <article class="aufmacher">
-    <a class="am-bild" href="{{ am.url | relative_url }}"><img src="{{ am_bild | relative_url }}" alt="{% if am_album %}Cover: {{ am.kuenstler | escape }} – {{ am.title | escape }}{% endif %}">{% if am.bildnachweis contains "Symbolbild" %}<span class="am-hinweis">Symbolbild</span>{% endif %}</a>
+    <a class="am-bild" href="{{ am.url | relative_url }}"><img src="{% include kartenbild.html bild=am_bild gross=true %}" alt="{% if am_album %}Cover: {{ am.kuenstler | escape }} – {{ am.title | escape }}{% endif %}">{% if am.bildnachweis contains "Symbolbild" %}<span class="am-hinweis">Symbolbild</span>{% endif %}</a>
     <div class="am-text">
       <p class="am-kicker">{% if am.entdeckung == true %}Entdeckung{% elsif am.wegweisend == true %}Wegweisend{% elsif am.kurz == true %}Kurz vorgestellt{% elsif am.rubrik == "Anderes" %}{{ site.data.seiten.anderes.titel }}{% elsif am.rubrik == "Band" %}Bandvorstellung{% elsif am.rubrik == "Hörtipp" %}Hörtipp fürs Wochenende{% else %}{{ am.rubrik }}{% endif %} · {{ am.date | date: "%d.%m.%Y" }}</p>
       <h1><a href="{{ am.url | relative_url }}">{% if am.artikel_titel and am.artikel_titel != "" %}{{ am.artikel_titel }}{% elsif am_album %}{{ am.kuenstler }}{% else %}{{ am.title }}{% endif %}</a></h1>
