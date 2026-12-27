@@ -868,3 +868,5 @@ img[src*="neuerscheinungen-stempel"]{border:1px solid #d8cdbd}
 /* Drei Rubriken auf dem Handy: „Wissenswertes“ braucht mehr Breite, Schrift wächst mit dem Bildschirm */
 @media (max-width:640px){.tiles{grid-template-columns:1fr .92fr 1.24fr}.tile strong{font-size:clamp(14px,4.35vw,26px);gap:4px}}
 @media (max-width:345px){.tiles{grid-template-columns:1.06fr .86fr 1.14fr}.tsym{display:none}.tile strong{font-size:15px}.tile em{font-size:11px;padding-right:0}}
+/* „Über uns“ ist keine Rubrik, sondern feste Info: abgesetzt am rechten Ende des Menüs */
+@media (min-width:901px){nav .info{margin-left:auto;padding-right:clamp(8px,1.6vw,22px)}}
