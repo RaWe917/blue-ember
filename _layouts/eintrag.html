@@ -68,12 +68,13 @@ layout: default
     {% endif %}
   </article>
 </div>
-{%- elsif page.bandvorstellung == true or page.rubrik == "Region OWL" -%}
+{%- elsif page.rubrik == "Band" or page.bandvorstellung == true or page.rubrik == "Region OWL" -%}
 {%- comment -%} Blues vor Ort: Bandvorstellung und Aus der Region (neues Design 2027, Baffis Entwürfe 27.12.) {%- endcomment -%}
-{%- if page.bandvorstellung == true -%}{%- assign bname = "Wir sind …" -%}{%- assign banker = "/region-owl/#wir-sind" -%}{%- assign bzurueck = "Zurück zu den Bandvorstellungen" -%}
+{%- if page.rubrik == "Band" -%}{%- assign bname = "Bandvorstellung" -%}{%- assign banker = "/bands/" -%}{%- assign bzurueck = "Zurück zu Bands" -%}
+{%- elsif page.bandvorstellung == true -%}{%- assign bname = "Wir sind …" -%}{%- assign banker = "/region-owl/#wir-sind" -%}{%- assign bzurueck = "Zurück zu den Bandvorstellungen" -%}
 {%- else -%}{%- assign bname = "Aus der Region" -%}{%- assign banker = "/region-owl/#aus-der-region" -%}{%- assign bzurueck = "Zurück zu Aus der Region" -%}{%- endif -%}
 <div class="wrap page wissensseite bandseite">
-  <nav class="krumen" aria-label="Brotkrumen"><a href="{{ '/region-owl/' | relative_url }}">Blues vor Ort</a><span>/</span><a href="{{ banker | relative_url }}">{{ bname }}</a><span>/</span>{{ page.title }}</nav>
+  <nav class="krumen" aria-label="Brotkrumen">{% if page.rubrik == "Band" %}<a href="{{ '/bands/' | relative_url }}">{{ site.data.seiten.bands.titel }}</a>{% else %}<a href="{{ '/region-owl/' | relative_url }}">Blues vor Ort</a><span>/</span><a href="{{ banker | relative_url }}">{{ bname }}</a>{% endif %}<span>/</span>{{ page.title }}</nav>
   <header class="ws-kopf{% if page.bild and page.bild != "" and page.artikelbild_aus != true %} mit-bild{% endif %}">
     <div>
       <p class="rubrik">{{ bname }} <time class="dt" datetime="{{ page.date | date: '%Y-%m-%d' }}">{{ page.date | date: "%d.%m.%Y" }}</time></p>
@@ -103,7 +104,7 @@ layout: default
       {% for l in page.links %}<li><a href="{{ l.url }}" rel="noopener">{{ l.titel | default: l.url }}</a></li>{% endfor %}
     </ul>
     {% endif %}
-    <p class="band-fuss"><a href="{{ banker | relative_url }}">{{ bzurueck }}</a><a href="{{ '/termine/?region=owl' | relative_url }}">OWL-Konzertkalender</a></p>
+    <p class="band-fuss"><a href="{{ banker | relative_url }}">{{ bzurueck }}</a>{% if page.rubrik == "Band" %}<a href="{{ '/termine/' | relative_url }}">Konzertkalender</a>{% else %}<a href="{{ '/termine/?region=owl' | relative_url }}">OWL-Konzertkalender</a>{% endif %}</p>
   </article>
 </div>
 {%- elsif hoertipp == false -%}
