@@ -844,3 +844,14 @@ nav.krumen{position:static;border:0;padding:0;background:none}
 @media (max-width:374px){.tile strong{font-size:18px;gap:4px}.tsym{width:15px;height:15px;flex-basis:15px}.tile em{font-size:11.5px}}
 /* Vorschaubilder unter „Neueste Beiträge“ kleiner und ruhiger (Baffi 27.12.) */
 .recs .card:not(.tkarte)>a:first-child{display:block;width:150px;max-width:70%}
+/* Übersichtsseiten zu zweit: auslaufender Strich zwischen den Spalten wie auf der Startseite (Baffi 27.12.).
+   Jede Karte zeichnet ihn rechts in die Lücke; bei der rechten Spalte schneidet clip-path ihn ab. */
+@media (min-width:901px){
+.zeilen,.cards.zeilen{--luecke:clamp(36px,4.8vw,68px);column-gap:var(--luecke);clip-path:inset(0)}
+.zeilen .card{position:relative}
+.zeilen .card::after{content:"";position:absolute;right:calc(var(--luecke) / -2);top:22px;bottom:22px;width:1px;background:linear-gradient(transparent,#14243a40 22%,#14243a40 78%,transparent)}
+.zeilen .card.angeheftet::after,.zeilen.eins .card::after,.anderes-liste .card:first-child::after{content:none}
+.owl-spalten.zwei{gap:0 clamp(36px,4.8vw,68px);align-items:stretch}
+.owl-spalten.zwei>section{position:relative}
+.owl-spalten.zwei>section+section::before{content:"";position:absolute;left:calc(clamp(36px,4.8vw,68px) / -2);top:22px;bottom:22px;width:1px;background:linear-gradient(transparent,#14243a40 12%,#14243a40 88%,transparent)}
+}
