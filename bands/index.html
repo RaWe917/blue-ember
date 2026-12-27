@@ -8,6 +8,7 @@ title: Bands
 {%- assign liste = auswaerts | concat: owl | sort: "date" | reverse -%}
 <div class="wrap page bands-seite">
   <div class="tkopf">{% include seitenkopf.html seite="bands" %}</div>
+  {% include bands-reiter.html aktiv="bands" %}
   {%- comment -%} Die neueste Vorstellung steht groß oben, die übrigen zu zweit darunter {%- endcomment -%}
   <ul class="zeilen wissen anderes-liste">
     {% for e in liste %}{% include karte-artikel.html e=e ganz=true gross=forloop.first %}{% endfor %}

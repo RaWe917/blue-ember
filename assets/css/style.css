@@ -881,3 +881,12 @@ img[src*="neuerscheinungen-stempel"],img[src*="hoertipp-stempel"]{border:1px sol
 .hoertipp-seite .al-kopf h1{font-size:clamp(30px,3.6vw,46px)}
 .hoertipp-seite .al-kopf .rubrik{margin-top:0}
 @media (max-width:640px){.hoertipp-seite .al-kopf h1{font-size:28px}}
+/* Bands & Veranstalter: kommende Termine auf der Vorstellungsseite, Links in der Terminliste */
+.naechste ul{list-style:none;margin:0 0 30px;padding:0;border-top:1px solid var(--linie)}
+.naechste li{display:grid;grid-template-columns:130px minmax(0,1fr);gap:4px 20px;padding:14px 0;border-bottom:1px solid var(--linie);margin:0}
+.naechste time{font:600 16px/1.5 "Fira Sans",sans-serif;color:var(--akzent)}
+.naechste li span{font:400 16px/1.5 "Fira Sans",sans-serif;color:var(--muted)}
+.naechste li strong{display:block;font:500 21px/1.25 var(--serif);color:var(--ink)}
+.date a.vorst{color:inherit;text-decoration:underline;text-decoration-color:var(--akzent);text-decoration-thickness:1px;text-underline-offset:4px}
+.date a.vorst:hover{color:var(--akzent)}
+@media (max-width:640px){.naechste li{grid-template-columns:1fr}}

@@ -4,6 +4,9 @@ title: Termine
 ---
 {%- assign heute = site.time | date: "%Y-%m-%d" -%}
 {%- assign liste = site.termine | sort: "datum" -%}
+{%- comment -%} Wer sich vorgestellt hat, wird in der Liste verlinkt {%- endcomment -%}
+{%- assign vorst_haus = site.artikel | where: "rubrik", "Veranstalter" -%}
+{%- assign vorst_band = site.artikel | where_exp: "a", "a.rubrik == 'Band' or a.bandvorstellung == true" -%}
 <div class="wrap page termine-seite">
   <div class="tkopf">{% include seitenkopf.html seite="termine" %}</div>
   {%- assign anz = 0 -%}{%- for t in liste -%}{%- assign tg = t.bis | default: t.datum | date: "%Y-%m-%d" -%}{%- if tg >= heute -%}{%- assign anz = anz | plus: 1 -%}{%- endif -%}{%- endfor -%}
@@ -57,8 +60,8 @@ title: Termine
     <li class="date" data-tag="{{ tag }}" data-region="{% if t.ausland or land == "Ausland" %}ausland{% if t.ort contains "Österreich" %} oesterreich{% endif %}{% if t.ort contains "(Schweiz)" %} schweiz{% endif %}{% if t.ort contains "(Belgien)" %} belgien{% endif %}{% if t.ort contains "(Dänemark)" %} daenemark{% endif %}{% if t.ort contains "(Niederlande)" %} niederlande{% endif %}{% if t.ort contains "(Luxemburg)" %} luxemburg{% endif %}{% else %}de{% if istowl %} owl{% endif %}{% if land != "" %} {{ land | slugify }}{% endif %}{% endif %}" data-suche="{{ t.title | append: ' ' | append: t.stadt | append: ' ' | append: t.ort | append: ' ' | append: t.text | downcase | escape }}">
       <time datetime="{{ t.datum | date: "%Y-%m-%d" }}">{% if t.bis %}{% assign m1 = t.datum | date: "%Y-%m" %}{% assign m2 = t.bis | date: "%Y-%m" %}{% if m1 == m2 %}{{ t.datum | date: "%d." }}–{{ t.bis | date: "%d.%m.%Y" }}{% else %}{{ t.datum | date: "%d.%m." }}–{{ t.bis | date: "%d.%m.%Y" }}{% endif %}{% else %}{{ t.datum | date: "%d.%m.%Y" }}{% endif %}{% if t.stadt and t.stadt != "" %}<b class="stadt">{{ t.stadt }}</b>{% assign tl = "Deutschland" %}{% if t.ausland or land == "Ausland" %}{% assign tl = "" %}{% if t.ort contains "(" %}{% assign tl = t.ort | split: "(" | last | split: ")" | first %}{% endif %}{% endif %}{% if tl != "" %}<small class="land">{{ tl }}</small>{% endif %}{% if site.data.owl.staedte contains t.stadt %}<small class="owl">OWL</small>{% endif %}{% endif %}{% if t.uhrzeit and t.uhrzeit != "" %}<span>{{ t.uhrzeit }}</span>{% endif %}</time>
       <div>
-        <h3>{{ t.title }}</h3>
-        {% if t.ort and t.ort != "" %}{% assign orttext = t.ort %}{% if t.ausland or land == "Ausland" %}{% if t.ort contains "(" %}{% assign ol = t.ort | split: "(" | last %}{% assign suf = " (" | append: ol %}{% assign orttext = t.ort | remove: suf %}{% endif %}{% endif %}<p>{{ orttext }}</p>{% endif %}
+        {% assign bl = "" %}{% for v in vorst_band %}{% if t.title contains v.title %}{% assign bl = v.url %}{% endif %}{% endfor %}<h3>{% if bl != "" %}<a class="vorst" href="{{ bl | relative_url }}">{{ t.title }}</a>{% else %}{{ t.title }}{% endif %}</h3>
+        {% if t.ort and t.ort != "" %}{% assign orttext = t.ort %}{% if t.ausland or land == "Ausland" %}{% if t.ort contains "(" %}{% assign ol = t.ort | split: "(" | last %}{% assign suf = " (" | append: ol %}{% assign orttext = t.ort | remove: suf %}{% endif %}{% endif %}{% assign hl = "" %}{% for v in vorst_haus %}{% if v.spielort and v.spielort != "" and t.ort contains v.spielort %}{% assign hl = v.url %}{% endif %}{% endfor %}<p>{% if hl != "" %}<a class="vorst" href="{{ hl | relative_url }}">{{ orttext }}</a>{% else %}{{ orttext }}{% endif %}</p>{% endif %}
         {% if t.text and t.text != "" %}<p>{{ t.text }}</p>{% endif %}
         {% if t.link and t.link != "" %}<a class="more" href="{{ t.link }}" rel="noopener">{% if t.linktext and t.linktext != "" %}{{ t.linktext }}{% else %}Mehr Infos{% endif %} {% include pfeil.html %}</a>{% endif %}
       </div>

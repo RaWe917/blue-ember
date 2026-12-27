@@ -1,0 +1,4 @@
+<div class="reiter" role="navigation" aria-label="Bands und Veranstalter">
+  <a href="{{ '/bands/' | relative_url }}"{% if include.aktiv == "bands" %} aria-current="page"{% endif %}>Bands</a>
+  <a href="{{ '/veranstalter/' | relative_url }}"{% if include.aktiv == "veranstalter" %} aria-current="page"{% endif %}>Veranstalter</a>
+</div>

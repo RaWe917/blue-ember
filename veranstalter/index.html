@@ -1,0 +1,14 @@
+---
+layout: default
+title: Veranstalter
+---
+{%- comment -%} Rubrik „Veranstalter“: Clubs, Vereine und Festivals stellen sich vor, nach Stadt sortiert {%- endcomment -%}
+{%- assign liste = site.artikel | where: "rubrik", "Veranstalter" | sort: "stadt" -%}
+<div class="wrap page bands-seite">
+  <div class="tkopf">{% include seitenkopf.html seite="bands" %}</div>
+  {% include bands-reiter.html aktiv="veranstalter" %}
+  <ul class="zeilen wissen">
+    {% for e in liste %}{% include karte-artikel.html e=e ganz=true %}{% endfor %}
+  </ul>
+  {% if liste.size == 0 %}<p>Noch keine Veranstalter.</p>{% endif %}
+</div>
