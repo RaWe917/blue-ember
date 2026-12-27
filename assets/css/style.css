@@ -890,3 +890,4 @@ img[src*="neuerscheinungen-stempel"],img[src*="hoertipp-stempel"]{border:1px sol
 .date a.vorst{color:inherit;text-decoration:underline;text-decoration-color:var(--akzent);text-decoration-thickness:1px;text-underline-offset:4px}
 .date a.vorst:hover{color:var(--akzent)}
 @media (max-width:640px){.naechste li{grid-template-columns:1fr}}
+.bands-seite .tkopf h1{font-size:clamp(33px,4.4vw,56px)}

@@ -19,6 +19,15 @@ title: Region OWL
       {% if bands.size > 0 %}{% include artikelliste.html rubrik="Region OWL" band="nur" anzahl=je_spalte klasse="zeilen wissen eins" %}{% endif %}
     </section>
   </div>
+  {%- comment -%} Veranstalter aus OWL (über die Stadt erkannt), unsichtbar, solange es keine gibt {%- endcomment -%}
+  {%- assign haeuser = site.artikel | where: "rubrik", "Veranstalter" | sort: "stadt" -%}
+  {%- capture owl_haeuser -%}{% for e in haeuser %}{% if site.data.owl.staedte contains e.stadt %}{% include karte-artikel.html e=e ganz=true %}{% endif %}{% endfor %}{%- endcapture -%}
+  {% if owl_haeuser contains "<li" %}
+  <section class="partner-owl" id="veranstalter">
+    <div class="head"><h2>Veranstalter in OWL</h2><a href="{{ '/veranstalter/' | relative_url }}">Alle Veranstalter</a></div>
+    <ul class="zeilen wissen">{{ owl_haeuser }}</ul>
+  </section>
+  {% endif %}
   {%- assign owl = site.data.partner.partner | where: "owl", true -%}
   {% if owl.size > 0 %}
   <section class="partner-owl">
