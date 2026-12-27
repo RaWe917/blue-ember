@@ -90,7 +90,7 @@ def original_pruefen(pfad, name):
 
 def ist_grafik(name):
     # Eigene Grafiken (Albumgrafik, Stempel): verlustfrei, sonst wird die feine orange Linie blass
-    return name.startswith(("albumgrafik-", "neuerscheinungen-stempel"))
+    return name.startswith(("albumgrafik-", "neuerscheinungen-stempel", "hoertipp-stempel"))
 
 
 def webp_bytes(im, verlustfrei=False):
