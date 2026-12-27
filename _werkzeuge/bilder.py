@@ -88,10 +88,18 @@ def original_pruefen(pfad, name):
     return 0
 
 
-def webp_bytes(im):
+def ist_grafik(name):
+    # Eigene Grafiken (Albumgrafik, Stempel): verlustfrei, sonst wird die feine orange Linie blass
+    return name.startswith(("albumgrafik-", "neuerscheinungen-stempel"))
+
+
+def webp_bytes(im, verlustfrei=False):
     b = io.BytesIO()
     im = im.convert("RGBA" if im.mode in ("RGBA", "LA", "P") else "RGB")
-    im.save(b, "WEBP", quality=WEBP_QUALITAET, method=6)
+    if verlustfrei:
+        im.save(b, "WEBP", lossless=True, method=6)
+    else:
+        im.save(b, "WEBP", quality=WEBP_QUALITAET, method=6)
     return b.getvalue()
 
 
@@ -100,7 +108,7 @@ def karte_anlegen(pfad, name, ordner, breite):
     if os.path.exists(ziel) and os.path.getmtime(ziel) >= os.path.getmtime(pfad):
         return
     im = ImageOps.exif_transpose(Image.open(pfad))
-    daten = webp_bytes(verkleinert(im, max_breite=breite))
+    daten = webp_bytes(verkleinert(im, max_breite=breite), ist_grafik(name))
     if len(daten) > os.path.getsize(pfad) * 0.85:
         return  # Original ist schon klein genug
     with open(ziel, "wb") as f:

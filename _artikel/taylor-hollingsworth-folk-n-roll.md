@@ -13,7 +13,7 @@ links:
   - titel: „Folk N’ Roll“ bei Bandcamp
     url: https://taylorhollingsworth.bandcamp.com/album/folk-n-roll
 youtube: https://www.youtube.com/watch?v=pQNbbgxw2c8
-bild: /assets/img/albumgrafik-folk-n-roll.jpg
+bild: /assets/img/albumgrafik-folk-n-roll.png
 bildnachweis: Blue Ember Symbolbild
 kurztext: ""
 date: 2026-12-26
