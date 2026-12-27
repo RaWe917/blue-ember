@@ -834,3 +834,5 @@ nav.krumen{position:static;border:0;padding:0;background:none}
 .tile strong{font:500 28px/1.1 var(--serif);letter-spacing:-.01em}
 .tile em{font-size:15px;margin-top:7px}
 @media (max-width:640px){.tiles{padding:24px 0}.tile,.tile:first-child{padding:2px 0 2px 13px}.tile:first-child{padding-left:0}.tile strong{font-size:21px}.tile em{font-size:12.5px;line-height:1.35;margin-top:5px;padding-right:6px}}
+/* Menü: gleicher auslaufender Strich wie bei den Rubriken */
+@media (min-width:901px){nav .extra{position:relative;border-left:0}nav .extra::before{content:"";position:absolute;left:0;top:5px;bottom:5px;width:1px;background:linear-gradient(transparent,#14243a40 30%,#14243a40 70%,transparent)}}
