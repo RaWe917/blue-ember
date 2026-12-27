@@ -24,7 +24,7 @@ title: Startseite
 
   <div class="tiles">
     {% for k in s.kacheln %}
-    <a class="tile" href="{% include link.html url=k.link %}"><span><strong>{{ k.titel }}{% include rubrik-symbol.html nr=forloop.index %}</strong>{% if k.link == "/termine/" %}{% include termin-anzahl.html ersatz=k.untertitel %}{% else %}<em>{{ k.untertitel }}</em>{% endif %}</span></a>
+    <a class="tile" href="{% include link.html url=k.link %}"><span><strong>{{ k.titel }}{% include rubrik-symbol.html nr=forloop.index %}</strong>{% if k.link == "/termine/" %}{% include termin-anzahl.html text=k.untertitel %}{% else %}<em>{{ k.untertitel }}</em>{% endif %}</span></a>
     {% endfor %}
   </div>
 

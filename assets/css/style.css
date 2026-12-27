@@ -870,3 +870,6 @@ img[src*="neuerscheinungen-stempel"]{border:1px solid #d8cdbd}
 @media (max-width:345px){.tiles{grid-template-columns:1.06fr .86fr 1.14fr}.tsym{display:none}.tile strong{font-size:15px}.tile em{font-size:11px;padding-right:0}}
 /* „Über uns“ ist keine Rubrik, sondern feste Info: abgesetzt am rechten Ende des Menüs */
 @media (min-width:901px){nav .info{margin-left:auto;padding-right:clamp(8px,1.6vw,22px)}}
+/* Anzahl der Termine hinter „Konzerte & Festivals“: nur, wo sie in eine Zeile passt */
+.t-zahl{white-space:nowrap}
+@media (max-width:1100px){.t-zahl{display:none}}
