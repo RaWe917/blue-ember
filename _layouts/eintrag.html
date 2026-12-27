@@ -21,7 +21,7 @@ layout: default
 <div class="wrap page albumseite">
   <p class="brot"><a href="{{ '/alben/' | relative_url }}">Alben</a> / {% if ww %}<a href="{{ '/wegweisende-alben/' | relative_url }}">Wegweisende Alben</a>{% elsif page.kurz == true %}Kurz vorgestellt{% else %}Albumrezension{% endif %}</p>
   <header class="al-kopf{% if ww %} ww{% endif %}">
-    {% if cov and cov != "" %}<figure class="al-cover"><img src="{{ cov | relative_url }}" alt="{% if page.bildnachweis contains "Albumgrafik" %}Albumgrafik{% else %}Cover{% endif %}: {{ page.kuenstler | escape }} – {{ page.title | escape }}">{% if page.bildnachweis and page.bildnachweis != "" %}<figcaption>{{ page.bildnachweis }}</figcaption>{% endif %}</figure>{% endif %}
+    {% if cov and cov != "" %}<figure class="al-cover"><img src="{{ cov | relative_url }}" alt="{% if page.bildnachweis contains "Blue Ember Symbolbild" %}Symbolbild{% else %}Cover{% endif %}: {{ page.kuenstler | escape }} – {{ page.title | escape }}">{% if page.bildnachweis and page.bildnachweis != "" %}<figcaption>{{ page.bildnachweis }}</figcaption>{% endif %}</figure>{% endif %}
     <div>
       <p class="rubrik">{% if page.vo %}<span class="bald" data-vo="{{ page.vo | date: '%Y-%m-%d' }}" hidden>DEMNÄCHST · </span>{% endif %}{% if page.vo %}<span class="neu neu-frisch" data-vo="{{ page.vo | date: '%Y-%m-%d' }}" hidden>NEU · </span>{% endif %}{% if page.entdeckung == true %}Entdeckung · {% elsif ww %}Wegweisende Alben{% elsif page.kurz == true %}Kurz vorgestellt · {% endif %}{% unless ww %}Album{% endunless %} <time class="dt" datetime="{{ page.date | date: '%Y-%m-%d' }}">{{ page.date | date: "%d.%m.%Y" }}</time></p>
       <p class="al-kuenstler">{{ page.kuenstler }}</p>

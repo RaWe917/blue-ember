@@ -855,3 +855,6 @@ nav.krumen{position:static;border:0;padding:0;background:none}
 .owl-spalten.zwei>section{position:relative}
 .owl-spalten.zwei>section+section::before{content:"";position:absolute;left:calc(clamp(36px,4.8vw,68px) / -2);top:22px;bottom:22px;width:1px;background:linear-gradient(transparent,#14243a40 12%,#14243a40 88%,transparent)}
 }
+/* Aufmacher ohne Cover: Unterschrift unter der Albumgrafik */
+.am-unterschrift{display:block;margin-top:8px;font:400 12.5px/1.2 "Fira Sans",sans-serif;color:var(--muted)}
+.am-bild{text-decoration:none}

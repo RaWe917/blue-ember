@@ -12,7 +12,7 @@ links:
     url: https://en.wikipedia.org/wiki/Two_Steps_from_the_Blues
 youtube: https://www.youtube.com/watch?v=aKq-6rhOyeA
 bild: /assets/img/albumgrafik-two-steps-from-the-blues.jpg
-bildnachweis: Redaktionelle Albumgrafik
+bildnachweis: Blue Ember Symbolbild
 kopfbild: /assets/img/wegweisende-alben-kopf.jpg
 kurztext: >-
   Kein Umbruch, aber ein Schritt nach vorn: Mit Bobby „Blue“ Blands „Two Steps
