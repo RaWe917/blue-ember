@@ -5,7 +5,7 @@
 {%- else -%}{%- assign nt_wort = "" -%}{%- endif -%}
 {%- if nt_wort != "" -%}
 {%- capture nt_liste -%}{%- assign nt_ts = site.termine | sort: "datum" -%}{%- for t in nt_ts -%}{%- if t[nt_feld] contains nt_wort -%}{%- assign nt_tag = t.bis | default: t.datum | date: "%Y-%m-%d" -%}{%- if nt_tag >= nt_heute -%}
-<li><time datetime="{{ t.datum | date: "%Y-%m-%d" }}">{{ t.datum | date: "%d.%m.%Y" }}</time><span><strong>{{ t.title }}</strong>{% if nt_feld == "title" %}{{ t.ort }}{% elsif t.text and t.text != "" %}{{ t.text }}{% endif %}</span></li>
+<li><time datetime="{{ t.datum | date: "%Y-%m-%d" }}">{{ t.datum | date: "%d.%m.%Y" }}</time><span><strong>{% if nt_feld == "title" %}{{ t.ort }}{% else %}{{ t.title }}{% endif %}</strong>{% if t.text and t.text != "" %}{{ t.text }}{% endif %}</span></li>
 {%- endif -%}{%- endif -%}{%- endfor -%}{%- endcapture -%}
 {%- if nt_liste contains "<li>" -%}
 <section class="naechste">
