@@ -865,3 +865,6 @@ img[src*="neuerscheinungen-stempel"]{border:1px solid #d8cdbd}
 .zeilen .card.angeheftet img[src*="neuerscheinungen-stempel"]{border:0}
 /* Monatsübersicht: Stempel links neben der Überschrift */
 @media (min-width:641px){.ws-kopf.mit-bild.bild-links{grid-template-columns:clamp(200px,32%,300px) minmax(0,1fr)}.ws-kopf.bild-links .ws-bild{order:-1}}
+/* Drei Rubriken auf dem Handy: „Wissenswertes“ braucht mehr Breite, Schrift wächst mit dem Bildschirm */
+@media (max-width:640px){.tiles{grid-template-columns:1fr .92fr 1.24fr}.tile strong{font-size:clamp(14px,4.35vw,26px);gap:4px}}
+@media (max-width:345px){.tiles{grid-template-columns:1.06fr .86fr 1.14fr}.tsym{display:none}.tile strong{font-size:15px}.tile em{font-size:11px;padding-right:0}}
