@@ -858,3 +858,5 @@ nav.krumen{position:static;border:0;padding:0;background:none}
 /* Aufmacher ohne Cover: Unterschrift unter der Albumgrafik */
 .am-unterschrift{display:block;margin-top:8px;font:400 12.5px/1.2 "Fira Sans",sans-serif;color:var(--muted)}
 .am-bild{text-decoration:none}
+/* Monatsübersicht auf den Albenseiten: Kasten im hellen Ton der Albumgrafik */
+.zeilen .card.angeheftet{background:#fffdf9;border:1px solid #d8cdbd;border-left:4px solid var(--ember)}
