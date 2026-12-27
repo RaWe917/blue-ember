@@ -27,6 +27,10 @@ Sehr gern nehmen wir auch Termine aus ganz Deutschland und den Nachbarländern a
 
 Schickt uns dafür am besten Ort, Datum und Uhrzeit der Veranstaltung und, wenn vorhanden, einen Link. Ihr erreicht uns per E-Mail unter [info@blue-ember.de](mailto:info@blue-ember.de) oder über den Link „Kontakt“ unten auf der Seite. Wir freuen uns über jede Nachricht. Bitte habt aber Verständnis dafür, dass die Aufnahme in die Terminliste eine redaktionelle Entscheidung bleibt.
 
+## Bands
+
+Hier stellen sich Bluesbands selbst vor, bekannte und weniger bekannte. Wenn ihr dabei sein möchtet, schreibt uns.
+
 ## Über den Blues hinaus
 
 In dieser offenen Rubrik ist Platz für Gedanken, Geschichten und Entdeckungen aus der Welt der Musik.
