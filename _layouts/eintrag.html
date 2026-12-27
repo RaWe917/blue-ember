@@ -68,6 +68,30 @@ layout: default
     {% endif %}
   </article>
 </div>
+{%- elsif page.bandvorstellung == true -%}
+{%- comment -%} Bandvorstellung (neues Design 2027, Baffis Entwurf 27.12.) {%- endcomment -%}
+<div class="wrap page wissensseite bandseite">
+  <nav class="krumen" aria-label="Brotkrumen"><a href="{{ '/region-owl/' | relative_url }}">Blues vor Ort</a><span>/</span><a href="{{ '/region-owl/#wir-sind' | relative_url }}">Wir sind …</a><span>/</span>{{ page.title }}</nav>
+  <header class="ws-kopf{% if page.bild and page.bild != "" and page.artikelbild_aus != true %} mit-bild{% endif %}">
+    <div>
+      <p class="rubrik">Wir sind … <time class="dt" datetime="{{ page.date | date: '%Y-%m-%d' }}">{{ page.date | date: "%d.%m.%Y" }}</time></p>
+      <h1>{{ page.title }}</h1>
+      {% if page.artikel_titel and page.artikel_titel != "" %}<p class="ws-unter">{{ page.artikel_titel }}</p>{% endif %}
+    </div>
+    {% if page.bild and page.bild != "" and page.artikelbild_aus != true %}<figure class="ws-bild"><img src="{{ page.bild | relative_url }}" alt="">{% if page.bildnachweis and page.bildnachweis != "" %}<figcaption>{{ page.bildnachweis }}</figcaption>{% endif %}</figure>{% endif %}
+  </header>
+  <article class="al-text ws-text">
+    {% if page.kurztext and page.kurztext != "" %}<p class="band-lead">{{ page.kurztext }}</p>{% endif %}
+    {{ content }}
+    {% if page.links and page.links.size > 0 %}
+    <h2 class="al-h">Weiterlesen</h2>
+    <ul class="links">
+      {% for l in page.links %}<li><a href="{{ l.url }}" rel="noopener">{{ l.titel | default: l.url }}</a></li>{% endfor %}
+    </ul>
+    {% endif %}
+    <p class="band-fuss"><a href="{{ '/region-owl/#wir-sind' | relative_url }}">Zurück zu den Bandvorstellungen</a><a href="{{ '/termine/?region=owl' | relative_url }}">OWL-Konzertkalender</a></p>
+  </article>
+</div>
 {%- elsif page.rubrik == "Wissenswertes" -%}
 {%- comment -%} Wissenswertes (neues Design 2027): Titel links, Bild rechts, Unterzeile, Lesespalte {%- endcomment -%}
 <div class="wrap page wissensseite">
