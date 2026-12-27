@@ -863,3 +863,5 @@ nav.krumen{position:static;border:0;padding:0;background:none}
 /* Stempel „New Releases“: helle Kachel mit feinem Rand wie die Albumgrafik, im hellen Kasten der Albenseite ohne Rand */
 img[src*="neuerscheinungen-stempel"]{border:1px solid #d8cdbd}
 .zeilen .card.angeheftet img[src*="neuerscheinungen-stempel"]{border:0}
+/* Monatsübersicht: Stempel links neben der Überschrift */
+@media (min-width:641px){.ws-kopf.mit-bild.bild-links{grid-template-columns:clamp(200px,32%,300px) minmax(0,1fr)}.ws-kopf.bild-links .ws-bild{order:-1}}

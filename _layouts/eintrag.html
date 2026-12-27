@@ -116,7 +116,7 @@ layout: default
 {%- else -%}{%- assign rname = site.data.seiten.aktuelles.titel -%}{%- assign rlink = "/aktuelles/" -%}
 {%- endcase -%}
 <div class="wrap page wissensseite">
-  <header class="ws-kopf{% if page.bild and page.bild != "" and page.artikelbild_aus != true %} mit-bild{% endif %}">
+  <header class="ws-kopf{% if page.bild and page.bild != "" and page.artikelbild_aus != true %} mit-bild{% endif %}{% if page.rubrik == "Neuerscheinung" %} bild-links{% endif %}">
     <div>
       <p class="rubrik">{% if page.rubrik == "In eigener Sache" or page.rubrik == "Neuerscheinung" %}{{ page.rubrik }}{% else %}{{ rname }}{% endif %} <time class="dt" datetime="{{ page.date | date: '%Y-%m-%d' }}">{{ page.date | date: "%d.%m.%Y" }}</time></p>
       {% if album %}<p class="ws-kuenstler">{{ page.kuenstler }}</p>{% endif %}
