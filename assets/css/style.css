@@ -904,7 +904,7 @@ img[src*="neuerscheinungen-stempel"],img[src*="hoertipp-stempel"]{border:1px sol
 .vz-links a{font-weight:600;color:var(--akzent);text-decoration:none;padding:4px 0}
 .vz-links a:hover{text-decoration:underline}
 #vf-leer{margin:22px 0 0}
-.vz-hinweis{margin:22px 0 0;color:var(--muted)}
-.vz-hinweis a{color:inherit;text-decoration:underline}
-@media (min-width:641px){.vz-links{width:159px}.vz-home{margin-left:auto}}
+.vz-hinweis{max-width:720px;margin:22px 0 0;color:var(--muted)}
+.vz-hinweis a{white-space:nowrap;color:inherit;text-decoration:underline}
+.vz-links:empty{display:none}
 @media (max-width:640px){.verzeichnis li{grid-template-columns:1fr}}
