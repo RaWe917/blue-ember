@@ -547,12 +547,12 @@ nav a[aria-current]{color:var(--akzent);box-shadow:inset 0 -3px 0 var(--akzent)}
 .tkopf{display:flex;align-items:baseline;gap:10px 28px;flex-wrap:wrap;padding-bottom:22px;border-bottom:1px solid #14243a59}
 .tkopf h1{margin:10px 0 0!important}
 .tkopf .lead{font:400 clamp(20px,2.2vw,30px)/1.2 var(--serif)!important;color:var(--muted)!important;margin:0!important}
-.termine-seite .tfilter{max-width:none;align-items:flex-end;gap:16px 20px;margin:26px 0 0;padding-bottom:26px;border-bottom:1px solid var(--linie);flex-wrap:wrap}
+:is(.termine-seite,.verzeichnis) .tfilter{max-width:none;align-items:flex-end;gap:16px 20px;margin:26px 0 0;padding-bottom:26px;border-bottom:1px solid var(--linie);flex-wrap:wrap}
 .tf-feld{display:flex;flex-direction:column;gap:8px;font-weight:600;font-size:14px;color:var(--ink)}
 .tf-such{flex:1 1 320px}
-.termine-seite .tfilter input,.termine-seite .tfilter select{border-radius:0;border:1px solid #14243a40;background:#fbf9f6;font-size:16px;padding:12px 14px;min-height:48px}
-.termine-seite .tfilter select{min-width:220px}
-.termine-seite .tf-anzahl{flex:0 0 auto;flex-basis:auto;align-self:center;margin:0 0 0 auto;padding-top:26px;font-size:15px}
+:is(.termine-seite,.verzeichnis) .tfilter input,:is(.termine-seite,.verzeichnis) .tfilter select{border-radius:0;border:1px solid #14243a40;background:#fbf9f6;font-size:16px;padding:12px 14px;min-height:48px}
+:is(.termine-seite,.verzeichnis) .tfilter select{min-width:220px}
+:is(.termine-seite,.verzeichnis) .tf-anzahl{flex:0 0 auto;flex-basis:auto;align-self:center;margin:0 0 0 auto;padding-top:26px;font-size:15px}
 .tspalten{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:clamp(24px,3vw,48px);align-items:start;margin-top:30px}
 .termine-seite .dates{max-width:none;margin:0}
 .termine-seite .monat-kopf{max-width:none;display:flex;align-items:baseline;justify-content:space-between;gap:12px;background:var(--hell);border-top:3px solid var(--ember);border-bottom:0;padding:16px 22px;margin:34px 0 0;font:500 clamp(26px,2.6vw,36px)/1.1 var(--serif);scroll-margin-top:16px}
@@ -575,8 +575,8 @@ nav a[aria-current]{color:var(--akzent);box-shadow:inset 0 -3px 0 var(--akzent)}
 .monatsliste li:last-child a{border-bottom:0}
 .monatsliste a:hover span{color:var(--akzent)}
 .monatsliste small{color:var(--muted);font-size:14px}
-@media (max-width:900px){.tspalten{grid-template-columns:1fr}.monatsliste{display:none}.termine-seite .tf-anzahl{margin-left:0;padding-top:0;flex-basis:100%}}
-@media (max-width:640px){.termine-seite .date{grid-template-columns:1fr;gap:6px;padding:16px 12px}.termine-seite .monat-kopf{padding:12px 14px;font-size:24px}.termine-seite .tfilter select{min-width:0;width:100%}.tf-feld{flex:1 1 100%}}
+@media (max-width:900px){.tspalten{grid-template-columns:1fr}.monatsliste{display:none}:is(.termine-seite,.verzeichnis) .tf-anzahl{margin-left:0;padding-top:0;flex-basis:100%}}
+@media (max-width:640px){.termine-seite .date{grid-template-columns:1fr;gap:6px;padding:16px 12px}.termine-seite .monat-kopf{padding:12px 14px;font-size:24px}:is(.termine-seite,.verzeichnis) .tfilter select{min-width:0;width:100%}.tf-feld{flex:1 1 100%}}
 .tkopf h1{font:500 clamp(44px,6vw,84px)/1 var(--serif);letter-spacing:-.02em;color:var(--ink)}
 .tf-feld input,.tf-feld select{flex:none!important;font-weight:400!important;width:100%}
 /* Wissenswertes: zwei nebeneinander, Bild im eigenen Format, nur Datum */
@@ -893,7 +893,9 @@ img[src*="neuerscheinungen-stempel"],img[src*="hoertipp-stempel"]{border:1px sol
 /* Bluesszene: Verzeichnis der Veranstalter */
 .verzeichnis{margin-top:34px}
 .verzeichnis h2{font:500 clamp(24px,2.4vw,32px)/1.15 var(--serif);color:var(--ink);margin:0 0 14px}
-.verzeichnis ul{list-style:none;margin:0;padding:0;border-top:1px solid var(--linie)}
+.verzeichnis .tfilter{margin-top:0;padding-bottom:22px}
+.verzeichnis ul{list-style:none;margin:0;padding:0}
+.verzeichnis li[hidden]{display:none!important}
 .verzeichnis li{display:grid;grid-template-columns:190px minmax(0,1fr) auto;gap:4px 24px;align-items:baseline;padding:16px 0;border-bottom:1px solid var(--linie)}
 .vz-stadt{font-weight:600;color:var(--muted)}
 .verzeichnis strong{font:500 23px/1.2 var(--serif);color:var(--ink)}
@@ -901,6 +903,8 @@ img[src*="neuerscheinungen-stempel"],img[src*="hoertipp-stempel"]{border:1px sol
 .vz-links{display:flex;gap:24px}
 .vz-links a{font-weight:600;color:var(--akzent);text-decoration:none;padding:4px 0}
 .vz-links a:hover{text-decoration:underline}
+#vf-leer{margin:22px 0 0}
 .vz-hinweis{margin:22px 0 0;color:var(--muted)}
 .vz-hinweis a{color:inherit;text-decoration:underline}
+@media (min-width:641px){.vz-links{width:152px}}
 @media (max-width:640px){.verzeichnis li{grid-template-columns:1fr}}

@@ -52,21 +52,24 @@
   const dl = $('dates');
   if (dl && !dl.querySelector('.date')) { dl.remove(); $('nodates').hidden = false; }
 
+  // Suche in Terminliste und Veranstalterverzeichnis: jedes Suchwort muss am Anfang eines Wortes stehen
+  // (so reagiert die Liste schon beim ersten Buchstaben sichtbar)
+  const norm = t => t.toLowerCase().replace(/ß/g, 'ss').replace(/&amp;/g, '&').replace(/\./g, '');
+  const woerter = t => norm(t).split(/[^0-9a-zäöüßéèáàçñ]+/).filter(Boolean);
+  const gefunden = (text, frage) => { const w = woerter(text); return woerter(frage).every(f => w.some(x => x.startsWith(f))); };
+
   // Terminliste filtern: Suche (Stadt, Künstler, Ort) und Region (Alle, Deutschland, OWL, Bundesländer, Ausland)
   const tf = $('tfilter');
   if (tf && $('dates')) {
     tf.hidden = false;
     const suche = $('tf-suche'), region = $('tf-region');
-    const norm = t => t.toLowerCase().replace(/ß/g, 'ss').replace(/&amp;/g, '&').replace(/\./g, '');
     let monat = '';  // gewählter Monat aus der Monatsübersicht ('' = alle)
     const filtern = () => {
-      const q = norm(suche.value.trim()), r = region.value;
+      const q = suche.value.trim(), r = region.value;
       let treffer = 0;
       const proMonat = {};
       document.querySelectorAll('#dates .date').forEach(li => {
-        // Jedes Suchwort muss am Anfang eines Wortes stehen (so reagiert die Liste schon beim ersten Buchstaben sichtbar)
-        const woerter = norm(li.dataset.suche).split(/[^0-9a-zäöüßéèáàçñ]+/);
-        const passt = !q || q.split(/\s+/).every(w => woerter.some(x => x.startsWith(w)));
+        const passt = gefunden(li.dataset.suche, q);
         const ok = (r === 'alle' || li.dataset.region.split(' ').includes(r)) && passt;
         const mid = li.closest('.monat').id;
         if (ok) proMonat[mid] = (proMonat[mid] || 0) + 1;
@@ -115,6 +118,28 @@
     // Link mit Suchwort, z. B. /termine/?suche=Kaiserkeller
     const suchwort = new URLSearchParams(location.search).get('suche');
     if (suchwort) suche.value = suchwort;
+    filtern();
+  }
+
+  // Veranstalterverzeichnis filtern: Suche (Name, Stadt) und Region (OWL, Bundesländer)
+  const vf = $('vfilter');
+  if (vf) {
+    vf.hidden = false;
+    // Städte nach deutschem Alphabet (Übach-Palenberg bei U, nicht hinter Z)
+    $('vliste').append(...[...$('vliste').children].sort((a, b) => a.querySelector('.vz-stadt').textContent.localeCompare(b.querySelector('.vz-stadt').textContent, 'de')));
+    const suche = $('vf-suche'), region = $('vf-region');
+    const filtern = () => {
+      let treffer = 0;
+      document.querySelectorAll('#vliste li').forEach(li => {
+        const ok = (region.value === 'alle' || li.dataset.region.split(' ').includes(region.value)) && gefunden(li.dataset.suche, suche.value);
+        li.hidden = !ok; if (ok) treffer++;
+      });
+      $('vf-leer').hidden = treffer > 0;
+      $('vf-anzahl').textContent = treffer + ' Veranstalter';
+    };
+    suche.addEventListener('input', filtern);
+    region.addEventListener('change', filtern);
+    vf.addEventListener('submit', ev => { ev.preventDefault(); filtern(); suche.blur(); });
     filtern();
   }
 

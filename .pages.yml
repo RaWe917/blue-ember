@@ -174,6 +174,11 @@ content:
         fields:
           - { name: name, label: Name, type: string, required: true }
           - { name: stadt, label: Stadt, type: string, required: true }
+          - name: bundesland
+            label: "Bundesland (für den Filter; OWL wird an der Stadt erkannt)"
+            type: select
+            options:
+              values: [Baden-Württemberg, Bayern, Berlin, Brandenburg, Bremen, Hamburg, Hessen, Mecklenburg-Vorpommern, Niedersachsen, Nordrhein-Westfalen, Rheinland-Pfalz, Saarland, Sachsen, Sachsen-Anhalt, Schleswig-Holstein, Thüringen]
           - { name: link, label: "Homepage (https://…)", type: string }
           - { name: suche, label: "Suchwörter für die Terminliste (z. B. Kaiserkeller Detmold)", type: string }
 
