@@ -131,7 +131,7 @@ content:
           - { name: titel, label: Überschrift, type: string }
           - { name: untertitel, label: Unterzeile (leer = keine), type: string }
       - name: bands
-        label: "Bands"
+        label: "Bluesszene (Bands und Veranstalter)"
         type: object
         fields:
           - { name: titel, label: Überschrift, type: string }
