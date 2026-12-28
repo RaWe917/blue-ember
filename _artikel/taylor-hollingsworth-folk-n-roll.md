@@ -14,7 +14,7 @@ links:
     url: https://taylorhollingsworth.bandcamp.com/album/folk-n-roll
 youtube: https://www.youtube.com/watch?v=pQNbbgxw2c8
 bild: /assets/img/taylor-hollingsworth-pressefoto.jpg
-bildnachweis: "Foto: Kate Hollingsworth"
+bildnachweis: "Pressefoto Taylor Hollingsworth, Foto: Kate Hollingsworth"
 kurztext: ""
 date: 2026-12-26
 published: false
