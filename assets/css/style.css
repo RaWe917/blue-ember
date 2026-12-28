@@ -906,5 +906,5 @@ img[src*="neuerscheinungen-stempel"],img[src*="hoertipp-stempel"]{border:1px sol
 #vf-leer{margin:22px 0 0}
 .vz-hinweis{margin:22px 0 0;color:var(--muted)}
 .vz-hinweis a{color:inherit;text-decoration:underline}
-@media (min-width:641px){.vz-links{width:159px}}
+@media (min-width:641px){.vz-links{width:159px}.vz-home{margin-left:auto}}
 @media (max-width:640px){.verzeichnis li{grid-template-columns:1fr}}

@@ -47,7 +47,7 @@ title: Veranstalter
         {%- endfor -%}
       {%- endif -%}
       {% assign seite = liste | where: "title", v.name | first %}
-      <li data-region="{{ v.bundesland | slugify }}{% if site.data.owl.staedte contains v.stadt %} owl{% endif %}" data-suche="{{ v.name | append: ' ' | append: v.stadt | escape }}"><span class="vz-stadt">{{ v.stadt }}</span><strong>{% if seite %}<a href="{{ seite.url | relative_url }}">{{ v.name }}</a>{% else %}{{ v.name }}{% endif %}</strong><span class="vz-links">{% if hat_termine %}<a href="{{ '/termine/' | relative_url }}?suche={{ v.suche | url_encode }}">Termine</a>{% endif %}{% if v.link and v.link != "" %}<a href="{{ v.link }}" rel="noopener">Homepage</a>{% endif %}</span></li>
+      <li data-region="{{ v.bundesland | slugify }}{% if site.data.owl.staedte contains v.stadt %} owl{% endif %}" data-suche="{{ v.name | append: ' ' | append: v.stadt | escape }}"><span class="vz-stadt">{{ v.stadt }}</span><strong>{% if seite %}<a href="{{ seite.url | relative_url }}">{{ v.name }}</a>{% else %}{{ v.name }}{% endif %}</strong><span class="vz-links">{% if hat_termine %}<a href="{{ '/termine/' | relative_url }}?suche={{ v.suche | url_encode }}">Termine</a>{% endif %}{% if v.link and v.link != "" %}<a class="vz-home" href="{{ v.link }}" rel="noopener">Homepage</a>{% endif %}</span></li>
       {%- endfor %}
     </ul>
     <p id="vf-leer" hidden>Keine Veranstalter für diese Auswahl.</p>
