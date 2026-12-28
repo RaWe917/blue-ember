@@ -5,11 +5,6 @@ title: Charles Brown’s Cool Christmas Blues
 label: Bullseye Blues, 1994
 artikel_titel: Hörtipp fürs Wochenende
 youtube: https://www.youtube.com/watch?v=B7Y32kP-bgs
-bild: /assets/img/hoertipp-karte-weihnachten.jpg
-bildnachweis: Symbolbild
-kopfbild: /assets/img/hoertipp-kopf-weihnachten-streifen.jpg
-cover: /assets/img/charles-brown-cool-christmas-blues-cover.jpg
-cover_nachweis: "Cover: Charles Brown, Bullseye Blues / Craft Recordings (Concord/BMG), mit freundlicher Genehmigung"
 kurztext: >-
   Unser Hörtipp zum Wochenende ist für alle, die an den Feiertagen nicht auf
   guten Blues verzichten wollen.
