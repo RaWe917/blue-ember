@@ -162,6 +162,21 @@ content:
           - { name: titel, label: Überschrift, type: string }
           - { name: untertitel, label: Unterzeile (leer = keine), type: string }
 
+  - name: veranstalter
+    label: Veranstalter (Verzeichnis)
+    type: file
+    path: _data/veranstalter.yml
+    fields:
+      - name: veranstalter
+        label: "Veranstalter (Seite Bluesszene; für eine eigene Seite einen Artikel mit Rubrik Veranstalter und gleichem Namen anlegen)"
+        type: object
+        list: true
+        fields:
+          - { name: name, label: Name, type: string, required: true }
+          - { name: stadt, label: Stadt, type: string, required: true }
+          - { name: link, label: "Homepage (https://…)", type: string }
+          - { name: suche, label: "Suchwörter für die Terminliste (z. B. Kaiserkeller Detmold)", type: string }
+
   - name: partner
     label: Partner
     type: file

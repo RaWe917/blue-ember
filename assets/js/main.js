@@ -112,6 +112,9 @@
     // Link mit Vorauswahl, z. B. /termine/?region=owl
     const vorwahl = new URLSearchParams(location.search).get('region');
     if (vorwahl && [...region.options].some(o => o.value === vorwahl)) region.value = vorwahl;
+    // Link mit Suchwort, z. B. /termine/?suche=Kaiserkeller
+    const suchwort = new URLSearchParams(location.search).get('suche');
+    if (suchwort) suche.value = suchwort;
     filtern();
   }
 

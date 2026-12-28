@@ -890,3 +890,17 @@ img[src*="neuerscheinungen-stempel"],img[src*="hoertipp-stempel"]{border:1px sol
 .date a.vorst{color:inherit;text-decoration:underline;text-decoration-color:var(--akzent);text-decoration-thickness:1px;text-underline-offset:4px}
 .date a.vorst:hover{color:var(--akzent)}
 @media (max-width:640px){.naechste li{grid-template-columns:1fr}}
+/* Bluesszene: Verzeichnis der Veranstalter */
+.verzeichnis{margin-top:34px}
+.verzeichnis h2{font:500 clamp(24px,2.4vw,32px)/1.15 var(--serif);color:var(--ink);margin:0 0 14px}
+.verzeichnis ul{list-style:none;margin:0;padding:0;border-top:1px solid var(--linie)}
+.verzeichnis li{display:grid;grid-template-columns:190px minmax(0,1fr) auto;gap:4px 24px;align-items:baseline;padding:16px 0;border-bottom:1px solid var(--linie)}
+.vz-stadt{font-weight:600;color:var(--muted)}
+.verzeichnis strong{font:500 23px/1.2 var(--serif);color:var(--ink)}
+.verzeichnis strong a{color:inherit;text-decoration:underline;text-decoration-color:var(--akzent);text-decoration-thickness:1px;text-underline-offset:4px}
+.vz-links{display:flex;gap:24px}
+.vz-links a{font-weight:600;color:var(--akzent);text-decoration:none;padding:4px 0}
+.vz-links a:hover{text-decoration:underline}
+.vz-hinweis{margin:22px 0 0;color:var(--muted)}
+.vz-hinweis a{color:inherit;text-decoration:underline}
+@media (max-width:640px){.verzeichnis li{grid-template-columns:1fr}}
