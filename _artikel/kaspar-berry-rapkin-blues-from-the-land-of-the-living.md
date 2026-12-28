@@ -12,8 +12,8 @@ links:
     url: https://kbrblues.com
 youtube: https://www.youtube.com/watch?v=HZgDZOOKyrw
 plattenschrank: Ein Tipp für Neugierige
-bild: /assets/img/albumgrafik-blues-from-the-land-of-the-living.png
-bildnachweis: Blue Ember Symbolbild
+bild: /assets/img/kaspar-rapkin-swampdogs-pressefoto.jpg
+bildnachweis: "Foto: Pressefoto Kaspar „Berry“ Rapkin & The Swampdogs"
 kurztext: "Eine gelungene Zusammenstellung eigener und traditioneller Songs, die eine eigene Note bekommen. Zudem findet hier das Cello seinen Weg in den Blues."
 date: 2026-12-23 11:00:00
 published: true
