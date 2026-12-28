@@ -908,3 +908,14 @@ img[src*="neuerscheinungen-stempel"],img[src*="hoertipp-stempel"]{border:1px sol
 .vz-hinweis a{white-space:nowrap;color:inherit;text-decoration:underline}
 .vz-links:empty{display:none}
 @media (max-width:640px){.verzeichnis li{grid-template-columns:1fr}}
+
+/* Bluesszene: Liste der Bands */
+.bandliste li{grid-template-columns:180px minmax(0,1fr);gap:6px 28px;align-items:center;padding:20px 0}
+.bandliste li.ohne-bild{grid-template-columns:minmax(0,1fr)}
+.bandliste .bl-bild img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+.bandliste .vz-stadt{display:block;font-size:15px}
+.bandliste strong{display:block;margin:2px 0 6px;font-size:26px}
+.bandliste strong a{text-decoration:none}
+.bandliste strong a:hover{text-decoration:underline}
+.bandliste p{margin:0;max-width:760px;line-height:1.5}
+@media (max-width:640px){.bandliste li{grid-template-columns:112px minmax(0,1fr);gap:4px 16px;align-items:start;padding:16px 0}.bandliste strong{font-size:21px}.bandliste p{font-size:15px}.bandliste .bl-bild{padding-top:4px}}

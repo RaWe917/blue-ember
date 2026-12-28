@@ -78,7 +78,7 @@ layout: default
   <nav class="krumen" aria-label="Brotkrumen">{% if page.rubrik == "Veranstalter" %}<a href="{{ '/bands/' | relative_url }}">{{ site.data.seiten.bands.titel }}</a><span>/</span><a href="{{ banker | relative_url }}">{{ bname }}</a>{% elsif page.rubrik == "Band" %}<a href="{{ '/bands/' | relative_url }}">{{ site.data.seiten.bands.titel }}</a>{% else %}<a href="{{ '/region-owl/' | relative_url }}">Blues vor Ort</a><span>/</span><a href="{{ banker | relative_url }}">{{ bname }}</a>{% endif %}<span>/</span>{{ page.title }}</nav>
   <header class="ws-kopf{% if page.bild and page.bild != "" and page.artikelbild_aus != true %} mit-bild{% endif %}">
     <div>
-      <p class="rubrik">{{ bname }}{% if page.stadt and page.stadt != "" %} · {{ page.stadt }}{% endif %} <time class="dt" datetime="{{ page.date | date: '%Y-%m-%d' }}">{{ page.date | date: "%d.%m.%Y" }}</time></p>
+      <p class="rubrik">{{ bname }}{% if page.stadt and page.stadt != "" and page.bandvorstellung != true %} · {{ page.stadt }}{% endif %} <time class="dt" datetime="{{ page.date | date: '%Y-%m-%d' }}">{{ page.date | date: "%d.%m.%Y" }}</time></p>
       <h1>{{ page.title }}</h1>
       {% if page.artikel_titel and page.artikel_titel != "" %}<p class="ws-unter">{{ page.artikel_titel }}</p>{% endif %}
     </div>
@@ -101,7 +101,7 @@ layout: default
     {{ content }}
     {% include naechste-termine.html %}
     {% if page.links and page.links.size > 0 %}
-    <h2 class="al-h">Weiterlesen</h2>
+    <h2 class="al-h">{% if page.rubrik == "Veranstalter" %}Homepage und Karten{% else %}Weiterlesen{% endif %}</h2>
     <ul class="links">
       {% for l in page.links %}<li><a href="{{ l.url }}" rel="noopener">{{ l.titel | default: l.url }}</a></li>{% endfor %}
     </ul>
