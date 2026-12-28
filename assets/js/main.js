@@ -126,7 +126,7 @@
   if (vf) {
     vf.hidden = false;
     // Städte nach deutschem Alphabet (Übach-Palenberg bei U, nicht hinter Z)
-    $('vliste').append(...[...$('vliste').children].sort((a, b) => a.querySelector('.vz-stadt').textContent.localeCompare(b.querySelector('.vz-stadt').textContent, 'de')));
+    if (!vf.dataset.wort) $('vliste').append(...[...$('vliste').children].sort((a, b) => a.querySelector('.vz-stadt').textContent.localeCompare(b.querySelector('.vz-stadt').textContent, 'de')));
     const suche = $('vf-suche'), region = $('vf-region');
     const filtern = () => {
       let treffer = 0;
@@ -135,7 +135,7 @@
         li.hidden = !ok; if (ok) treffer++;
       });
       $('vf-leer').hidden = treffer > 0;
-      $('vf-anzahl').textContent = treffer + ' Veranstalter';
+      $('vf-anzahl').textContent = treffer + ' ' + (treffer === 1 && vf.dataset.wort ? 'Band' : vf.dataset.wort || 'Veranstalter');
     };
     suche.addEventListener('input', filtern);
     region.addEventListener('change', filtern);
