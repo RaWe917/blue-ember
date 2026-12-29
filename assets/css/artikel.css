@@ -10,7 +10,7 @@ a{color:inherit}
 .al-cover{display:contents}
 .al-cover img{position:absolute;z-index:2;top:0;left:calc(-1*var(--l));width:var(--c);height:auto;border:1px solid #ffffff26;box-shadow:0 6px 22px #0005}
 /* Kachel ohne Cover ist so grau wie der Kopf: heller Rand */
-.al-cover.symbol img{border:5px solid var(--creme)}
+.al-cover.symbol img{border:2px solid var(--creme)}
 .al-cover figcaption{order:9;margin-top:5px;font-size:14px;line-height:1.35;color:#c9c8c3}
 .ak .rubrik{font:500 15px/1 var(--f-s);letter-spacing:.09em;text-transform:uppercase;color:var(--e);margin-bottom:11px}
 .ak .rubrik time{color:var(--hellg);margin-left:12px;letter-spacing:.03em}

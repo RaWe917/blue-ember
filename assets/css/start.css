@@ -43,8 +43,8 @@ h1 a:hover,h2 a:hover,h3 a:hover,.klein a:hover strong,.alben li a:hover strong{
 .klein em{display:block;font-style:normal;font-size:16.5px;line-height:1.3;color:var(--hellg)}
 
 /* Kacheln ohne Cover sind so grau wie der Grund: heller Rand */
-.fo-bild img[src*="albumgrafik-"]{box-sizing:border-box;margin:auto;padding:0;width:min(100cqw - 32px,100cqh - 52px);height:auto;aspect-ratio:1;border:6px solid var(--creme)}
-.klein img[src*="hoertipp-stempel"],.klein img[src*="albumgrafik-"]{border:3px solid var(--creme)}
+.fo-bild img[src*="albumgrafik-"]{box-sizing:border-box;margin:auto;padding:0;width:min(100cqw - 32px,100cqh - 52px);height:auto;aspect-ratio:1;border:2px solid var(--creme)}
+.klein img[src*="hoertipp-stempel"],.klein img[src*="albumgrafik-"]{border:1px solid var(--creme)}
 
 /* Laufband „Aktuell“: ein Hinweis steht still, ab zwei läuft es */
 .ticker{background:var(--n);color:#fff;margin-top:30px}
