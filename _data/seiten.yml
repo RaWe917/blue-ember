@@ -1,7 +1,7 @@
 alben:
   titel: Alben
   hinweis_neu: Hier findest du die Neuerscheinungen des Monats, Vorankündigungen und unsere Vorstellungen aktueller Alben.
-  hinweis_alben: Hier findest du alle Albumvorstellungen, die älter als zwei Wochen sind.
+  hinweis_alben: Hier findest du alle unsere Albumvorstellungen, neue wie ältere, dazu die Monatsübersicht und die wegweisenden Alben.
   hinweis_wegweisend: Hier stellen wir in loser Folge Alben vor, die den Blues geprägt haben.
 wissenswertes:
   titel: Wissenswertes
@@ -9,6 +9,9 @@ wissenswertes:
 termine:
   titel: Termine
   untertitel: Konzerte & Events
+bands:
+  titel: Bluesszene
+  untertitel: Bands und Veranstalter im Überblick
 anderes:
   titel: Über den Blues hinaus
   untertitel: Interessantes, Kurioses und weitere Einblicke in die Welt der Musik.

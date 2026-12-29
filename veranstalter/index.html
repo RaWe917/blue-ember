@@ -1,0 +1,56 @@
+---
+layout: default
+title: Veranstalter
+---
+{%- comment -%} Rubrik „Veranstalter“: Clubs, Vereine und Festivals stellen sich vor, nach Stadt sortiert {%- endcomment -%}
+{%- assign liste = site.artikel | where: "rubrik", "Veranstalter" | sort: "stadt" -%}
+<div class="wrap page bands-seite">
+  <div class="tkopf">{% include seitenkopf.html seite="bands" %}</div>
+  {% include bands-reiter.html aktiv="veranstalter" %}
+  {% if liste.size > 0 %}
+  <ul class="zeilen wissen">
+    {% for e in liste %}{% include karte-artikel.html e=e ganz=true %}{% endfor %}
+  </ul>
+  {% endif %}
+  {%- comment -%} Verzeichnis aus _data/veranstalter.yml; wer eine eigene Vorstellung hat (gleicher Name), wird dorthin verlinkt {%- endcomment -%}
+  {%- assign alle = site.data.veranstalter.veranstalter | sort: "stadt" -%}
+  {%- assign heute = site.time | date: "%Y-%m-%d" -%}
+  {%- assign kommende = "" | split: "" -%}
+  {%- for t in site.termine -%}{%- assign tag = t.bis | default: t.datum | date: "%Y-%m-%d" -%}{%- if tag >= heute -%}{%- assign kommende = kommende | push: t -%}{%- endif -%}{%- endfor -%}
+  <section class="verzeichnis">
+    {% if liste.size > 0 %}<h2>Alle Veranstalter</h2>{% endif %}
+    {%- assign laender = alle | map: "bundesland" | compact | uniq | sort %}
+    <form class="tfilter" id="vfilter" role="search" hidden>
+      <label class="tf-feld tf-such"><span>Suche</span><input type="search" id="vf-suche" placeholder="Name oder Stadt"></label>
+      <label class="tf-feld"><span>Region</span><select id="vf-region">
+        <option value="alle">Ganz Deutschland</option>
+        <option value="owl">OWL</option>
+        <option disabled>──────────</option>
+        {%- for l in laender %}
+        <option value="{{ l | slugify }}">{{ l }}</option>
+        {%- endfor %}
+      </select></label>
+      <p class="tf-anzahl" id="vf-anzahl" aria-live="polite"></p>
+    </form>
+    <ul id="vliste">
+      {%- for v in alle %}
+      {%- comment -%} Der Link „Termine“ erscheint nur, wenn die Suchwörter in kommenden Terminen dieser Stadt vorkommen {%- endcomment -%}
+      {%- assign hat_termine = false -%}
+      {%- if v.suche and v.suche != "" -%}
+        {%- assign suchwoerter = v.suche | downcase | split: " " -%}
+        {%- for t in kommende -%}
+          {%- unless t.ort contains v.stadt or t.stadt == v.stadt -%}{%- continue -%}{%- endunless -%}
+          {%- assign ttext = t.title | append: " " | append: t.stadt | append: " " | append: t.ort | append: " " | append: t.text | downcase -%}
+          {%- assign passt = true -%}
+          {%- for w in suchwoerter -%}{%- unless ttext contains w -%}{%- assign passt = false -%}{%- break -%}{%- endunless -%}{%- endfor -%}
+          {%- if passt -%}{%- assign hat_termine = true -%}{%- break -%}{%- endif -%}
+        {%- endfor -%}
+      {%- endif -%}
+      {% assign seite = liste | where: "title", v.name | first %}
+      <li data-region="{{ v.bundesland | slugify }}{% if site.data.owl.staedte contains v.stadt %} owl{% endif %}" data-suche="{{ v.name | append: ' ' | append: v.stadt | escape }}"><span class="vz-stadt">{{ v.stadt }}</span><strong>{% if seite %}<a href="{{ seite.url | relative_url }}">{{ v.name }}</a>{% else %}{{ v.name }}{% endif %}</strong><span class="vz-links">{% if hat_termine %}<a href="{{ '/termine/' | relative_url }}?suche={{ v.suche | url_encode }}">Termine</a>{% endif %}</span></li>
+      {%- endfor %}
+    </ul>
+    <p id="vf-leer" hidden>Keine Veranstalter für diese Auswahl.</p>
+    <p class="vz-hinweis">Ihr veranstaltet Blueskonzerte? Wenn ihr euch hier auf einer eigenen Seite vorstellt, könnt ihr auch eure Homepage und den Kartenverkauf verlinken. Das ist kostenlos. Schreibt uns: <a href="mailto:info@blue-ember.de">info@blue-ember.de</a></p>
+  </section>
+</div>

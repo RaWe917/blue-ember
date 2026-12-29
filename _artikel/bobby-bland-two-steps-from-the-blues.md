@@ -11,9 +11,8 @@ links:
   - titel: Two Steps from the Blues bei Wikipedia (englisch)
     url: https://en.wikipedia.org/wiki/Two_Steps_from_the_Blues
 youtube: https://www.youtube.com/watch?v=aKq-6rhOyeA
-bild: /assets/img/symbol-two-steps-from-the-blues.jpg
-bildnachweis: Symbolbild
-kopfbild: /assets/img/wegweisende-alben-kopf.jpg
+bild: /assets/img/albumgrafik-two-steps-from-the-blues.png
+bildnachweis: Blue Ember Symbolbild
 kurztext: >-
   Kein Umbruch, aber ein Schritt nach vorn: Mit Bobby „Blue“ Blands „Two Steps
   from the Blues“ (1961) eröffnen wir die Reihe „Wegweisende Alben“.

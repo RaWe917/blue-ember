@@ -1,12 +1,20 @@
 ---
 rubrik: Region OWL
-title: "5. Gütersloher Bluesfestival: Shades of Blues"
-artikel_titel: Am 20. März 2027 in der Stadthalle Gütersloh
+title: "5. Gütersloher Bluesfestival"
+artikel_titel: Shades of Blues
+termin_zeit: "Samstag, 20. März 2027 · 19:30 Uhr"
+termin_ort: Stadthalle Gütersloh
+termin_link: https://www.stadthalle-gt.de/veranstaltung/5-guetersloher-blues-festival/
+programm:
+  - name: 3 OWL Troubadours
+    zusatz: Bad Temper Joe, Michael van Merwyk und Richie Arndt
+  - name: "Justina Lee Brown & Band"
+  - name: Boogie Boys
 bild: /assets/img/guetersloh-2027-karte-brown.jpg
 bildnachweis: "5. Gütersloher Bluesfestival · Justina Lee Brown · Foto: Justina Lee Brown"
 kurztext: "Drei Acts an einem Abend: die 3 OWL Troubadours, Justina Lee Brown & Band und die Boogie Boys."
 date: 2026-12-18 14:00:00
-artikelbild_aus: true
+artikelbild_aus: false
 links:
   - titel: "Karten und Informationen: Stadthalle Gütersloh"
     url: https://www.stadthalle-gt.de/veranstaltung/5-guetersloher-blues-festival/

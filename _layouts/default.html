@@ -8,7 +8,7 @@
 <meta name="description" content="{% if page.kurztext and page.kurztext != "" %}{{ page.kurztext | strip_newlines | strip_html | escape }}{% else %}Blue Ember – Online-Magazin für Blues: Neuerscheinungen, Empfehlungen und Konzerttermine.{% endif %}">
 {%- capture og_titel -%}{% if page.title and page.url != "/" %}{% if page.kuenstler and page.kuenstler != "" %}{{ page.kuenstler }} – {% endif %}{{ page.title }}{% else %}{{ site.title }} – Online-Magazin für Blues{% endif %}{%- endcapture -%}
 {%- capture og_text -%}{% if page.kurztext and page.kurztext != "" %}{{ page.kurztext | strip_newlines | strip_html }}{% else %}Blue Ember – Online-Magazin für Blues: Neuerscheinungen, Empfehlungen und Konzerttermine.{% endif %}{%- endcapture -%}
-{%- if page.bild and page.bild != "" -%}{%- assign og_bild = page.bild -%}{%- else -%}{%- assign og_bild = s.hero.bild -%}{%- endif -%}
+{%- if page.rubrik == "Hörtipp" and page.cover and page.cover != "" -%}{%- assign og_bild = page.cover -%}{%- elsif page.bild and page.bild != "" -%}{%- assign og_bild = page.bild -%}{%- else -%}{%- assign og_bild = "/assets/img/blue-ember-teilen.png" -%}{%- endif -%}
 {%- assign og_teile = og_bild | split: "/" -%}{%- assign og_datei = og_teile | last | replace: ".jpeg", ".jpg" | replace: ".JPEG", ".jpg" | replace: ".JPG", ".jpg" | replace: ".png", ".jpg" | replace: ".PNG", ".jpg" -%}{%- assign og_kandidat = "/assets/og/" | append: og_datei -%}
 {%- assign og_treffer = site.static_files | where: "path", og_kandidat | first -%}{%- if og_treffer -%}{%- assign og_bild = og_kandidat -%}{%- assign og_quer = true -%}{%- endif -%}
 <link rel="canonical" href="{{ page.url | absolute_url }}">
@@ -34,21 +34,27 @@
 </svg>
 
 <header class="top">
-  <div class="wrap">
+  <div class="wrap kopf">
     {% include logo.html %}
+    <p class="claim">Neuerscheinungen <span>·</span> Empfehlungen <span>·</span> Konzerttermine</p>
+    <button class="ib burger" id="mbtn" aria-label="Menü" aria-expanded="false" aria-controls="menu"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  </div>
+  <div class="wrap menuzeile">
     <nav id="menu" aria-label="Hauptmenü">
       <ul>
-        <li><a href="{{ '/neuerscheinungen/' | relative_url }}">Alben</a></li>
-        <li><a href="{{ '/wissenswertes/' | relative_url }}">Wissenswertes</a></li>
-        <li><a href="{{ '/termine/' | relative_url }}">Termine</a></li>
-        <li><a href="{{ '/ueber-uns/' | relative_url }}">Über uns</a></li>
-        <li class="extra"><a href="{{ '/region-owl/' | relative_url }}">Blues vor Ort</a></li>
-        <li class="extra"><a href="{{ '/anderes/' | relative_url }}">{{ site.data.seiten.anderes.titel }}</a></li>
+        {%- assign u = page.url -%}
+        {%- if page.collection == "artikel" -%}{%- case page.rubrik -%}{%- when "Album", "Neuerscheinung" -%}{%- assign u = "/alben/" -%}{%- when "Wissenswertes" -%}{%- assign u = "/wissenswertes/" -%}{%- when "Band", "Veranstalter" -%}{%- assign u = "/bands/" -%}{%- when "Region OWL" -%}{%- assign u = "/region-owl/" -%}{%- when "Anderes" -%}{%- assign u = "/anderes/" -%}{%- endcase -%}{%- endif -%}
+        <li><a href="{{ '/alben/' | relative_url }}"{% if u contains '/alben/' or u contains '/neuerscheinungen/' or u contains '/wegweisende-alben/' %} aria-current="page"{% endif %}>Alben</a></li>
+        <li><a href="{{ '/termine/' | relative_url }}"{% if u contains '/termine/' %} aria-current="page"{% endif %}>Termine</a></li>
+        <li><a href="{{ '/wissenswertes/' | relative_url }}"{% if u contains '/wissenswertes/' %} aria-current="page"{% endif %}>Wissenswertes</a></li>
+        <li><a href="{{ '/bands/' | relative_url }}"{% if u contains '/bands/' or u contains '/veranstalter/' %} aria-current="page"{% endif %}>{{ site.data.seiten.bands.menue | default: site.data.seiten.bands.titel }}</a></li>
+        <li class="extra"><a href="{{ '/region-owl/' | relative_url }}"{% if u contains '/region-owl/' %} aria-current="page"{% endif %}>Blues vor Ort</a></li>
+        <li class="extra"><a href="{{ '/anderes/' | relative_url }}"{% if u contains '/anderes/' %} aria-current="page"{% endif %}>{{ site.data.seiten.anderes.titel }}</a></li>
+        <li class="info"><a href="{{ '/ueber-uns/' | relative_url }}"{% if u contains '/ueber-uns/' %} aria-current="page"{% endif %}>Über uns</a></li>
       </ul>
     </nav>
     <div class="icons">
       <button class="ib" id="sbtn" aria-label="Suche" aria-expanded="false" aria-controls="search"><svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg></button>
-      <button class="ib burger" id="mbtn" aria-label="Menü" aria-expanded="false" aria-controls="menu"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
     </div>
   </div>
   <div class="search" id="search">

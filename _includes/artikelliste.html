@@ -4,6 +4,7 @@
 {%- assign oben = liste | where: "angeheftet", true -%}{%- assign rest = liste | where_exp: "a", "a.angeheftet != true" -%}{%- assign liste = oben | concat: rest -%}
 {% if liste.size > 0 %}
 <ul class="cards {{ include.klasse | default: 'recs' }}" style="margin-top:24px">
+  {%- if include.anzahl -%}{%- assign liste = liste | slice: 0, include.anzahl -%}{%- endif -%}
   {% for e in liste %}{% include karte-artikel.html e=e %}{% endfor %}
 </ul>
 {% else %}

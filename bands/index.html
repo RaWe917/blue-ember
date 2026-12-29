@@ -1,0 +1,41 @@
+---
+layout: default
+title: Bluesszene
+---
+{%- comment -%} Rubrik „Band“ (von außerhalb) und die Bandvorstellungen aus OWL {%- endcomment -%}
+{%- assign auswaerts = site.artikel | where: "rubrik", "Band" -%}
+{%- assign owl = site.artikel | where: "bandvorstellung", true | where_exp: "a", "a.rubrik != 'Band'" -%}
+{%- assign liste = auswaerts | concat: owl | sort: "date" | reverse -%}
+<div class="wrap page bands-seite">
+  <div class="tkopf">{% include seitenkopf.html seite="bands" %}</div>
+  {% include bands-reiter.html aktiv="bands" %}
+  {%- comment -%} Alle Bands gleich groß untereinander, die neueste oben; Suche und Region erst ab zehn Bands {%- endcomment -%}
+  <section class="verzeichnis bandliste">
+    {% if liste.size >= 10 %}
+    {%- assign laender = auswaerts | map: "bundesland" | compact | uniq | sort %}
+    <form class="tfilter" id="vfilter" data-wort="Bands" role="search" hidden>
+      <label class="tf-feld tf-such"><span>Suche</span><input type="search" id="vf-suche" placeholder="Name oder Ort"></label>
+      <label class="tf-feld"><span>Region</span><select id="vf-region">
+        <option value="alle">Alle Regionen</option>
+        <option value="owl">OWL</option>
+        <option disabled>──────────</option>
+        {%- for l in laender %}
+        <option value="{{ l | slugify }}">{{ l }}</option>
+        {%- endfor %}
+      </select></label>
+      <p class="tf-anzahl" id="vf-anzahl" aria-live="polite"></p>
+    </form>
+    {% endif %}
+    <ul id="vliste">
+      {%- for e in liste %}
+      {%- assign bb = e.bild | default: "" %}
+      <li{% if bb == "" %} class="ohne-bild"{% endif %} data-region="{{ e.bundesland | slugify }}{% if e.bandvorstellung == true or site.data.owl.staedte contains e.stadt %} owl{% endif %}" data-suche="{{ e.title | append: ' ' | append: e.stadt | escape }}">
+        {% if bb != "" %}<a class="bl-bild" href="{{ e.url | relative_url }}" tabindex="-1" aria-hidden="true"><img src="{% include kartenbild.html bild=bb %}" alt="" loading="lazy" width="180" height="120"></a>{% endif %}
+        <div>{% if e.stadt and e.stadt != "" %}<span class="vz-stadt">{{ e.stadt }}</span>{% endif %}<strong><a href="{{ e.url | relative_url }}">{{ e.title }}</a></strong>{% if e.kurztext %}<p>{{ e.kurztext }}</p>{% endif %}</div>
+      </li>
+      {%- endfor %}
+    </ul>
+    <p id="vf-leer" hidden>Keine Bands für diese Auswahl.</p>
+  </section>
+  {% if liste.size == 0 %}<p>Noch keine Bandvorstellungen.</p>{% endif %}
+</div>

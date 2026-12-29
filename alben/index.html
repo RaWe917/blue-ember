@@ -2,12 +2,16 @@
 layout: default
 title: Alben
 ---
-{%- assign liste = site.artikel | where: "rubrik", "Album" | where_exp: "a", "a.wegweisend != true" | sort: "date" | reverse -%}
+{%- comment -%} Übersicht: alle Alben (Monatsübersicht oben, dann neue und ältere Albumvorstellungen, wegweisende Alben, Vorankündigungen) {%- endcomment -%}
+{%- assign neu = site.artikel | where: "rubrik", "Neuerscheinung" -%}{%- assign alb = site.artikel | where: "rubrik", "Album" -%}
+{%- assign liste = neu | concat: alb -%}
+{%- assign oben = liste | where: "angeheftet", true | sort: "date" | reverse -%}
+{%- assign rest = liste | where_exp: "a", "a.angeheftet != true" | sort: "date" | reverse -%}
 <div class="wrap page">
   {% include seitenkopf.html seite="alben" %}
-  {% include alben-reiter.html aktiv="alt" %}
-  <ul class="cards recs ohne-rubrik" style="margin-top:24px">
-    {% for e in liste %}{% include karte-artikel.html e=e wechsel="alt" %}{% endfor %}
+  {% include alben-reiter.html aktiv="alle" %}
+  <ul class="zeilen ohne-rubrik">
+    {% for e in oben %}{% include karte-artikel.html e=e %}{% endfor %}
+    {% for e in rest %}{% include karte-artikel.html e=e %}{% endfor %}
   </ul>
-  <p id="keinealben"{% if liste.size > 0 %} hidden{% endif %}>Noch keine Albumvorstellungen.</p>
 </div>

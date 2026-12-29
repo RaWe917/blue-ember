@@ -2,6 +2,7 @@
 rubrik: Region OWL
 bandvorstellung: true
 title: "Mister Blues"
+stadt: Ostwestfalen
 artikel_titel: Geschichten aus reinem Blues
 links:
   - titel: "Website der Band (mister-blues.de)"

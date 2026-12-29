@@ -5,8 +5,6 @@ artikel_titel: Zum 100. Geburtstag der ersten Stimme von „Hound Dog“
 links:
   - titel: Big Mama Thornton bei Wikipedia (englisch)
     url: https://en.wikipedia.org/wiki/Big_Mama_Thornton
-bild: /assets/img/big-mama-thornton-koffer-sw.jpg
-bild_seitlich: true
 kurztext: Am 11. Dezember 1926 wurde Big Mama Thornton geboren. Zum 100. Geburtstag erscheinen zwei ihrer Alben aus den 1960er Jahren neu auf Vinyl.
 date: 2026-12-11 12:00:00
 angeheftet: false

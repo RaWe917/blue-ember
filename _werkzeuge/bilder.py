@@ -7,13 +7,16 @@
      - Breite Bildleisten (Seitenverhältnis über 2,2 : 1): höchstens 2200 px breit
      - alle anderen Fotos: längste Seite höchstens 1200 px (reicht auch für Facebook-Vorschauen)
      - Plattenschrank-Schilder: 480 px breit (angezeigt mit 240 px)
-2. Kartenbilder in assets/karten: kleine Fassung jedes Fotos (640 px breit) für
-   Artikelkarten und Startseiten-Kacheln. Die Seite nimmt automatisch die kleine
-   Fassung, wenn es sie gibt, sonst das Original.
+2. Vorschaubilder im sparsamen WebP-Format, die Originale bleiben unverändert:
+     - assets/karten: 420 px breit für Artikelkarten und Listen
+     - assets/karten/gross: 720 px breit für den Aufmacher und den großen
+       ersten Beitrag bei „Über den Blues hinaus“
+   Der Dateiname ist der des Originals plus „.webp“. Die Seite nimmt automatisch
+   die kleine Fassung, wenn es sie gibt, sonst das Original.
 3. Facebook-Bilder in assets/og: Facebook zeigt Linkvorschauen im Querformat
    (1200 x 630) und schneidet quadratische Bilder oben und unten ab. Darum wird
    für jedes nicht breite Bild eine Querformat-Fassung angelegt: das ganze Bild
-   in der Mitte, links und rechts Blue-Ember-Blau. Das Layout nimmt sie für
+   in der Mitte, links und rechts das Creme des Seitenhintergrunds. Das Layout nimmt sie für
    og:image, wenn es sie gibt. Breite Bilder bleiben, wie sie sind.
 
 Läuft automatisch über .github/workflows/bilder.yml, sobald neue Bilder hochgeladen werden.
@@ -26,10 +29,13 @@ from PIL import Image, ImageOps
 
 ORDNER = "assets/img"
 KARTEN = "assets/karten"
-KARTE_BREITE = 640
+KARTE_BREITE = 420
+KARTEN_GROSS = "assets/karten/gross"
+KARTE_GROSS_BREITE = 720
+WEBP_QUALITAET = 78
 OG = "assets/og"
 OG_W, OG_H = 1200, 630
-OG_FARBE = (14, 27, 44)  # Blue-Ember-Blau
+OG_FARBE = (0xf7, 0xf2, 0xec)  # Creme wie der Seitenhintergrund (neues Design 2027)
 JPG_QUALITAET = 80
 MIN_ERSPARNIS = 0.10  # nur ersetzen, wenn mindestens 10 % kleiner
 
@@ -82,20 +88,32 @@ def original_pruefen(pfad, name):
     return 0
 
 
-def karte_anlegen(pfad, name):
-    ziel = os.path.join(KARTEN, name)
+def ist_grafik(name):
+    # Eigene Grafiken (Albumgrafik, Stempel): verlustfrei, sonst wird die feine orange Linie blass
+    return name.startswith(("albumgrafik-", "neuerscheinungen-stempel", "hoertipp-stempel"))
+
+
+def webp_bytes(im, verlustfrei=False):
+    b = io.BytesIO()
+    im = im.convert("RGBA" if im.mode in ("RGBA", "LA", "P") else "RGB")
+    if verlustfrei:
+        im.save(b, "WEBP", lossless=True, method=6)
+    else:
+        im.save(b, "WEBP", quality=WEBP_QUALITAET, method=6)
+    return b.getvalue()
+
+
+def karte_anlegen(pfad, name, ordner, breite):
+    ziel = os.path.join(ordner, name + ".webp")
     if os.path.exists(ziel) and os.path.getmtime(ziel) >= os.path.getmtime(pfad):
         return
     im = ImageOps.exif_transpose(Image.open(pfad))
-    if im.size[0] <= KARTE_BREITE * 1.15 and name.lower().endswith(".png"):
-        return  # kleine Grafiken brauchen keine eigene Kartenfassung
-    klein = verkleinert(im, max_breite=KARTE_BREITE)
-    daten = png_bytes(klein) if name.lower().endswith(".png") else jpg_bytes(klein)
+    daten = webp_bytes(verkleinert(im, max_breite=breite), ist_grafik(name))
     if len(daten) > os.path.getsize(pfad) * 0.85:
         return  # Original ist schon klein genug
     with open(ziel, "wb") as f:
         f.write(daten)
-    print(f"Kartenbild: {name}  {os.path.getsize(pfad) // 1024} KB -> {len(daten) // 1024} KB")
+    print(f"Vorschaubild: {ziel}  {os.path.getsize(pfad) // 1024} KB -> {len(daten) // 1024} KB")
 
 
 def og_name(name):
@@ -124,7 +142,7 @@ def og_anlegen(pfad, name):
 
 
 def main():
-    os.makedirs(KARTEN, exist_ok=True)
+    os.makedirs(KARTEN_GROSS, exist_ok=True)
     os.makedirs(OG, exist_ok=True)
     gespart = 0
     for name in sorted(os.listdir(ORDNER)):
@@ -134,15 +152,20 @@ def main():
         try:
             gespart += original_pruefen(pfad, name)
             if not name.startswith("plattenschrank"):
-                karte_anlegen(pfad, name)
+                karte_anlegen(pfad, name, KARTEN, KARTE_BREITE)
+                karte_anlegen(pfad, name, KARTEN_GROSS, KARTE_GROSS_BREITE)
                 og_anlegen(pfad, name)
         except Exception as e:  # ein defektes Bild soll den Rest nicht aufhalten
             print(f"übersprungen: {name} ({e})", file=sys.stderr)
-    # Kartenbilder, deren Original gelöscht wurde, wieder entfernen
-    for name in os.listdir(KARTEN):
-        if not os.path.exists(os.path.join(ORDNER, name)):
-            os.remove(os.path.join(KARTEN, name))
-            print(f"entfernt: {KARTEN}/{name}")
+    # Vorschaubilder ohne Original (oder im alten Format) wieder entfernen
+    for ordner in (KARTEN, KARTEN_GROSS):
+        for name in os.listdir(ordner):
+            pfad = os.path.join(ordner, name)
+            if os.path.isdir(pfad):
+                continue
+            if not name.endswith(".webp") or not os.path.exists(os.path.join(ORDNER, name[:-5])):
+                os.remove(pfad)
+                print(f"entfernt: {pfad}")
     originale = {og_name(n) for n in os.listdir(ORDNER)}
     for name in os.listdir(OG):
         if name not in originale:

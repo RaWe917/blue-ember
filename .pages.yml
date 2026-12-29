@@ -19,16 +19,33 @@ content:
         type: select
         required: true
         options:
-          values: [Neuerscheinung, Album, Hörtipp, Wissenswertes, Anderes, Region OWL, In eigener Sache]
+          values: [Neuerscheinung, Album, Hörtipp, Wissenswertes, Band, Veranstalter, Anderes, Region OWL, In eigener Sache]
       - { name: entdeckung, label: "Entdeckung (nur Rubrik Album: grüner Hinweis ENTDECKUNG für weniger bekannte Alben)", type: boolean }
       - { name: wegweisend, label: "Wegweisend (Reihe Wegweisende Alben: türkiser Hinweis WEGWEISEND statt Rubrik)", type: boolean }
       - { name: kurz, label: "Kurz vorgestellt (kurze Albumvorstellung, Hinweis KURZ VORGESTELLT)", type: boolean }
-      - { name: bandvorstellung, label: "Bandvorstellung (nur Rubrik Region OWL: erscheint dort unter „Bands aus OWL stellen sich vor“)", type: boolean }
+      - { name: bandvorstellung, label: "Bandvorstellung (nur Rubrik Region OWL: erscheint dort unter „Wir sind …“ und auf der Seite Bands; Bands von außerhalb: Rubrik Band wählen)", type: boolean }
       - { name: kuenstler, label: "Interpret (nur bei Alben, steht kursiv über dem Titel)", type: string }
       - { name: title, label: "Titel (Albumtitel bzw. Überschrift, steht groß)", type: string, required: true }
       - { name: label, label: "Label / Plattenfirma (nur bei Alben)", type: string }
       - { name: vo, label: "Veröffentlichungsdatum (nur bei Alben)", type: date }
       - { name: artikel_titel, label: "Überschrift über dem Bericht", type: string }
+      - { name: stadt, label: "Stadt oder Gegend (nur Veranstalter und Bands)", type: string }
+      - name: bundesland
+        label: "Bundesland (nur Bands, für die Auswahl nach Region ab zehn Bands; OWL wird an der Stadt erkannt)"
+        type: select
+        options:
+          values: [Baden-Württemberg, Bayern, Berlin, Brandenburg, Bremen, Hamburg, Hessen, Mecklenburg-Vorpommern, Niedersachsen, Nordrhein-Westfalen, Rheinland-Pfalz, Saarland, Sachsen, Sachsen-Anhalt, Schleswig-Holstein, Thüringen, Ausland]
+      - { name: spielort, label: "Name des Spielorts wie in der Terminliste (nur Rubrik Veranstalter; darüber finden sich die Konzerte)", type: string }
+      - { name: termin_zeit, label: "Termin: Tag und Uhrzeit (nur Rubrik Region OWL, optional, z. B. Samstag, 20. März 2027 · 19:30 Uhr)", type: string }
+      - { name: termin_ort, label: "Termin: Ort (z. B. Stadthalle Gütersloh)", type: string }
+      - { name: termin_link, label: "Termin: Link zur Veranstaltung (https://…)", type: string }
+      - name: programm
+        label: "Das Programm (nur Rubrik Region OWL, optional)"
+        type: object
+        list: true
+        fields:
+          - { name: name, label: Band / Künstler, type: string }
+          - { name: zusatz, label: "Zusatz (optional, z. B. Besetzung)", type: string }
       - { name: body, label: Ausführlicher Bericht, type: rich-text }
       - name: links
         label: Links (unter dem Bericht)
@@ -47,13 +64,15 @@ content:
       # Nur für die Vorschau-Karte und die Sortierung
       - { name: bild, label: "Bild / Cover (Vorschau-Karte; bei Alben auch links neben dem Artikel)", type: image }
       - { name: bildnachweis, label: "Bildnachweis (optional, erscheint klein unter dem Bild, z. B. Cover: Timezone Records, mit freundlicher Genehmigung)", type: string }
-      - { name: kopfbild, label: "Kopfbild (optional, breites Bild oben über dem Beitrag, z. B. Hörtipp oder Wegweisende Alben: /assets/img/wegweisende-alben-kopf.jpg)", type: image }
-      - { name: cover, label: "Cover (optional, nur mit Freigabe; erscheint zusätzlich zum Bild, z. B. beim Hörtipp)", type: image }
+      - { name: kopfbild, label: "Kopfbild (optional, breites Bild oben über dem Beitrag, nur wenn kein Cover vorliegt)", type: image }
+      - { name: cover, label: "Cover (optional, nur mit Freigabe; beim Hörtipp steht es im Artikel neben dem Titel, auf der Karte erscheint immer der Hörtipp-Stempel)", type: image }
       - { name: cover_nachweis, label: "Cover-Nachweis (z. B. Cover: Stax Records, mit freundlicher Genehmigung)", type: string }
       - { name: kurztext, label: "Kurztext (nur Vorschau-Karte)", type: text }
       - { name: date, label: "Datum des Artikels (wird angezeigt und bestimmt die Reihenfolge)", type: date, required: true }
       - { name: published, label: "Online sichtbar (Häkchen weg = Entwurf, erscheint nicht auf der Seite)", type: boolean, default: true }
       - { name: angeheftet, label: "Oben anheften (z. B. Monatsübersicht der Neuerscheinungen)", type: boolean }
+      - { name: nicht_startseite, label: "Nicht mehr auf der Startseite zeigen (bleibt unter „Alle Artikel“ und im Archiv)", type: boolean }
+      - { name: aufmacher, label: "Aufmacher auf der Startseite (großer Bereich oben; ohne Häkchen = neueste Albumvorstellung)", type: boolean }
       - { name: bild_seitlich, label: "Bild klein links neben dem Text zeigen (z. B. Buchcover)", type: boolean }
       - { name: artikelbild_aus, label: "Bild im Beitrag nicht zeigen (nur auf der Karte)", type: boolean }
       - { name: kartenbild, label: "Eigenes Bild für die Karte (quadratisch; leer = Artikelbild)", type: image }
@@ -117,6 +136,12 @@ content:
         fields:
           - { name: titel, label: Überschrift, type: string }
           - { name: untertitel, label: Unterzeile (leer = keine), type: string }
+      - name: bands
+        label: "Bluesszene (Bands und Veranstalter)"
+        type: object
+        fields:
+          - { name: titel, label: Überschrift, type: string }
+          - { name: untertitel, label: Unterzeile (leer = keine), type: string }
       - name: anderes
         label: "Über den Blues hinaus (Rubrik Anderes, auch Startseite)"
         type: object
@@ -142,6 +167,26 @@ content:
         fields:
           - { name: titel, label: Überschrift, type: string }
           - { name: untertitel, label: Unterzeile (leer = keine), type: string }
+
+  - name: veranstalter
+    label: Veranstalter (Verzeichnis)
+    type: file
+    path: _data/veranstalter.yml
+    fields:
+      - name: veranstalter
+        label: "Veranstalter (Seite Bluesszene; für eine eigene Seite einen Artikel mit Rubrik Veranstalter und gleichem Namen anlegen)"
+        type: object
+        list: true
+        fields:
+          - { name: name, label: Name, type: string, required: true }
+          - { name: stadt, label: Stadt, type: string, required: true }
+          - name: bundesland
+            label: "Bundesland (für den Filter; OWL wird an der Stadt erkannt)"
+            type: select
+            options:
+              values: [Baden-Württemberg, Bayern, Berlin, Brandenburg, Bremen, Hamburg, Hessen, Mecklenburg-Vorpommern, Niedersachsen, Nordrhein-Westfalen, Rheinland-Pfalz, Saarland, Sachsen, Sachsen-Anhalt, Schleswig-Holstein, Thüringen]
+          - { name: link, label: "Homepage (nur für uns, erscheint nicht auf der Seite)", type: string }
+          - { name: suche, label: "Suchwörter für die Terminliste (z. B. Kaiserkeller Detmold)", type: string }
 
   - name: partner
     label: Partner
@@ -186,7 +231,7 @@ content:
         fields:
           - { name: titel, label: Titel, type: string }
           - { name: untertitel, label: Untertitel, type: string }
-          - { name: bild, label: Bild, type: image }
+          - { name: bild, label: "Bild (im neuen Design nicht angezeigt)", type: image }
           - { name: link, label: Link, type: string }
       - { name: laufband_bewegt, label: "Laufband bewegt (aus = stehende Zeile)", type: boolean }
       - name: laufband

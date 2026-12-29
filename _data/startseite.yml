@@ -12,15 +12,15 @@ hero:
   button_link: /neuerscheinungen/
 kacheln:
   - titel: Alben
-    untertitel: Neuheiten, Wegweisendes, Entdeckungen
+    untertitel: Neuerscheinungen & Empfehlungen
     bild: /assets/img/neu-plattenkiste.jpg
-    link: /neuerscheinungen/
+    link: /alben/
   - titel: Termine
-    untertitel: Konzerte & Events
+    untertitel: Konzerte & Festivals
     bild: /assets/img/termine-konzert.jpg
     link: /termine/
-  - titel: Blues
-    untertitel: Wissenswertes
+  - titel: Wissenswertes
+    untertitel: Geschichte & Hintergründe
     bild: /assets/img/blues-gitarre.jpg
     link: /wissenswertes/
 laufband_bewegt: true

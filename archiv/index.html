@@ -17,7 +17,7 @@ title: Archiv
   <ul>
       {%- assign aktuell = monat -%}
     {%- endif %}
-    <li><a href="{{ e.url | relative_url }}">{% if e.kuenstler and e.kuenstler != "" %}{{ e.kuenstler }} – {% endif %}{{ e.title }}</a> <span class="rubrik-klein">{{ e.rubrik }}</span></li>
+    <li><a href="{{ e.url | relative_url }}">{% if e.kuenstler and e.kuenstler != "" %}{{ e.kuenstler }} – {% endif %}{{ e.title }}</a> <span class="rubrik-klein">{% if e.rubrik == "Anderes" %}{{ site.data.seiten.anderes.titel }}{% elsif e.rubrik == "Band" %}Bands{% elsif e.rubrik == "Region OWL" %}Blues vor Ort{% else %}{{ e.rubrik }}{% endif %}</span></li>
     {%- if forloop.last %}
   </ul>{% endif -%}
   {%- endfor %}

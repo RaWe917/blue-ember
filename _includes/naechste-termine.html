@@ -1,0 +1,16 @@
+{%- comment -%} Kommende Termine auf der Vorstellungsseite. Veranstalter: Feld „spielort“ muss im Ort des Termins vorkommen; Band: Bandname im Titel {%- endcomment -%}
+{%- assign nt_heute = site.time | date: "%Y-%m-%d" -%}
+{%- if page.rubrik == "Veranstalter" -%}{%- assign nt_feld = "ort" -%}{%- assign nt_wort = page.spielort | default: "" -%}{%- assign nt_kopf = "Die nächsten Konzerte" -%}
+{%- elsif page.rubrik == "Band" or page.bandvorstellung == true -%}{%- assign nt_feld = "title" -%}{%- assign nt_wort = page.title -%}{%- assign nt_kopf = "Hier spielen wir" -%}
+{%- else -%}{%- assign nt_wort = "" -%}{%- endif -%}
+{%- if nt_wort != "" -%}
+{%- capture nt_liste -%}{%- assign nt_ts = site.termine | sort: "datum" -%}{%- for t in nt_ts -%}{%- if t[nt_feld] contains nt_wort -%}{%- assign nt_tag = t.bis | default: t.datum | date: "%Y-%m-%d" -%}{%- if nt_tag >= nt_heute -%}
+<li><time datetime="{{ t.datum | date: "%Y-%m-%d" }}">{{ t.datum | date: "%d.%m.%Y" }}</time><span><strong>{% if nt_feld == "title" %}{{ t.ort }}{% else %}{{ t.title }}{% endif %}</strong>{% if t.text and t.text != "" %}{{ t.text }}{% endif %}</span></li>
+{%- endif -%}{%- endif -%}{%- endfor -%}{%- endcapture -%}
+{%- if nt_liste contains "<li>" -%}
+<section class="naechste">
+  <h2 class="al-h">{{ nt_kopf }}</h2>
+  <ul>{{ nt_liste }}</ul>
+</section>
+{%- endif -%}
+{%- endif -%}
