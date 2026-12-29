@@ -5,7 +5,7 @@ a{color:inherit;text-decoration:none}
 .uk .bw{display:grid;grid-template-columns:auto 1fr;gap:12px 60px;align-items:end}
 .uk h1{overflow-wrap:anywhere;font:700 50px/1 var(--f-a);letter-spacing:-.012em}
 .reiter{display:flex;flex-wrap:wrap;gap:8px 34px;justify-self:end}
-.reiter a{font:700 23px/1.2 var(--f-a);color:var(--e);padding:6px 0 5px;border-bottom:3px solid transparent}
+.reiter a{font:700 23px/1.2 var(--f-a);color:var(--o);padding:6px 0 5px;border-bottom:3px solid transparent}
 .reiter a[aria-current],.reiter a:hover{color:var(--hellt);border-color:var(--o)}
 .reiter-hinweis{grid-column:1/3;font-size:18.5px;line-height:1.4;color:var(--hellg)}
 .ui{padding-top:36px;padding-bottom:64px}

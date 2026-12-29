@@ -273,6 +273,7 @@
     if (sicht.length) {
       tick.hidden = false;
       const inner = tick.querySelector('.tk-inner');
+      if (sicht.length > 1) tick.classList.add('mehrere');
       if (sicht.length > 1 && tick.classList.contains('bewegt') && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
         const kopie = inner.cloneNode(true); kopie.setAttribute('aria-hidden', 'true');
         kopie.querySelectorAll('a').forEach(a => a.tabIndex = -1);

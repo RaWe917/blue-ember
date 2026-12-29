@@ -53,6 +53,10 @@ h1 a:hover,h2 a:hover,h3 a:hover,.klein a:hover strong,.alben li a:hover strong{
 a.tk-item:hover{color:var(--e)}
 .ticker:not(.laeuft) .tk-inner{flex:1 1 auto;flex-wrap:wrap}
 .ticker:not(.laeuft) .tk-item{white-space:normal}
+/* Wer am Gerät Bewegungen abgeschaltet hat: eine Zeile zum Wischen statt mehrerer Zeilen */
+.mehrere:not(.laeuft) .tk-track{overflow-x:auto;scrollbar-width:none}
+.mehrere:not(.laeuft) .tk-inner{flex:none;flex-wrap:nowrap}
+.mehrere:not(.laeuft) .tk-item{white-space:nowrap}
 .laeuft .tk-inner{animation:tk var(--dauer,60s) linear infinite}
 .laeuft .tk-track:hover .tk-inner,.laeuft .tk-track:focus-within .tk-inner{animation-play-state:paused}
 @keyframes tk{to{transform:translateX(-100%)}}
