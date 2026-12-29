@@ -7,6 +7,7 @@ bild: /assets/img/danke-2026-hell.jpg
 date: 2026-12-22 16:00:00
 published: true
 angeheftet: false
+nicht_startseite: true
 bild_seitlich: false
 artikelbild_aus: true
 ---

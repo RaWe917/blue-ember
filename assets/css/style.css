@@ -919,3 +919,16 @@ img[src*="neuerscheinungen-stempel"],img[src*="hoertipp-stempel"]{border:1px sol
 .bandliste strong a:hover{text-decoration:underline}
 .bandliste p{margin:0;max-width:760px;line-height:1.5}
 @media (max-width:640px){.bandliste li{grid-template-columns:112px minmax(0,1fr);gap:4px 16px;align-items:start;padding:16px 0}.bandliste strong{font-size:21px}.bandliste p{font-size:15px}.bandliste .bl-bild{padding-top:4px}}
+/* Startseite: die drei Rubriken als leicht dunklere Kacheln (Baffi 29.12.2026) */
+.tiles{gap:20px;padding:26px 0}
+.tile,.tile:first-child{padding:22px 24px;background:#efe7db;border:1px solid #e4d9c9}
+.tile+.tile::before{content:none}
+@media (max-width:1100px){.tiles{gap:12px}.tile,.tile:first-child{padding:16px}}
+@media (max-width:640px){
+  .tiles{gap:7px;padding:18px 0;grid-template-columns:1.08fr .86fr 1.16fr}
+  .tile,.tile:first-child{padding:11px 9px 12px}
+  .tile strong{flex-direction:column-reverse;align-items:flex-start;gap:7px;font-size:clamp(14px,4.05vw,24px)}
+  .tile em{padding-right:0;font-size:12px}
+}
+@media (max-width:374px){.tiles{gap:5px}.tile,.tile:first-child{padding:10px 6px}.tile strong{font-size:14px}.tile em{font-size:11px}}
+@media (max-width:345px){.tile strong{font-size:13px}.tile em{font-size:10px}}
