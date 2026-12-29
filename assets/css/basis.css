@@ -38,11 +38,9 @@ img{display:block;max-width:100%}
 .tf-anzahl{margin:0;grid-column:1/-1;font:700 22px/1.2 var(--f-a);color:#f3efe8}
 
 /* Schriftzug */
-.bl{display:block;flex:none;color:var(--hellt);text-decoration:none;white-space:nowrap}
-.bl b{display:block;font:500 41px/.95 var(--f-a);letter-spacing:-.02em;color:var(--e)}
-.bl em{font:italic 700 41px/.95 var(--f-a);color:var(--o)}
-.bl small{display:block;text-align:right;font:500 11.5px/1 var(--f-s);letter-spacing:.1em;text-transform:uppercase;margin-top:4px}
-.bl-fuss b,.bl-fuss em{font-size:38px}
+.bl{display:block;flex:none;width:210px}
+.bl img{display:block;width:100%;height:auto}
+.bl-fuss{width:196px}
 
 /* Kopf */
 .bk{position:relative;z-index:10;background:var(--n);color:var(--hellt)}
@@ -77,13 +75,13 @@ img{display:block;max-width:100%}
 .bf-soz svg{display:block;width:23px;height:23px;fill:currentColor}
 
 @media (min-width:801px) and (max-width:1420px){.bf-menu{gap:6px 17px;font-size:17px}}
-@media (min-width:801px) and (max-width:1120px){.bk-zeile{gap:28px}.bk-menu ul{gap:12px}.bk-menu a{font-size:16.5px;line-height:1.1}}
+@media (min-width:801px) and (max-width:1120px){.bk .bl{width:182px}.bk-zeile{gap:28px}.bk-menu ul{gap:12px}.bk-menu a{font-size:16.5px;line-height:1.1}}
 @media (max-width:800px){
   .bw{padding:0 16px}
   .gr{font-size:37px}
   .ui .tfilter,.tfilter{display:block}.tf-feld{margin-bottom:16px}.tf-anzahl{margin-top:4px}
   .bk-zeile{flex-wrap:wrap;gap:0;min-height:82px}
-  .bl small{margin-top:5px}
+  .bl{width:200px}
   .bk-lupe{order:2;margin:0 6px 0 auto}
   .bk-burger{display:block;order:3;margin-right:-8px}
   .bk-menu{display:none;order:4;flex:0 0 calc(100% + 32px);margin:0 -16px}
@@ -93,7 +91,7 @@ img{display:block;max-width:100%}
   .bk-menu a[aria-current]{box-shadow:inset 4px 0 0 var(--o)}
   .bf{padding:22px 0}
   .bf>.bw{grid-template-columns:auto auto;justify-content:space-between;gap:18px 16px}
-  .bl-fuss b,.bl-fuss em{font-size:34px}
+  .bl-fuss{width:176px}
   .bf-partner{gap:12px}
   .bf-partner .bf-pt{font-size:12.5px;max-width:70px;text-align:right}
   .bf-partner img{height:52px}
