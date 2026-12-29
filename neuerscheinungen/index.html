@@ -7,7 +7,7 @@ title: Neue Alben – Alben
 {%- assign rest = liste | where_exp: "a", "a.angeheftet != true" -%}
 {%- assign alben = site.artikel | where: "rubrik", "Album" | where_exp: "a", "a.wegweisend != true" -%}
 {%- assign rest = rest | concat: alben | sort: "date" | reverse -%}
-<div class="ueb"><section class="uk"><div class="bw">
+<div class="ueb"><section class="uk mit-reitern"><div class="bw">
   <h1>{{ site.data.seiten.alben.titel }}</h1>
   {% include alben-reiter.html aktiv="neu" %}
 </div></section><div class="bw ui">

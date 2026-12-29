@@ -128,4 +128,5 @@ a{color:inherit;text-decoration:none}
   .rubrik-klein{display:block;font-size:16px}
   .partner li{grid-template-columns:1fr;gap:16px}
   .plogo img{max-width:200px}
+  .mit-reitern .drei-reiter{gap:0 4vw}.mit-reitern .drei-reiter a{font-size:min(21px,4.7vw)}
 }

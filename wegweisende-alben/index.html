@@ -3,7 +3,7 @@ layout: default
 title: Wegweisende Alben – Alben
 ---
 {%- assign liste = site.artikel | where: "wegweisend", true | sort: "date" | reverse -%}
-<div class="ueb"><section class="uk"><div class="bw">
+<div class="ueb"><section class="uk mit-reitern"><div class="bw">
   <h1>{{ site.data.seiten.alben.titel }}</h1>
   {% include alben-reiter.html aktiv="weg" %}
 </div></section><div class="bw ui">
