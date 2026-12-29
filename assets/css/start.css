@@ -99,7 +99,7 @@ a.tk-item:hover{color:var(--e)}
 .alben .gr{color:inherit;border:0;padding-bottom:14px}
 .alben .gr::after{bottom:0;width:78px}
 .awl{margin-top:12px}
-.awl a{display:block;width:max-content;color:var(--e);font:700 27px/1.15 var(--f-a);padding:9px 0}
+.awl a{display:block;width:max-content;color:var(--o);font:700 27px/1.15 var(--f-a);padding:9px 0}
 .awl a:hover,.awl a:focus-visible{color:#fff;text-decoration:underline var(--o) 3px;text-underline-offset:6px}
 .alben ul{position:relative;align-self:start;list-style:none;margin:0;padding:0 0 0 44px;display:grid;grid-template-columns:repeat(4,1fr);gap:28px}
 .alben ul::before{content:"";position:absolute;left:0;top:0;bottom:0;width:1px;background:linear-gradient(transparent,#ffffff80 22%,#ffffff80 78%,transparent)}
