@@ -35,7 +35,7 @@ KARTE_GROSS_BREITE = 720
 WEBP_QUALITAET = 78
 OG = "assets/og"
 OG_W, OG_H = 1200, 630
-OG_FARBE = (0xf7, 0xf2, 0xec)  # Creme wie der Seitenhintergrund (neues Design 2027)
+OG_FARBE = (0xf3, 0xf1, 0xed)  # Creme wie der Seitenhintergrund (neues Design 2027)
 JPG_QUALITAET = 80
 MIN_ERSPARNIS = 0.10  # nur ersetzen, wenn mindestens 10 % kleiner
 
