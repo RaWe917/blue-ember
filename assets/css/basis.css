@@ -81,7 +81,7 @@ img{display:block;max-width:100%}
 @media (max-width:800px){
   .bw{padding:0 16px}
   .gr{font-size:37px}
-  .uk .tfilter,.tfilter{display:block}.tf-feld{margin-bottom:16px}.tf-anzahl{margin-top:4px}
+  .ui .tfilter,.tfilter{display:block}.tf-feld{margin-bottom:16px}.tf-anzahl{margin-top:4px}
   .bk-zeile{flex-wrap:wrap;gap:0;min-height:82px}
   .bl small{margin-top:5px}
   .bk-lupe{order:2;margin:0 6px 0 auto}

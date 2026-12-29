@@ -24,8 +24,9 @@ title: Bluesszene
     {% endif %}
 {%- endcapture -%}
 {%- capture reiter -%}{% include bands-reiter.html aktiv="bands" %}{%- endcapture -%}
-{% include seitenkopf.html seite="bands" reiter=reiter filter=filter %}
+{% include seitenkopf.html seite="bands" reiter=reiter %}
 <div class="bw ui">
+  {{ filter }}
   {%- comment -%} Alle Bands gleich groß untereinander, die neueste oben; Suche und Region erst ab zehn Bands {%- endcomment -%}
   <section class="verzeichnis bandliste">
     <ul id="vliste">

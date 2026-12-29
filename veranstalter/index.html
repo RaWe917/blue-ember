@@ -21,8 +21,9 @@ title: Veranstalter
     </form>
 {%- endcapture -%}
 {%- capture reiter -%}{% include bands-reiter.html aktiv="veranstalter" %}{%- endcapture -%}
-{% include seitenkopf.html seite="bands" reiter=reiter filter=filter %}
+{% include seitenkopf.html seite="bands" reiter=reiter %}
 <div class="bw ui">
+  {{ filter }}
   {% if liste.size > 0 %}
   <ul class="zeilen">
     {% for e in liste %}{% include karte-artikel.html e=e ganz=true %}{% endfor %}
