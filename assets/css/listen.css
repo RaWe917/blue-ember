@@ -42,6 +42,7 @@ a{color:inherit;text-decoration:none}
 /* Bands und Veranstalter */
 .mit-reitern{padding-bottom:0}
 .mit-reitern .bw{display:block}
+.mit-reitern .reiter{justify-self:auto}
 .mit-reitern .reiter-hinweis{margin:12px 0 16px}
 .mit-reitern .reiter a{font-size:25px;padding:6px 0 9px;border-bottom-width:4px}
 .ui .tfilter{grid-template-columns:1.6fr 1fr;margin-bottom:22px}
