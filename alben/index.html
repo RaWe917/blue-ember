@@ -7,11 +7,13 @@ title: Alben
 {%- assign liste = neu | concat: alb -%}
 {%- assign oben = liste | where: "angeheftet", true | sort: "date" | reverse -%}
 {%- assign rest = liste | where_exp: "a", "a.angeheftet != true" | sort: "date" | reverse -%}
-<div class="wrap page">
-  {% include seitenkopf.html seite="alben" %}
+<div class="ueb"><section class="uk"><div class="bw">
+  <h1>{{ site.data.seiten.alben.titel }}</h1>
   {% include alben-reiter.html aktiv="alle" %}
-  <ul class="zeilen ohne-rubrik">
+</div></section><div class="bw ui">
+  <ul class="zeilen">
     {% for e in oben %}{% include karte-artikel.html e=e %}{% endfor %}
+    {% if oben.size > 0 %}<li class="zwi"><h2 class="gr">Albumvorstellungen</h2></li>{% endif %}
     {% for e in rest %}{% include karte-artikel.html e=e %}{% endfor %}
   </ul>
-</div>
+</div></div>

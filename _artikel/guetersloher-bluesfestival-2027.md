@@ -15,6 +15,9 @@ bildnachweis: "5. Gütersloher Bluesfestival · Justina Lee Brown · Foto: Justi
 kurztext: "Drei Acts an einem Abend: die 3 OWL Troubadours, Justina Lee Brown & Band und die Boogie Boys."
 date: 2026-12-18 14:00:00
 artikelbild_aus: false
+fotobericht: true
+fotobericht_bild: /assets/img/guetersloh-2027-merwyk.jpg
+fotobericht_nachweis: "Michael van Merwyk · Foto: Maik Raishaus"
 links:
   - titel: "Karten und Informationen: Stadthalle Gütersloh"
     url: https://www.stadthalle-gt.de/veranstaltung/5-guetersloher-blues-festival/

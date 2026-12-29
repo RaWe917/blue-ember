@@ -1,1 +1,1 @@
-<a class="logo" href="{{ '/' | relative_url }}"><b>Blue <span>Ember</span></b><small>Online-Magazin für Blues</small></a>
+<a class="bl{% if include.fuss %} bl-fuss{% endif %}" href="{{ '/' | relative_url }}"{% if include.fuss %} aria-label="Blue Ember, Startseite"{% endif %}><b>Blue <em>Ember</em></b>{% unless include.fuss %}<small>Das Blues-Magazin</small>{% endunless %}</a>

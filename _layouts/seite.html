@@ -1,10 +1,9 @@
 ---
 layout: default
 ---
-<div class="wrap page{% if page.url == "/ueber-uns/" %} ueber-uns{% else %} rechtliches{% endif %}">
-  <div class="text">
-    {% if page.entwurf %}<p class="draft"><strong>Entwurf – keine Rechtsberatung.</strong> Bitte vor der Veröffentlichung prüfen (lassen) und diesen Hinweis dann entfernen.</p>{% endif %}
-    <h1>{{ page.title }}</h1>
+<div class="albumseite ohne"><section class="ak"><div class="bw"><header class="al-kopf"><h1>{{ page.title }}</h1></header></div></section>
+  <div class="bw a-inhalt"><article class="al-text{% if page.url != "/ueber-uns/" %} klein{% endif %}">
+    {% if page.entwurf %}<p><strong>Entwurf – keine Rechtsberatung.</strong> Bitte vor der Veröffentlichung prüfen (lassen) und diesen Hinweis dann entfernen.</p>{% endif %}
     {{ content }}
-  </div>
+  </article></div>
 </div>

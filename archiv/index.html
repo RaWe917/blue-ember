@@ -4,9 +4,8 @@ title: Archiv
 ---
 {%- assign monate = "Januar,Februar,März,April,Mai,Juni,Juli,August,September,Oktober,November,Dezember" | split: "," -%}
 {%- assign liste = site.artikel | sort: "date" | reverse -%}
-<div class="wrap page archiv">
-  <h1>Archiv</h1>
-  <p class="lead">Alle Beiträge, nach Monaten geordnet.</p>
+{% include seitenkopf.html titel="Archiv" unter="Alle Beiträge, nach Monaten geordnet." %}
+<div class="bw ui archiv">
   {%- assign aktuell = "" -%}
   {%- for e in liste -%}
     {%- assign m = e.date | date: "%-m" | minus: 1 -%}

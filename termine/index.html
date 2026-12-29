@@ -8,8 +8,8 @@ title: Termine
 {%- assign vorst_haus = site.artikel | where: "rubrik", "Veranstalter" -%}
 {%- assign vorst_band = site.artikel | where: "bandvorstellung", true -%}
 {%- assign vorst_weitere = site.artikel | where: "rubrik", "Band" -%}{%- assign vorst_band = vorst_band | concat: vorst_weitere -%}
-<div class="wrap page termine-seite">
-  <div class="tkopf">{% include seitenkopf.html seite="termine" %}</div>
+<div class="termine-seite"><section class="tk"><div class="bw">
+  <h1>{{ site.data.seiten.termine.titel }}</h1>
   {%- assign anz = 0 -%}{%- for t in liste -%}{%- assign tg = t.bis | default: t.datum | date: "%Y-%m-%d" -%}{%- if tg >= heute -%}{%- assign anz = anz | plus: 1 -%}{%- endif -%}{%- endfor -%}
   {%- assign hund = anz | divided_by: 100 | times: 100 -%}{%- assign tsd = hund | divided_by: 1000 -%}{%- assign rest = hund | modulo: 1000 -%}
   <p class="t-umfang">Über {% if tsd > 0 %}{{ tsd }}.{% if rest == 0 %}000{% else %}{{ rest }}{% endif %}{% else %}{{ rest }}{% endif %} Blueskonzerte, vom europäischen Ausland bis in die Kneipe um die Ecke.</p>
@@ -43,8 +43,14 @@ title: Termine
       <option value="oesterreich">Österreich</option>
       <option value="schweiz">Schweiz</option>
     </select></label>
+    <div class="tf-feld tf-umkreis"><label for="tf-ort">Umkreis</label>
+      <div class="tf-umk-zeile"><input type="search" id="tf-ort" list="tf-orte" placeholder="PLZ oder Ort" autocomplete="off" inputmode="search" enterkeyhint="search"><datalist id="tf-orte"></datalist>
+      <select id="tf-km" aria-label="Entfernung"><option value="25">25 km</option><option value="50" selected>50 km</option><option value="100">100 km</option></select></div>
+      <small class="tf-umk-info" id="tf-umk-info" aria-live="polite"></small>
+    </div>
     <p class="tf-anzahl" id="tf-anzahl" aria-live="polite"></p>
   </form>
+</div></section><div class="bw tinhalt">
   <div class="t-gewaehr">
     <p><strong>Euer Blueskonzert oder Event fehlt in unserer Liste, oder ihr habt einen Fehler entdeckt? Dann schreibt uns bitte eine Mail: <a href="mailto:info@blue-ember.de">info@blue-ember.de</a></strong></p>
     <p>Alle Angaben ohne Gewähr. Termine können sich ändern oder ausfallen, bitte vor dem Besuch beim Veranstalter nachsehen.</p>
@@ -58,7 +64,9 @@ title: Termine
     <ul class="dates">{% assign letzter = monat %}{% endif %}
     {%- assign istowl = false -%}{%- if site.data.owl.staedte contains t.stadt -%}{%- assign istowl = true -%}{%- endif -%}
     {%- assign land = t.bundesland | default: "" -%}{%- if land == "" and istowl -%}{%- assign land = "Nordrhein-Westfalen" -%}{%- endif %}
-    <li class="date" data-tag="{{ tag }}" data-region="{% if t.ausland or land == "Ausland" %}ausland{% if t.ort contains "Österreich" %} oesterreich{% endif %}{% if t.ort contains "(Schweiz)" %} schweiz{% endif %}{% if t.ort contains "(Belgien)" %} belgien{% endif %}{% if t.ort contains "(Dänemark)" %} daenemark{% endif %}{% if t.ort contains "(Niederlande)" %} niederlande{% endif %}{% if t.ort contains "(Luxemburg)" %} luxemburg{% endif %}{% else %}de{% if istowl %} owl{% endif %}{% if land != "" %} {{ land | slugify }}{% endif %}{% endif %}" data-suche="{{ t.title | append: ' ' | append: t.stadt | append: ' ' | append: t.ort | append: ' ' | append: t.text | downcase | escape }}">
+    {%- if t.ausland or land == "Ausland" -%}{%- assign geoland = "" -%}{%- if t.ort contains "(" -%}{%- assign geoland = t.ort | split: "(" | last | split: ")" | first -%}{%- endif -%}{%- else -%}{%- assign geoland = land -%}{%- endif -%}
+    {%- assign geokey = t.stadt | append: "|" | append: geoland %}
+    <li class="date" data-tag="{{ tag }}"{% if site.data.orte[geokey] %} data-geo="{{ site.data.orte[geokey] }}"{% endif %} data-region="{% if t.ausland or land == "Ausland" %}ausland{% if t.ort contains "Österreich" %} oesterreich{% endif %}{% if t.ort contains "(Schweiz)" %} schweiz{% endif %}{% if t.ort contains "(Belgien)" %} belgien{% endif %}{% if t.ort contains "(Dänemark)" %} daenemark{% endif %}{% if t.ort contains "(Niederlande)" %} niederlande{% endif %}{% if t.ort contains "(Luxemburg)" %} luxemburg{% endif %}{% else %}de{% if istowl %} owl{% endif %}{% if land != "" %} {{ land | slugify }}{% endif %}{% endif %}" data-suche="{{ t.title | append: ' ' | append: t.stadt | append: ' ' | append: t.ort | append: ' ' | append: t.text | downcase | escape }}">
       <time datetime="{{ t.datum | date: "%Y-%m-%d" }}">{% if t.bis %}{% assign m1 = t.datum | date: "%Y-%m" %}{% assign m2 = t.bis | date: "%Y-%m" %}{% if m1 == m2 %}{{ t.datum | date: "%d." }}–{{ t.bis | date: "%d.%m.%Y" }}{% else %}{{ t.datum | date: "%d.%m." }}–{{ t.bis | date: "%d.%m.%Y" }}{% endif %}{% else %}{{ t.datum | date: "%d.%m.%Y" }}{% endif %}{% if t.stadt and t.stadt != "" %}<b class="stadt">{{ t.stadt }}</b>{% assign tl = "Deutschland" %}{% if t.ausland or land == "Ausland" %}{% assign tl = "" %}{% if t.ort contains "(" %}{% assign tl = t.ort | split: "(" | last | split: ")" | first %}{% endif %}{% endif %}{% if tl != "" %}<small class="land">{{ tl }}</small>{% endif %}{% if site.data.owl.staedte contains t.stadt %}<small class="owl">OWL</small>{% endif %}{% endif %}{% if t.uhrzeit and t.uhrzeit != "" %}<span>{{ t.uhrzeit }}</span>{% endif %}</time>
       <div>
         {% assign bl = "" %}{% for v in vorst_band %}{% if t.title contains v.title %}{% assign bl = v.url %}{% endif %}{% endfor %}<h3>{% if bl != "" %}<a class="vorst" href="{{ bl | relative_url }}">{{ t.title }}</a>{% else %}{{ t.title }}{% endif %}</h3>
@@ -77,4 +85,4 @@ title: Termine
   </div>
   <p id="nodates" hidden>Zurzeit keine Termine.</p>
   <p id="tf-leer" hidden>Keine Termine für diese Auswahl.</p>
-</div>
+</div></div>

@@ -64,13 +64,83 @@
     tf.hidden = false;
     const suche = $('tf-suche'), region = $('tf-region');
     let monat = '';  // gewählter Monat aus der Monatsübersicht ('' = alle)
+    // Umkreissuche: PLZ oder Ort -> Koordinaten, gerechnet wird nur hier im Browser, nichts wird gespeichert
+    const ortFeld = $('tf-ort'), kmFeld = $('tf-km'), umkInfo = $('tf-umk-info');
+    let punkt = null, orte = null, plzListe = null, mehrdeutig = null, ladeVersuch = null;
+    const ortNorm = t => t.toLowerCase().replace(/ß/g, 'ss').replace(/\s+/g, ' ').trim();
+    const kalenderOrte = new Map();  // Städte aus der Liste (auch Ausland, z. B. Kopenhagen)
+    document.querySelectorAll('#dates .date[data-geo]').forEach(li => {
+      const b = li.querySelector('.stadt'); if (!b) return;
+      const [la, lo] = li.dataset.geo.split(',').map(Number);
+      const land = li.querySelector('.land'); const name = b.textContent.trim();
+      const anzeige = land && land.textContent !== 'Deutschland' ? name + ' (' + land.textContent + ')' : name;
+      if (!kalenderOrte.has(ortNorm(name))) kalenderOrte.set(ortNorm(name), [la, lo, anzeige]);
+    });
+    const laden = () => ladeVersuch || (ladeVersuch = fetch('/assets/data/orte-de.txt').then(a => a.text()).then(text => {
+      orte = new Map(); plzListe = new Map(); mehrdeutig = new Map();
+      text.split('\n').forEach(z => {
+        if (!z || z[0] === '#') return;
+        const [n, la, lo] = z.split('|'), p = [+la, +lo, n];
+        if (/^\d{5}$/.test(n)) plzListe.set(n, p);
+        else {
+          const k = ortNorm(n); if (!orte.has(k)) orte.set(k, p);
+          const kurz = ortNorm(n.replace(/ \(.*\)$/, ''));
+          if (kurz !== k) { if (!mehrdeutig.has(kurz)) mehrdeutig.set(kurz, []); mehrdeutig.get(kurz).push(p); }
+        }
+      });
+    }).catch(() => { ladeVersuch = null; }));
+    const entfernung = (a, b) => {
+      const r = Math.PI / 180, dla = (b[0] - a[0]) * r, dlo = (b[1] - a[1]) * r;
+      const h = Math.sin(dla / 2) ** 2 + Math.cos(a[0] * r) * Math.cos(b[0] * r) * Math.sin(dlo / 2) ** 2;
+      return 12742 * Math.asin(Math.sqrt(h));
+    };
+    const ortSuchen = () => {
+      const t = ortFeld.value.trim(), k = ortNorm(t);
+      punkt = null;
+      if (!t) { umkInfo.textContent = ''; return; }
+      if (!orte) { umkInfo.textContent = 'Ortsliste wird geladen …'; laden().then(() => { ortSuchen(); filtern(); }); return; }
+      const istPlz = /^\d{5}$/.test(t);
+      let hinweis = '';
+      if (istPlz) punkt = plzListe.get(t);
+      else {
+        // gleichnamige Orte (z. B. Mühlhausen): eine Variante aus der Vorschlagsliste gilt genau,
+        // sonst der Ort aus unserem Kalender bzw. der erste, mit Hinweis
+        const varianten = mehrdeutig.get(k);
+        punkt = (!varianten && orte.get(k)) || kalenderOrte.get(k) || orte.get(k);
+        if (varianten && punkt) {
+          const nah = varianten.reduce((a, b) => entfernung(punkt, a) < entfernung(punkt, b) ? a : b);
+          punkt = nah; hinweis = ' Andere Orte mit diesem Namen stehen in der Vorschlagsliste.';
+        }
+      }
+      if (!punkt && /^\d{2,4}$/.test(t)) { umkInfo.textContent = 'Bitte die ganze Postleitzahl eingeben.'; return; }
+      umkInfo.textContent = punkt ? 'Umkreis von ' + kmFeld.value + ' km um ' + (istPlz ? 'PLZ ' + t : punkt[2]) + '.' + hinweis : 'Diesen Ort kennen wir nicht. Versuch es mit der Postleitzahl oder dem Nachbarort.';
+    };
+    const vorschlaege = () => {
+      const k = ortNorm(ortFeld.value), dl = $('tf-orte'); dl.replaceChildren();
+      if (!orte || k.length < 2 || /^\d/.test(k)) return;
+      const namen = new Set();
+      for (const [, p] of kalenderOrte) if (p[2].includes('(') && ortNorm(p[2]).startsWith(k)) namen.add(p[2]);
+      for (const [, p] of orte) if (ortNorm(p[2]).startsWith(k)) namen.add(p[2]);
+      [...namen].sort((a, b) => a.length - b.length || a.localeCompare(b, 'de')).slice(0, 8).forEach(n => { const o = document.createElement('option'); o.value = n; dl.append(o); });
+    };
     const filtern = () => {
       const q = suche.value.trim(), r = region.value;
+      const km = +kmFeld.value;
       let treffer = 0;
       const proMonat = {};
       document.querySelectorAll('#dates .date').forEach(li => {
         const passt = gefunden(li.dataset.suche, q);
-        const ok = (r === 'alle' || li.dataset.region.split(' ').includes(r)) && passt;
+        let imUmkreis = true, abstand = null;
+        if (punkt) {
+          imUmkreis = false;
+          if (li.dataset.geo) { abstand = entfernung(punkt, li.dataset.geo.split(',').map(Number)); imUmkreis = abstand <= km; }
+        }
+        let schild = li.querySelector('.km');
+        if (abstand !== null && imUmkreis) {
+          if (!schild) { schild = document.createElement('small'); schild.className = 'km'; li.querySelector('time').append(schild); }
+          schild.textContent = abstand < 5 ? 'im Ort' : 'ca. ' + Math.round(abstand / 5) * 5 + ' km';
+        } else if (schild) schild.remove();
+        const ok = (r === 'alle' || li.dataset.region.split(' ').includes(r)) && passt && imUmkreis;
         const mid = li.closest('.monat').id;
         if (ok) proMonat[mid] = (proMonat[mid] || 0) + 1;
         const zeigen = ok && (!monat || mid === monat);
@@ -94,13 +164,13 @@
           li.append(a); ul.append(li);
         };
         const gesamt = Object.values(proMonat).reduce((x, y) => x + y, 0);
-        if (gesamt) eintrag('', 'Alle Monate', gesamt);
+        if (gesamt) eintrag('', 'Alle Monate', gesamt.toLocaleString('de-DE'));
         document.querySelectorAll('#dates .monat').forEach(m => { if (proMonat[m.id]) eintrag(m.id, m.querySelector('.mk-name').textContent, proMonat[m.id]); });
         ml.hidden = !gesamt;
       }
       const anz = $('tf-anzahl');
       // Ohne Auswahl: Gesamtzahl aller kommenden Termine, sonst Trefferzahl
-      anz.textContent = (q || r !== 'alle' || monat) ? (treffer === 1 ? '1 Termin gefunden' : treffer + ' Termine gefunden') : (treffer === 1 ? 'Insgesamt 1 Termin' : 'Insgesamt ' + treffer + ' Termine');
+      anz.textContent = (q || r !== 'alle' || monat || punkt) ? (treffer === 1 ? '1 Termin gefunden' : treffer.toLocaleString('de-DE') + ' Termine gefunden') : (treffer === 1 ? 'Insgesamt 1 Termin' : 'Insgesamt ' + treffer.toLocaleString('de-DE') + ' Termine');
     };
     const mlk = $('monatsliste');
     if (mlk) mlk.addEventListener('click', ev => {
@@ -110,8 +180,14 @@
     });
     ['input', 'keyup', 'search', 'change'].forEach(ev => suche.addEventListener(ev, filtern));
     region.addEventListener('change', filtern);
+    if (ortFeld) {
+      ortFeld.addEventListener('focus', laden, { once: true });
+      ortFeld.addEventListener('input', () => { vorschlaege(); ortSuchen(); filtern(); });
+      ortFeld.addEventListener('search', () => { ortSuchen(); filtern(); });
+      kmFeld.addEventListener('change', () => { ortSuchen(); filtern(); });
+    }
     // Enter: Filter anwenden und Tastatur auf dem Handy schließen
-    tf.addEventListener('submit', ev => { ev.preventDefault(); filtern(); suche.blur(); });
+    tf.addEventListener('submit', ev => { ev.preventDefault(); filtern(); suche.blur(); if (ortFeld) ortFeld.blur(); });
     // Link mit Vorauswahl, z. B. /termine/?region=owl
     const vorwahl = new URLSearchParams(location.search).get('region');
     if (vorwahl && [...region.options].some(o => o.value === vorwahl)) region.value = vorwahl;
@@ -148,7 +224,7 @@
   if (ta) {
     const d = new Date(), tag = [d.getFullYear(), String(d.getMonth() + 1).padStart(2, '0'), String(d.getDate()).padStart(2, '0')].join('-');
     const n = ta.dataset.n - ta.dataset.tage.split(' ').filter(t => t && t < tag).length;
-    ta.textContent = 'Derzeit: ' + String(n).replace(/\B(?=(\d{3})+$)/g, '.') + (n === 1 ? ' Termin' : ' Termine');
+    ta.textContent = n.toLocaleString('de-DE');
   }
 
   // Blues vor Ort: die nächsten Termine in OWL
@@ -157,40 +233,29 @@
     [...box.querySelectorAll('li[data-tag]')].filter(li => { const [y, m, d] = li.dataset.tag.split('-').map(Number); return new Date(y, m - 1, d) >= heute; }).slice(0, n).forEach(li => { li.hidden = false; });
   });
 
-  // Startseite: die nächsten kommenden Termine anzeigen (PC: sechs in der hohen Kachel, sonst zwei), Rest am selben Tag als Hinweis
+  // Startseite: Punkte im Aufmacher schalten zwischen den Beiträgen um (kein automatischer Wechsel)
+  const buehne = $('buehne');
+  if (buehne) {
+    const punkte = [...buehne.querySelectorAll('.pkt button')], folien = [...buehne.querySelectorAll('.fo')];
+    punkte.forEach((p, i) => p.addEventListener('click', () => {
+      folien.forEach((f, j) => { f.hidden = j !== i; });
+      punkte.forEach((q, j) => { if (j === i) q.setAttribute('aria-current', 'true'); else q.removeAttribute('aria-current'); });
+    }));
+  }
+
+  // Startseite: die nächsten drei Termine unter „Blues erleben“
   const tk = $('tkarte');
   if (tk) {
     const alle = [...tk.querySelectorAll('.tnext')].filter(el => { const [y, m, d] = el.dataset.tag.split('-').map(Number); return new Date(y, m - 1, d) >= heute; })
       // Am selben Tag: vorgezogene Termine zuerst (Feld „Auf der Startseite vorziehen“)
-      .sort((a, b) => a.dataset.tag.localeCompare(b.dataset.tag) || (b.dataset.vor ? 1 : 0) - (a.dataset.vor ? 1 : 0));
-    if (alle.length) {
-      const gross = window.matchMedia('(min-width:1001px)');
-      const zeige = () => {
-        const anzahl = gross.matches ? 6 : 2;
-        const w = tk.querySelector('.tweitere');
-        alle.forEach(el => { el.hidden = true; el.classList.remove('tzweit'); el.querySelectorAll('.tdatum').forEach(x => x.hidden = false); });
-        w.hidden = true;
-        const zeigen = alle.slice(0, anzahl);
-        // In sortierter Reihenfolge vor den Hinweis stellen
-        zeigen.forEach(el => tk.querySelector('.tbox').insertBefore(el, w));
-        zeigen.forEach((el, i) => {
-          el.hidden = false;
-          if (i > 0) {
-            el.classList.add('tzweit');
-            // Gleicher Tag wie der Termin davor: Datum nicht wiederholen
-            if (el.dataset.tag === zeigen[i - 1].dataset.tag) el.querySelectorAll('.tdatum').forEach(x => x.hidden = true);
-          }
-        });
-        const letzter = zeigen[zeigen.length - 1];
-        const n = alle.slice(anzahl).filter(el => el.dataset.tag === letzter.dataset.tag).length;
-        if (n > 0) {
-          w.textContent = `+ ${n} ${n === 1 ? 'weiteres Konzert' : 'weitere Konzerte'} am ${letzter.querySelector('.tdatum').textContent.slice(0, 6)}`;
-          w.hidden = false;
-        }
-      };
-      zeige();
-      gross.addEventListener('change', zeige);
-    } else tk.remove();
+      .sort((a, b) => a.dataset.tag.localeCompare(b.dataset.tag) || (b.dataset.vor ? 1 : 0) - (a.dataset.vor ? 1 : 0)).slice(0, 3);
+    const kb = tk.querySelector('.kb');
+    alle.forEach((el, i) => {
+      tk.insertBefore(el, kb);
+      el.hidden = false;
+      // Gleicher Tag wie der Termin davor: Datum nicht wiederholen
+      if (i > 0 && el.dataset.tag === alle[i - 1].dataset.tag) el.querySelector('.tdatum').hidden = true;
+    });
   }
 
   // Laufband: Konzerte von heute und Meldungen bis zum Ablaufdatum zeigen

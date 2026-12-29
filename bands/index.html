@@ -6,11 +6,7 @@ title: Bluesszene
 {%- assign auswaerts = site.artikel | where: "rubrik", "Band" -%}
 {%- assign owl = site.artikel | where: "bandvorstellung", true | where_exp: "a", "a.rubrik != 'Band'" -%}
 {%- assign liste = auswaerts | concat: owl | sort: "date" | reverse -%}
-<div class="wrap page bands-seite">
-  <div class="tkopf">{% include seitenkopf.html seite="bands" %}</div>
-  {% include bands-reiter.html aktiv="bands" %}
-  {%- comment -%} Alle Bands gleich groß untereinander, die neueste oben; Suche und Region erst ab zehn Bands {%- endcomment -%}
-  <section class="verzeichnis bandliste">
+{%- capture filter -%}
     {% if liste.size >= 10 %}
     {%- assign laender = auswaerts | map: "bundesland" | compact | uniq | sort %}
     <form class="tfilter" id="vfilter" data-wort="Bands" role="search" hidden>
@@ -26,6 +22,12 @@ title: Bluesszene
       <p class="tf-anzahl" id="vf-anzahl" aria-live="polite"></p>
     </form>
     {% endif %}
+{%- endcapture -%}
+{%- capture reiter -%}{% include bands-reiter.html aktiv="bands" %}{%- endcapture -%}
+{% include seitenkopf.html seite="bands" reiter=reiter filter=filter %}
+<div class="bw ui">
+  {%- comment -%} Alle Bands gleich groß untereinander, die neueste oben; Suche und Region erst ab zehn Bands {%- endcomment -%}
+  <section class="verzeichnis bandliste">
     <ul id="vliste">
       {%- for e in liste %}
       {%- assign bb = e.bild | default: "" %}

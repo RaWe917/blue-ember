@@ -1,0 +1,123 @@
+/* Alle Übersichten: Alben, Wissenswertes, Bluesszene, Blues vor Ort, Archiv, Partner */
+h1,h2,h3,p{margin:0}
+a{color:inherit;text-decoration:none}
+.uk{background:var(--n2);color:var(--hellt);border-top:4px solid var(--creme);padding:26px 0 22px}
+.uk .bw{display:grid;grid-template-columns:auto 1fr;gap:12px 60px;align-items:end}
+.uk h1{overflow-wrap:anywhere;font:700 50px/1 var(--f-a);letter-spacing:-.012em}
+.reiter{display:flex;flex-wrap:wrap;gap:8px 34px;justify-self:end}
+.reiter a{font:700 23px/1.2 var(--f-a);color:var(--e);padding:6px 0 5px;border-bottom:3px solid transparent}
+.reiter a[aria-current],.reiter a:hover{color:var(--hellt);border-color:var(--o)}
+.reiter-hinweis{grid-column:1/3;font-size:18.5px;line-height:1.4;color:var(--hellg)}
+.ui{padding-top:36px;padding-bottom:64px}
+.zeilen{display:grid;grid-template-columns:1fr 1fr;gap:44px 48px;margin:0;padding:0;list-style:none}
+.zwi{grid-column:1/-1;margin:6px 0 -14px}
+.card{display:grid;grid-template-columns:230px 1fr;grid-template-rows:repeat(5,auto) 1fr;gap:0 26px;align-items:start}
+.card>*{grid-column:2}
+.card>a:first-child{grid-column:1;grid-row:1/8}
+.card img{width:100%;height:auto;border:1px solid #1a202c26}
+.rubrik{font:500 14.5px/1.3 var(--f-s);letter-spacing:.08em;text-transform:uppercase;color:var(--ed);margin-bottom:7px}
+.rubrik time{color:var(--g);letter-spacing:.02em;margin-left:8px}
+.rubrik .neu{color:#b54a12;font-weight:700}
+.rubrik .entdeckt::after,.rubrik .bald::after,.rubrik .neu::after{content:" ·"}
+.ueb .card:not(.angeheftet) .rubrik time,.ohne-rk .rk{display:none}
+.ohne-rk .rubrik time{margin-left:0}
+.card.ohne-bild:not(.angeheftet){display:flex;flex-direction:column;align-items:flex-start}
+.eins{grid-template-columns:1fr}
+.ohne-bild .more{align-self:flex-start;margin-top:auto;padding-top:12px}
+.card h3{font:700 27px/1.14 var(--f-a)}
+.album{font:italic 700 21px/1.25 var(--f-a);margin-top:3px}
+.meta{font-size:16px;line-height:1.35;color:var(--g);margin-top:6px}
+.mbr{display:none}
+.desc{font-size:18px;line-height:1.45;color:#3b3b37;margin-top:11px}
+.more{display:inline-flex;align-items:center;gap:6px;align-self:end;justify-self:start;margin-top:12px;font:500 18px/1.3 var(--f-s)}
+.more:hover{text-decoration:underline;text-underline-offset:4px}
+/* Monatsübersicht als dunkler Balken */
+.angeheftet{grid-column:1/3;grid-template:none/1fr auto;background:var(--n);color:var(--hellt);border-top:5px solid var(--o);padding:22px 30px 24px}
+.angeheftet>*{grid-column:1}
+.angeheftet h3{font-size:32px}
+.angeheftet .desc{color:var(--hellg);margin-top:5px}
+.angeheftet .rubrik{color:var(--e)}.angeheftet .rubrik time{color:var(--hellg)}
+.angeheftet .more{grid-column:2;grid-row:1/4;align-self:center;background:var(--kn);color:#fff;padding:14px 20px;margin:0 0 0 24px;font-size:19px}
+
+/* Bands und Veranstalter */
+.uk .tfilter{grid-column:1/3;grid-template-columns:1.6fr 1fr;margin-top:12px}
+.verzeichnis ul{list-style:none;margin:0;padding:0;columns:2;column-gap:48px}
+.verzeichnis .gr{margin:44px 0 10px}
+.verzeichnis li{break-inside:avoid;display:grid;grid-template-columns:1fr auto;gap:0 20px;align-items:center;border-bottom:1px solid #1d202530;padding:14px 0 15px}
+.vz-stadt{display:block;font-weight:500;font-size:16.5px;line-height:1.25;color:var(--ed)}
+.verzeichnis li>.vz-stadt,.verzeichnis li>strong{grid-column:1}
+.verzeichnis strong{display:block;font:700 23px/1.2 var(--f-a)}
+.verzeichnis a:hover,.head a:hover,.archiv a:hover{text-decoration:underline;text-underline-offset:4px}
+.vz-links{grid-column:2;grid-row:1/3;font-weight:500;font-size:18px}
+.vz-links a{display:block;padding:8px 0;text-decoration:underline;text-decoration-color:var(--o);text-underline-offset:4px}
+.vz-hinweis{max-width:860px;margin-top:34px;font-size:18px;color:var(--g)}
+.vz-hinweis a,.partner p a{color:var(--t);text-decoration:underline;text-decoration-color:var(--o);text-underline-offset:4px}
+.bandliste ul{columns:auto;display:grid;grid-template-columns:1fr 1fr;gap:36px 48px}
+.bandliste li{grid-template-columns:230px 1fr;gap:0 26px;align-items:start;border:0;padding:0}
+.bandliste li.ohne-bild{grid-template-columns:1fr}
+.bandliste img{width:100%;height:auto;aspect-ratio:3/2;object-fit:cover}
+.bandliste strong{font-size:27px;margin:3px 0 8px}
+.bandliste p{font-size:18px;line-height:1.45;color:#3b3b37}
+/* Blues vor Ort */
+.owl-termine{background:var(--n);color:var(--hellt);border-top:5px solid var(--o);padding:22px 30px 26px;margin-bottom:48px;display:grid;grid-template-columns:1fr auto;gap:16px 30px;align-items:center}
+.owl-termine .tkurz{display:none}
+.tlabel{font:700 32px/1.1 var(--f-a)}
+.owl-termine .more{grid-column:2;grid-row:1;margin:0;align-self:center;background:var(--kn);color:#fff;padding:13px 18px}
+.owl-termine ul{grid-column:1/3;list-style:none;margin:0;padding:18px 0 0;border-top:1px solid #ffffff33;display:grid;grid-template-columns:repeat(4,1fr);gap:26px}
+.owl-termine li span{display:block}
+.tdatum{font:700 20px/1.1 var(--f-a)}
+.tstadt{font-weight:500;font-size:17px;color:var(--e);margin-top:4px}
+.tname{font:700 21px/1.2 var(--f-a);margin:2px 0 3px}
+.owl-termine li a:hover .tname{text-decoration:underline;text-underline-offset:4px}
+.tort{font-size:16.5px;line-height:1.3;color:#c9c9c7}
+.owl-spalten{display:grid;grid-template-columns:1fr 1fr;gap:48px}
+.head{position:relative;margin-bottom:30px}
+.head .gr{font-size:38px}
+.head-unter,.head>a{position:absolute;right:0;bottom:16px;font-size:18px;color:var(--g)}
+.partner-owl{margin-top:54px}
+/* Archiv und Partner */
+.archiv>*{max-width:1000px}
+.archiv h2{position:relative;font:700 32px/1 var(--f-a);padding-bottom:12px;border-bottom:1px solid #1a202c80;margin:0}
+.archiv h2::after{content:"";position:absolute;left:0;bottom:-2px;width:90px;height:4px;background:var(--o)}
+.archiv ul+h2{margin-top:44px}
+.archiv ul{list-style:none;margin:0;padding:0}
+.archiv li{display:flex;justify-content:space-between;gap:24px;align-items:baseline;border-bottom:1px solid #1d202526;padding:12px 0}
+.archiv li a{font:700 21px/1.25 var(--f-a)}
+.rubrik-klein{flex:none;font-size:17px;color:var(--ed)}
+.partner{list-style:none;margin:0;padding:0;max-width:1000px}
+.partner li{display:grid;grid-template-columns:230px 1fr;gap:34px;align-items:center;padding:0 0 34px}
+.partner h3{font:700 30px/1.15 var(--f-a);margin-bottom:10px}
+.partner p+p{margin-top:12px}
+
+@media (max-width:1200px){.card:not(.angeheftet){grid-template-columns:170px 1fr;gap:0 20px}.zeilen{gap:36px 32px}.card h3{font-size:24px}}
+@media (max-width:1000px){.bandliste ul,.owl-spalten{grid-template-columns:1fr}.owl-termine ul{grid-template-columns:1fr 1fr}.zeilen{grid-template-columns:1fr}.angeheftet{grid-column:1}}
+@media (max-width:800px){
+  .uk{padding:18px 0 16px}.uk .bw{display:block}.uk h1{font-size:min(42px,11.4vw)}
+  .reiter{justify-self:auto;gap:4px 22px;margin:8px 0 12px}.reiter a{font-size:21px;padding:8px 0 5px}
+  .reiter-hinweis{font-size:17.5px;margin-top:6px}
+  .ui{padding-top:22px;padding-bottom:44px}
+  .zeilen{gap:30px}
+  .card:not(.angeheftet){grid-template-columns:42% 1fr;gap:0 16px;grid-template-rows:auto auto auto 1fr auto auto;border-bottom:1px solid #1d202530;padding-bottom:26px}
+  .card>a:first-child{grid-row:1/5}
+  .rubrik{font-size:13px}.rubrik time{display:block;margin:0}
+  .card h3{font-size:22px}.album{font-size:18.5px}
+  .card:not(.angeheftet) .desc,.card:not(.angeheftet) .more{grid-column:1/3}
+  .angeheftet{display:block;margin:0 -16px;padding:18px 16px 22px}
+  .angeheftet h3{font-size:27px}
+  .angeheftet .more{margin:14px 0 0;padding:12px 18px}
+  .uk .tfilter{margin-top:16px}
+  .verzeichnis ul{columns:1}
+  .bandliste ul{columns:auto}
+  .bandliste li{grid-template-columns:42% 1fr;gap:0 16px}
+  .bandliste strong{font-size:22px}
+  .owl-termine{display:block;margin:0 -16px 36px;padding:18px 16px 22px}
+  .tlabel{display:block;font-size:27px;margin-bottom:14px}
+  .owl-termine ul{gap:20px 16px}
+  .owl-termine .more{margin-top:20px}
+  .head .gr{font-size:32px}
+  .head-unter,.head>a{position:static;display:block;margin-top:10px}
+  .archiv li{display:block}
+  .rubrik-klein{display:block;font-size:16px}
+  .partner li{grid-template-columns:1fr;gap:16px}
+  .plogo img{max-width:200px}
+}

@@ -1,0 +1,38 @@
+# Umkreissuche im Terminkalender: Sobald neue Termine dazukommen, bekommt jede neue Stadt
+# ihre Koordinaten (_data/orte.yml). Einzelheiten stehen in _werkzeuge/orte.py.
+name: Orte für die Umkreissuche
+on:
+  push:
+    branches: [main]
+    paths:
+      - "_termine/**"
+      - "_data/orte-zusatz.yml"
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+concurrency:
+  group: orte
+  cancel-in-progress: false
+jobs:
+  orte:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python _werkzeuge/orte.py
+      - name: Änderungen speichern
+        run: |
+          git add _data/orte.yml
+          if git diff --cached --quiet; then echo "Nichts zu tun."; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898699+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Koordinaten für neue Orte"
+          git pull --rebase
+          git push
+          sleep 20
+          gh api -X POST repos/${{ github.repository }}/pages/builds
+        env:
+          GH_TOKEN: ${{ github.token }}

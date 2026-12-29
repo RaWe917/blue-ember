@@ -4,21 +4,8 @@ title: Veranstalter
 ---
 {%- comment -%} Rubrik „Veranstalter“: Clubs, Vereine und Festivals stellen sich vor, nach Stadt sortiert {%- endcomment -%}
 {%- assign liste = site.artikel | where: "rubrik", "Veranstalter" | sort: "stadt" -%}
-<div class="wrap page bands-seite">
-  <div class="tkopf">{% include seitenkopf.html seite="bands" %}</div>
-  {% include bands-reiter.html aktiv="veranstalter" %}
-  {% if liste.size > 0 %}
-  <ul class="zeilen wissen">
-    {% for e in liste %}{% include karte-artikel.html e=e ganz=true %}{% endfor %}
-  </ul>
-  {% endif %}
-  {%- comment -%} Verzeichnis aus _data/veranstalter.yml; wer eine eigene Vorstellung hat (gleicher Name), wird dorthin verlinkt {%- endcomment -%}
-  {%- assign alle = site.data.veranstalter.veranstalter | sort: "stadt" -%}
-  {%- assign heute = site.time | date: "%Y-%m-%d" -%}
-  {%- assign kommende = "" | split: "" -%}
-  {%- for t in site.termine -%}{%- assign tag = t.bis | default: t.datum | date: "%Y-%m-%d" -%}{%- if tag >= heute -%}{%- assign kommende = kommende | push: t -%}{%- endif -%}{%- endfor -%}
-  <section class="verzeichnis">
-    {% if liste.size > 0 %}<h2>Alle Veranstalter</h2>{% endif %}
+{%- assign alle = site.data.veranstalter.veranstalter | sort: "stadt" -%}
+{%- capture filter -%}
     {%- assign laender = alle | map: "bundesland" | compact | uniq | sort %}
     <form class="tfilter" id="vfilter" role="search" hidden>
       <label class="tf-feld tf-such"><span>Suche</span><input type="search" id="vf-suche" placeholder="Name oder Stadt"></label>
@@ -32,6 +19,21 @@ title: Veranstalter
       </select></label>
       <p class="tf-anzahl" id="vf-anzahl" aria-live="polite"></p>
     </form>
+{%- endcapture -%}
+{%- capture reiter -%}{% include bands-reiter.html aktiv="veranstalter" %}{%- endcapture -%}
+{% include seitenkopf.html seite="bands" reiter=reiter filter=filter %}
+<div class="bw ui">
+  {% if liste.size > 0 %}
+  <ul class="zeilen">
+    {% for e in liste %}{% include karte-artikel.html e=e ganz=true %}{% endfor %}
+  </ul>
+  {% endif %}
+  {%- comment -%} Verzeichnis aus _data/veranstalter.yml; wer eine eigene Vorstellung hat (gleicher Name), wird dorthin verlinkt {%- endcomment -%}
+  {%- assign heute = site.time | date: "%Y-%m-%d" -%}
+  {%- assign kommende = "" | split: "" -%}
+  {%- for t in site.termine -%}{%- assign tag = t.bis | default: t.datum | date: "%Y-%m-%d" -%}{%- if tag >= heute -%}{%- assign kommende = kommende | push: t -%}{%- endif -%}{%- endfor -%}
+  <section class="verzeichnis">
+    {% if liste.size > 0 %}<h2 class="gr">Alle Veranstalter</h2>{% endif %}
     <ul id="vliste">
       {%- for v in alle %}
       {%- comment -%} Der Link „Termine“ erscheint nur, wenn die Suchwörter in kommenden Terminen dieser Stadt vorkommen {%- endcomment -%}

@@ -3,8 +3,8 @@ layout: default
 title: Alle Bandvorstellungen
 sitemap: false
 ---
-<div class="wrap page owl-seite owl-alle">
-  <nav class="krumen" aria-label="Brotkrumen"><a href="{{ '/region-owl/' | relative_url }}">Blues vor Ort</a><span>/</span>Alle Bandvorstellungen</nav>
-  <div class="tkopf"><h1>Alle Bandvorstellungen</h1></div>
-  {% include artikelliste.html rubrik="Region OWL" band="nur" klasse="zeilen wissen" %}
+{% include seitenkopf.html titel="Alle Bandvorstellungen" unter="Blues vor Ort · Region OWL" %}
+<div class="bw ui ohne-rk">
+  {% include artikelliste.html rubrik="Region OWL" band="nur" %}
+  <p class="zurueck"><a class="more" href="{{ '/region-owl/' | relative_url }}">Zurück zu Blues vor Ort {% include pfeil.html %}</a></p>
 </div>

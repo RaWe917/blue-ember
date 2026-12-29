@@ -3,7 +3,7 @@
 {%- if include.band == "nur" -%}{%- assign liste = liste | where: "bandvorstellung", true -%}{%- elsif include.band == "ohne" -%}{%- assign liste = liste | where_exp: "a", "a.bandvorstellung != true" -%}{%- endif -%}
 {%- assign oben = liste | where: "angeheftet", true -%}{%- assign rest = liste | where_exp: "a", "a.angeheftet != true" -%}{%- assign liste = oben | concat: rest -%}
 {% if liste.size > 0 %}
-<ul class="cards {{ include.klasse | default: 'recs' }}" style="margin-top:24px">
+<ul class="zeilen{% if include.klasse %} {{ include.klasse }}{% endif %}">
   {%- if include.anzahl -%}{%- assign liste = liste | slice: 0, include.anzahl -%}{%- endif -%}
   {% for e in liste %}{% include karte-artikel.html e=e %}{% endfor %}
 </ul>

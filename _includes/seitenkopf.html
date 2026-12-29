@@ -1,3 +1,8 @@
-{%- assign sk = site.data.seiten[include.seite] -%}
-<h1>{{ sk.titel }}</h1>
-{% if sk.untertitel and sk.untertitel != "" %}<p class="lead" style="margin:0">{{ sk.untertitel }}</p>{% endif %}
+{%- comment -%} Grauer Seitenkopf: Titel und Untertitel aus _data/seiten.yml (oder titel/unter direkt), dazu Reiter und Suchfelder {%- endcomment -%}
+{%- assign sk = site.data.seiten[include.seite] -%}{%- assign skt = include.titel | default: sk.titel -%}{%- assign sku = include.unter | default: sk.untertitel -%}
+<section class="uk"><div class="bw">
+  <h1>{{ skt }}</h1>
+  {% if include.reiter %}{{ include.reiter }}{% endif %}
+  {% if sku and sku != "" %}<p class="reiter-hinweis">{{ sku }}</p>{% endif %}
+  {% if include.filter %}{{ include.filter }}{% endif %}
+</div></section>

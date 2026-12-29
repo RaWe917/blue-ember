@@ -1,0 +1,8 @@
+{%- comment -%} YouTube mit zwei Klicks: lädt erst nach Einwilligung (main.js) {%- endcomment -%}
+<div class="yt" data-yt="{{ page.youtube | escape }}"{% if page.youtube_vorschau and page.youtube_vorschau != "" %} style="background-image:url('{{ page.youtube_vorschau | relative_url }}')"{% endif %}>
+  <button type="button"><span class="play" aria-hidden="true"></span>
+    <strong class="yt-titel">Video laden und abspielen</strong>
+    <small>Mit diesem Klick willigst du ein, dass das Video von YouTube (Google) geladen wird. Dabei werden personenbezogene Daten wie deine IP-Adresse an YouTube übertragen. Zudem können Cookies gesetzt und Informationen auf deinem Endgerät gespeichert oder ausgelesen werden.</small>
+    <a class="yt-info" href="{{ '/datenschutz/' | relative_url }}">Weitere Informationen in der Datenschutzerklärung.</a>
+  </button>
+</div>

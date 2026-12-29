@@ -3,77 +3,107 @@ layout: default
 title: Startseite
 ---
 {%- assign s = site.data.startseite -%}{%- assign heute0 = site.time | date: "%Y-%m-%d" -%}
-{%- comment -%} Aufmacher: Beitrag mit Häkchen „Aufmacher“ (der neueste davon), sonst die neueste Albumvorstellung {%- endcomment -%}
-{%- assign am = site.artikel | where: "aufmacher", true | sort: "date" | last -%}
-{%- unless am -%}{%- assign am = site.artikel | where: "rubrik", "Album" | sort: "date" | last -%}{%- endunless -%}
-{%- assign am_url = am.url -%}
-<div class="wrap">
-  {%- if am -%}{%- assign am_album = false -%}{%- if am.kuenstler and am.kuenstler != "" -%}{%- assign am_album = true -%}{%- endif -%}
-  {%- if am.kartenbild and am.kartenbild != "" -%}{%- assign am_bild = am.kartenbild -%}{%- else -%}{%- assign am_bild = am.bild -%}{%- endif -%}
-  <article class="aufmacher">
-    <a class="am-bild" href="{{ am.url | relative_url }}"><img src="{% include kartenbild.html bild=am_bild gross=true %}" alt="{% if am_album %}{% if am.bildnachweis contains "Blue Ember Symbolbild" %}Symbolbild{% else %}Cover{% endif %}: {{ am.kuenstler | escape }} – {{ am.title | escape }}{% endif %}">{% if am.bildnachweis contains "Blue Ember Symbolbild" %}<span class="am-unterschrift">Blue Ember Symbolbild</span>{% elsif am.bildnachweis contains "Symbolbild" %}<span class="am-hinweis">Symbolbild</span>{% endif %}</a>
-    <div class="am-text">
-      <p class="am-kicker">{% if am.entdeckung == true %}Entdeckung{% elsif am.wegweisend == true %}Wegweisend{% elsif am.kurz == true %}Kurz vorgestellt{% elsif am.rubrik == "Anderes" %}{{ site.data.seiten.anderes.titel }}{% elsif am.rubrik == "Band" %}Bandvorstellung{% elsif am.rubrik == "Hörtipp" %}Hörtipp fürs Wochenende{% else %}{{ am.rubrik }}{% endif %} · {{ am.date | date: "%d.%m.%Y" }}</p>
-      <h1><a href="{{ am.url | relative_url }}">{% if am.artikel_titel and am.artikel_titel != "" %}{{ am.artikel_titel }}{% elsif am_album %}{{ am.kuenstler }}{% else %}{{ am.title }}{% endif %}</a></h1>
-      {% if am_album and am.artikel_titel and am.artikel_titel != "" %}<p class="am-kuenstler">{{ am.kuenstler }}</p><p class="am-album">{{ am.title }}</p>{% elsif am_album %}<p class="am-album">{{ am.title }}</p>{% endif %}
-      {% if am.kurztext %}<p class="am-kurz">{{ am.kurztext }}</p>{% endif %}
-      <a class="am-mehr" href="{{ am.url | relative_url }}">{% if am_album %}Zur Rezension{% else %}Weiterlesen{% endif %}</a>
-    </div>
-  </article>
-  {%- endif %}
-
-  <div class="tiles">
-    {% for k in s.kacheln %}
-    <a class="tile" href="{% include link.html url=k.link %}"><span><strong>{{ k.titel }}{% include rubrik-symbol.html nr=forloop.index %}</strong>{% if k.link == "/termine/" %}{% include termin-anzahl.html text=k.untertitel %}{% else %}<em>{{ k.untertitel }}</em>{% endif %}</span></a>
-    {% endfor %}
+{%- comment -%} AUFMACHER: bis zu drei Beiträge zum Umschalten (Punkte). Zuerst Beiträge mit Häkchen „Aufmacher“ (die neuesten), dann die neuesten Albumvorstellungen {%- endcomment -%}
+{%- assign amh = site.artikel | where: "aufmacher", true | sort: "date" | reverse -%}
+{%- assign ama = site.artikel | where: "rubrik", "Album" | where_exp: "a", "a.aufmacher != true" | sort: "date" | reverse -%}
+{%- assign aml = amh | concat: ama -%}
+{%- comment -%} schon vergebene Beiträge, damit nichts doppelt erscheint {%- endcomment -%}
+{%- assign weg = "|" -%}{%- for a in aml limit: 1 -%}{%- assign weg = weg | append: a.url | append: "|" -%}{%- endfor -%}
+{%- comment -%} FOTOBERICHT: der neueste Beitrag mit Häkchen „Fotobericht“ und eigenem Hochformat-Foto {%- endcomment -%}
+{%- assign fbl = site.artikel | where: "fotobericht", true | where_exp: "a", "a.fotobericht_bild" | sort: "date" | reverse -%}{%- assign fb = fbl | first -%}
+{%- if fb -%}{%- assign weg = weg | append: fb.url | append: "|" -%}{%- endif -%}
+{%- comment -%} HÖRTIPP: neben dem Aufmacher, von seinem Datum 12 Uhr bis Montag 0 Uhr (main.js); sonst steht dort der neueste Beitrag aus „Wissenswertes“ {%- endcomment -%}
+{%- assign tipp = site.artikel | where: "rubrik", "Hörtipp" | sort: "date" | last -%}
+{%- assign wl = site.artikel | where: "rubrik", "Wissenswertes" | where_exp: "a", "a.nicht_startseite != true" | sort: "date" | reverse -%}{%- assign ws = nil -%}
+{%- for a in wl -%}{%- assign u = a.url | prepend: "|" | append: "|" -%}{%- unless weg contains u -%}{%- assign ws = a -%}{%- break -%}{%- endunless -%}{%- endfor -%}
+{%- if ws -%}{%- assign weg = weg | append: ws.url | append: "|" -%}{%- endif -%}
+{%- comment -%} NEW RELEASES: Einträge aus der neuesten Monatsübersicht, die schon etwas Erschienenes enthält (jüngste zuerst) {%- endcomment -%}
+{%- assign nrl = site.artikel | where: "rubrik", "Neuerscheinung" | where: "angeheftet", true | sort: "date" | reverse -%}
+{%- if nrl.size < 2 -%}{%- assign nrl2 = site.artikel | where: "rubrik", "Neuerscheinung" | where_exp: "a", "a.angeheftet != true" | sort: "date" | reverse -%}{%- assign nrl = nrl | concat: nrl2 -%}{%- endif -%}
+{%- assign nr = nil -%}{%- assign nre = "" | split: "" -%}
+{%- for a in nrl -%}{%- unless a.title contains "Neuerscheinungen im" -%}{%- continue -%}{%- endunless -%}
+  {%- assign c = a.content -%}{%- unless c contains "<li>" -%}{%- assign c = c | markdownify -%}{%- endunless -%}
+  {%- assign c = c | split: ">Vorankündigungen<" | first -%}{%- assign neu = c | split: ">Neu aufgelegt<" -%}
+  {%- assign l1 = neu[0] | split: "<li>" -%}{%- assign l2 = "" | split: "" -%}{%- if neu.size > 1 -%}{%- assign l2 = neu[1] | split: "<li>" -%}{%- endif -%}
+  {%- capture z -%}{%- for x in l1 reversed -%}{%- unless forloop.last -%}{%- assign y = x | split: "<strong>" -%}{%- if y.size > 1 -%}{{ y[1] | split: "</strong>" | first }}@@{%- endif -%}{%- endunless -%}{%- endfor -%}{%- for x in l2 reversed -%}{%- unless forloop.last -%}{%- assign y = x | split: "<strong>" -%}{%- if y.size > 1 -%}{{ y[1] | split: "</strong>" | first }}@@{%- endif -%}{%- endunless -%}{%- endfor -%}{%- endcapture -%}
+  {%- assign nre = z | split: "@@" -%}{%- if nre.size > 0 -%}{%- assign nr = a -%}{%- break -%}{%- endif -%}
+{%- endfor -%}
+<section class="held">
+  <div class="buehne" id="buehne">
+    {%- for a in aml limit: 3 -%}{%- assign alb = false -%}{%- if a.kuenstler and a.kuenstler != "" -%}{%- assign alb = true -%}{%- endif -%}
+    {%- comment -%} Fotos füllen die Fläche, Albumcover stehen immer ganz und unbeschnitten {%- endcomment -%}
+    {%- assign quer = true -%}{%- if alb or a.bild_seitlich -%}{%- unless a.bildnachweis contains "Foto" or a.bildnachweis contains "foto" -%}{%- assign quer = false -%}{%- endunless -%}{%- endif -%}{%- if forloop.first -%}{%- assign tg = "h1" -%}{%- else -%}{%- assign tg = "h2" -%}{%- endif -%}
+    <article class="fo{% if quer %} quer{% endif %}"{% unless forloop.first %} hidden{% endunless %}>
+      <a class="fo-bild" href="{{ a.url | relative_url }}" tabindex="-1" aria-hidden="true"><img src="{% if forloop.first %}{{ a.bild | relative_url }}{% else %}{% include kartenbild.html bild=a.bild gross=true %}{% endif %}" alt=""{% unless forloop.first %} loading="lazy"{% endunless %}></a>
+      <div class="ht">
+        <b class="kk">{% include kicker.html e=a %}</b>
+        <{{ tg }}><a href="{{ a.url | relative_url }}">{% if a.artikel_titel and a.artikel_titel != "" %}{{ a.artikel_titel | remove: "Wegweisende Alben: " }}{% elsif alb %}{{ a.kuenstler }}{% else %}{{ a.title }}{% endif %}</a></{{ tg }}>
+        {% if alb %}<p><strong>{{ a.kuenstler }}</strong><em>{{ a.title }}</em></p>{% else %}<p>{{ a.kurztext }}</p>{% endif %}
+        <a class="kn" href="{{ a.url | relative_url }}">{% if alb %}Zur Rezension{% else %}Zum Beitrag{% endif %}</a>
+      </div>
+      {% if quer and a.bildnachweis and a.bildnachweis != "" %}<small class="nw">{{ a.bildnachweis }}</small>{% endif %}
+    </article>
+    {%- endfor -%}
+    {% if aml.size > 1 %}<div class="pkt" role="group" aria-label="Aufmacher wählen">{% for a in aml limit: 3 %}<button type="button" aria-label="Aufmacher {{ forloop.index }}: {{ a.kuenstler | default: a.title | escape }}"{% if forloop.first %} aria-current="true"{% endif %}></button>{% endfor %}</div>{% endif %}
   </div>
-
-  {%- comment -%} Laufband/Hinweiszeile: Konzerte von heute (automatisch) + Meldungen aus dem CMS (bis Datum) {%- endcomment -%}
-  <div class="ticker{% if s.laufband_bewegt %} bewegt{% endif %}" id="ticker" hidden>
-    <span class="tk-label">Aktuell</span>
-    <div class="tk-track"><div class="tk-inner">
-      {%- assign tsort = site.termine | sort: "datum" -%}{%- for t in tsort -%}{%- assign tag = t.datum | date: "%Y-%m-%d" -%}{%- if tag >= heute0 -%}
-      <a class="tk-item" data-heute="{{ tag }}" href="{{ '/termine/' | relative_url }}" hidden>Heute: {{ t.title }}{% if t.stadt and t.stadt != "" %}, {{ t.stadt }}{% endif %}{% if t.uhrzeit and t.uhrzeit != "" %}, {{ t.uhrzeit }}{% endif %}</a>
-      {%- endif -%}{%- endfor -%}
-      {%- for m in s.laufband -%}{%- if m.text and m.text != "" -%}
-      {% if m.link and m.link != "" %}<a class="tk-item" href="{% include link.html url=m.link %}"{% else %}<span class="tk-item"{% endif %}{% if m.bis %} data-bis="{{ m.bis | date: '%Y-%m-%d' }}"{% endif %}>{{ m.text }}{% if m.link and m.link != "" %}</a>{% else %}</span>{% endif %}
-      {%- endif -%}{%- endfor -%}
-    </div></div>
+  <div class="neben">
+    {% if nr %}<section class="rel">
+      <b class="kk">{{ nr.title | remove: "Neuerscheinungen im " }}</b>
+      <h2><a href="{{ nr.url | relative_url }}">New Releases</a></h2>
+      <ul>{% for x in nre limit: 4 %}{% assign y = x | split: " – " %}<li><strong>{{ y[0] }}</strong> <em>{{ y[1] | split: " (" | first }}</em></li>{% endfor %}</ul>
+      <a class="zu" href="{{ nr.url | relative_url }}">Alle Neuerscheinungen {% include pfeil-lang.html %}</a>
+    </section>{% endif %}
+    {% if ws %}<article class="klein" data-platz4><a{% unless ws.bild and ws.bild != "" %} class="ohne"{% endunless %} href="{{ ws.url | relative_url }}">{% if ws.bild and ws.bild != "" %}<img src="{% include kartenbild.html bild=ws.bild %}" alt="">{% endif %}<span><b class="kk">{% include kicker.html e=ws %}</b><strong>{{ ws.title }}</strong><em>{{ ws.kurztext }}</em></span></a></article>{% endif %}
+    {% if tipp %}<article class="klein" data-tipp="{{ tipp.date | date: '%Y-%m-%d' }}" hidden><a href="{{ tipp.url | relative_url }}"><img src="{% if tipp.cover and tipp.cover != '' %}{% include kartenbild.html bild=tipp.cover %}{% else %}{% include kartenbild.html bild='/assets/img/hoertipp-stempel.png' %}{% endif %}" alt=""><span><b class="kk">Hörtipp fürs Wochenende</b><strong>{{ tipp.kuenstler }}: {{ tipp.title }}</strong><em>{{ tipp.kurztext }}</em></span></a></article>{% endif %}
   </div>
+</section>
 
-  <section id="aktuelles">
-    <div class="head">
-      <h2>{{ site.data.seiten.aktuelles.titel }}</h2>
-      <a href="{{ '/aktuelles/' | relative_url }}">Alle Artikel {% include pfeil.html %}</a>
-    </div>
-    <ul class="cards recs">
-      {%- comment -%} Hörtipp: nur der neueste, sichtbar ab seinem Datum 12 Uhr bis Montag 0 Uhr, direkt nach den angehefteten Karten (Steuerung in main.js) {%- endcomment -%}
-      {% assign tipps = site.artikel | where: "rubrik", "Hörtipp" | sort: "date" | reverse %}{% assign tipp1 = tipps.first %}
-      {% assign liste = site.artikel | where_exp: "a", "a.rubrik != 'Hörtipp'" | where_exp: "a", "a.url != am_url" | where_exp: "a", "a.nicht_startseite != true" | sort: "date" | reverse %}{% assign oben = liste | where: "angeheftet", true %}{% assign rest = liste | where_exp: "a", "a.angeheftet != true" %}{% assign liste = oben | concat: rest %}
-      {% if tipps.size > 0 and oben.size == 0 %}{% include karte-artikel.html e=tipp1 tipp=true %}{% endif %}
-      {% for k in liste limit: 3 %}{% include karte-artikel.html e=k platz=forloop.index %}{% if tipps.size > 0 and forloop.index == oben.size %}{% include karte-artikel.html e=tipp1 tipp=true %}{% endif %}{% endfor %}
-      {%- assign heute = site.time | date: "%Y-%m-%d" -%}
-      {%- assign termine = site.termine | sort: "datum" -%}
-      <li class="card tkarte" id="tkarte">
-        <a class="tbox" href="{{ '/termine/' | relative_url }}">
-          <span class="tkurz">In Kürze</span>
-          <span class="tlabel">Blues erleben</span>
-          {% for t in termine %}{% assign tag = t.datum | date: "%Y-%m-%d" %}{% if tag >= heute %}
-          <span class="tnext" data-tag="{{ tag }}"{% if t.vorziehen %} data-vor="1"{% endif %} hidden>
-            <span class="tdatum">{{ t.datum | date: "%d.%m.%Y" }}</span>
-            {% if t.stadt and t.stadt != "" %}<span class="tstadt">{{ t.stadt }}</span>{% endif %}
-            <span class="tname">{{ t.title }}</span>
-            {% if t.ort and t.ort != "" %}<span class="tort">{{ t.ort }}{% if t.uhrzeit and t.uhrzeit != "" %} · {{ t.uhrzeit }}{% endif %}</span>{% endif %}
-          </span>
-          {% endif %}{% endfor %}
-          <span class="tweitere" hidden></span>
-          <span class="more">Alle Termine {% include pfeil.html %}</span>
-        </a>
-      </li>
-      {% for e in liste offset: 3 limit: 3 %}{% include karte-artikel.html e=e %}{% endfor %}
-      {%- comment -%} Nur am PC: dritte Reihe mit vier weiteren Artikeln {%- endcomment -%}
-      {% for e in liste offset: 6 limit: 3 %}{% include karte-artikel.html e=e extra=true %}{% endfor %}
-    </ul>
-  </section>
-</div>
+{%- comment -%} Laufband „Aktuell“: Konzerte von heute (automatisch) + Meldungen aus dem CMS (bis Datum) {%- endcomment -%}
+<div class="ticker{% if s.laufband_bewegt %} bewegt{% endif %}" id="ticker" hidden><div class="bw">
+  <span class="tk-label">Aktuell</span>
+  <div class="tk-track"><div class="tk-inner">
+    {%- assign tsort = site.termine | sort: "datum" -%}{%- for t in tsort -%}{%- assign tag = t.datum | date: "%Y-%m-%d" -%}{%- if tag >= heute0 -%}
+    <a class="tk-item" data-heute="{{ tag }}" href="{{ '/termine/' | relative_url }}" hidden>Heute: {{ t.title }}{% if t.stadt and t.stadt != "" %}, {{ t.stadt }}{% endif %}{% if t.uhrzeit and t.uhrzeit != "" %}, {{ t.uhrzeit }}{% endif %}</a>
+    {%- endif -%}{%- endfor -%}
+    {%- for m in s.laufband -%}{%- if m.text and m.text != "" -%}
+    {% if m.link and m.link != "" %}<a class="tk-item" href="{% include link.html url=m.link %}"{% else %}<span class="tk-item"{% endif %}{% if m.bis %} data-bis="{{ m.bis | date: '%Y-%m-%d' }}"{% endif %}>{{ m.text }}{% if m.link and m.link != "" %}</a>{% else %}</span>{% endif %}
+    {%- endif -%}{%- endfor -%}
+  </div></div>
+</div></div>
 
+<section class="bw beitraege" id="aktuelles">
+  <h2 class="gr">{{ site.data.seiten.aktuelles.titel }}<a class="ne" href="{{ '/aktuelles/' | relative_url }}">Alle Beiträge {% include pfeil-lang.html %}</a></h2>
+  <div class="drei">
+    {%- assign liste = site.artikel | where_exp: "a", "a.rubrik != 'Hörtipp'" | where_exp: "a", "a.angeheftet != true" | where_exp: "a", "a.nicht_startseite != true" | sort: "date" | reverse -%}{%- assign n = 0 -%}
+    {%- for e in liste -%}{%- assign u = e.url | prepend: "|" | append: "|" -%}{%- if weg contains u -%}{%- continue -%}{%- endif -%}{%- assign n = n | plus: 1 -%}{%- if n > 4 -%}{%- break -%}{%- endif -%}
+    {%- assign alb = false -%}{%- if e.kuenstler and e.kuenstler != "" -%}{%- assign alb = true -%}{%- endif -%}{%- if e.kartenbild and e.kartenbild != "" -%}{%- assign eb = e.kartenbild -%}{%- else -%}{%- assign eb = e.bild -%}{%- endif -%}
+    <article class="be b{{ n }}">
+      {% if eb and eb != "" %}<a class="bi{% if alb or e.bild_seitlich or e.rubrik == "In eigener Sache" %} c{% endif %}" href="{{ e.url | relative_url }}" tabindex="-1" aria-hidden="true"><img src="{% include kartenbild.html bild=eb gross=true %}" alt="" loading="lazy"></a>{% endif %}
+      <b class="kk">{% include kicker.html e=e %}</b>
+      <h3><a href="{{ e.url | relative_url }}">{% if alb %}{{ e.kuenstler }}: {% endif %}{{ e.title }}</a></h3>
+      {% if e.kurztext %}<p>{{ e.kurztext }}</p>{% endif %}
+      <a class="ml" href="{{ e.url | relative_url }}">Mehr lesen {% include pfeil-lang.html %}</a>
+    </article>
+    {%- endfor -%}
+    {% if fb %}<article class="gross">
+      <img src="{{ fb.fotobericht_bild | relative_url }}" alt="">
+      {% if fb.fotobericht_nachweis and fb.fotobericht_nachweis != "" %}<small>{{ fb.fotobericht_nachweis }}</small>{% endif %}
+      <div><b class="kk">{% include kicker.html e=fb %}</b><h3><a href="{{ fb.url | relative_url }}">{{ fb.title }}</a></h3><p>{{ fb.kurztext }}</p><a class="ml" href="{{ fb.url | relative_url }}">Mehr lesen {% include pfeil-lang.html %}</a></div>
+    </article>{% endif %}
+    <aside class="erl{% unless fb %} allein{% endunless %}" id="tkarte">
+      <b class="kk">In Kürze</b>
+      <h2>Blues erleben</h2>
+      {%- for t in tsort -%}{%- assign tag = t.datum | date: "%Y-%m-%d" -%}{%- if tag >= heute0 -%}
+      <a class="tnext" data-tag="{{ tag }}"{% if t.vorziehen %} data-vor="1"{% endif %} href="{{ '/termine/' | relative_url }}" hidden><span class="tdatum">{{ t.datum | date: "%d.%m.%Y" }}</span>{% if t.stadt and t.stadt != "" %}<span class="tstadt">{{ t.stadt }}</span>{% endif %}<span class="tname">{{ t.title }}</span>{% if t.ort and t.ort != "" %}<span class="tort">{{ t.ort }}{% if t.uhrzeit and t.uhrzeit != "" %} · {{ t.uhrzeit }}{% endif %}</span>{% endif %}</a>
+      {%- endif -%}{%- endfor -%}
+      <div class="kb"><p>Suche nach Künstler, Club, Region oder im Umkreis deines Ortes.</p><a class="kn" href="{{ '/termine/' | relative_url }}">{% include termin-anzahl.html %}</a></div>
+    </aside>
+  </div>
+</section>
+
+<section class="streifen"><div class="bw alben">
+  <div class="al-links"><h2 class="gr">Alben</h2><nav class="awl" aria-label="Alben"><a href="{{ '/alben/' | relative_url }}">Alle</a><a href="{{ '/neuerscheinungen/' | relative_url }}">Neu</a><a href="{{ '/wegweisende-alben/' | relative_url }}">Wegweisend</a></nav></div>
+  <ul>{%- assign al = site.artikel | where: "rubrik", "Album" | sort: "date" | reverse -%}{%- assign z = 0 -%}{%- for e in al -%}{%- if e.bildnachweis contains "Pressefoto" or e.bildnachweis contains "Symbolbild" or z == 4 -%}{%- continue -%}{%- endif -%}{%- assign z = z | plus: 1 -%}
+    <li><a href="{{ e.url | relative_url }}"><img src="{% include kartenbild.html bild=e.bild gross=true %}" alt="Cover: {{ e.kuenstler | escape }} – {{ e.title | escape }}" loading="lazy"><strong>{{ e.kuenstler }}</strong><em>{{ e.title }}</em></a></li>{%- endfor -%}
+  </ul>
+</div></section>
