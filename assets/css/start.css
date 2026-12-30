@@ -204,3 +204,4 @@ a.tk-item:hover{color:var(--e)}
 .ht .kn:hover,.rel .kn:hover{color:#fff}
 .fo .ht .kn{text-shadow:0 1px 3px #0009}
 @media (min-width:801px){.fo:not(.quer) .ht .kn{text-shadow:0 1px 3px #0009}}
+.rel h2 .zus{display:inline-block}
