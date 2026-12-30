@@ -1,0 +1,4 @@
+{%- comment -%} Neuerscheinungen in den Übersichten (Alben, Neueste Beiträge): drei Alben und ein Knopf mit der Zahl der weiteren {%- endcomment -%}
+{%- include neuerscheinungen-daten.html -%}
+{% if nr %}<li class="nm"><h2 class="gr">{{ nrm }}</h2>
+  <ul>{% for x in nre limit: 3 %}{% assign y = x | split: " – " %}<li><strong>{{ y[0] }}</strong><em>{{ y[1] | split: " (" | first }}</em></li>{% endfor %}<li><a class="kn" href="{{ nrz | relative_url }}">{% if nrw > 0 %}{{ nrw }} weitere ansehen{% else %}Zur Monatsübersicht{% endif %} {% include pfeil.html %}</a></li></ul></li>{% endif %}

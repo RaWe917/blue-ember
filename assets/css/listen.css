@@ -42,6 +42,24 @@ a{color:inherit;text-decoration:none}
 .angeheftet .rubrik{color:var(--e)}.angeheftet .rubrik time{color:var(--hellg)}
 .angeheftet .more{grid-column:2;grid-row:1/4;align-self:center;background:var(--kn);color:#fff;padding:14px 20px;margin:0 0 0 24px;font-size:19px}
 
+/* Neuerscheinungen: drei Alben und Knopf (Alben, Neueste Beiträge) */
+.nm{grid-column:1/-1;margin-bottom:4px}
+.nm ul{list-style:none;margin:20px 0 0;padding:0 0 0 var(--ein);display:grid;grid-template-columns:repeat(3,1fr) auto;align-items:center}
+.nm li{padding:2px 20px;border-left:1px solid #1d202540;align-self:stretch}
+.nm li:first-child{padding-left:0;border:0}
+.nm li:last-child{border:0;padding-right:0;align-self:center}
+.nm li strong{display:block;font:700 21px/1.2 var(--f-a)}
+.nm li em{display:block;font:italic 700 18px/1.25 var(--f-a);color:var(--g);margin-top:3px}
+.nm .kn{white-space:nowrap}.nm .kn .arrow{margin-left:8px}
+/* Monatsübersicht unter „Neuerscheinungen“ */
+.mu{max-width:900px;padding-left:var(--ein);margin-top:22px}
+.mu h3{font:700 30px/1.2 var(--f-a);margin:36px 0 6px}
+.mu ul{list-style:none;margin:0;padding:0}
+.mu li{border-bottom:1px solid #1d202526;padding:12px 0;font-size:18px;line-height:1.4;color:var(--g)}
+.mu li strong{display:block;font:700 21px/1.25 var(--f-a);color:var(--t)}
+.mu a{color:var(--t);text-decoration:underline;text-decoration-color:var(--o);text-underline-offset:4px}
+.mu .neu{color:#b54a12;font-weight:700}
+
 /* Bands und Veranstalter */
 .mit-reitern{padding-bottom:0}
 .mit-reitern .bw{display:block}
@@ -121,6 +139,11 @@ a{color:inherit;text-decoration:none}
   .angeheftet{display:block;margin:0 -16px;padding:18px 16px 22px}
   .angeheftet h3{font-size:27px}
   .angeheftet .more{margin:14px 0 0;padding:12px 18px}
+  .nm ul{display:block;margin-top:6px;padding:0}
+  .nm li,.nm li:first-child{padding:9px 0;border:0;border-bottom:1px solid #1d202530}
+  .nm li:last-child{border:0;padding-top:16px}
+  .nm .kn{display:block;text-align:center}
+  .mu h3{font-size:27px}
   .mit-reitern{padding-bottom:0}.mit-reitern .reiter{margin:0}.mit-reitern .reiter-hinweis{margin:6px 0 10px}.mit-reitern .reiter a{font-size:23px;padding:8px 0 11px}
   .verzeichnis ul{columns:1}
   .bandliste ul{columns:auto}
@@ -136,5 +159,5 @@ a{color:inherit;text-decoration:none}
   .rubrik-klein{display:block;font-size:16px}
   .partner li{grid-template-columns:1fr;gap:16px}
   .plogo img{max-width:200px}
-  .mit-reitern .drei-reiter{gap:0 4vw}.mit-reitern .drei-reiter a{font-size:min(21px,4.7vw)}
+  .mit-reitern .drei-reiter{gap:0 5vw}.mit-reitern .drei-reiter a{font-size:min(23px,5.1vw)}.lang-wort{display:none}
 }

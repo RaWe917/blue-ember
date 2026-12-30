@@ -1,0 +1,12 @@
+{%- comment -%} NEUERSCHEINUNGEN: liefert nr (neueste Monatsübersicht, die schon etwas Erschienenes enthält), nre (deren Einträge, jüngste zuerst), nrm (Überschrift ohne Jahr), nrw (Anzahl über drei hinaus) und nrz (Link) {%- endcomment -%}
+{%- assign nrl = site.artikel | where: "rubrik", "Neuerscheinung" | where: "angeheftet", true | sort: "date" | reverse -%}
+{%- if nrl.size < 2 -%}{%- assign nrl2 = site.artikel | where: "rubrik", "Neuerscheinung" | where_exp: "a", "a.angeheftet != true" | sort: "date" | reverse -%}{%- assign nrl = nrl | concat: nrl2 -%}{%- endif -%}
+{%- assign nr = nil -%}{%- assign nre = "" | split: "" -%}
+{%- for a in nrl -%}{%- unless a.title contains "Neuerscheinungen im" -%}{%- continue -%}{%- endunless -%}
+  {%- assign c = a.content -%}{%- unless c contains "<li>" -%}{%- assign c = c | markdownify -%}{%- endunless -%}
+  {%- assign c = c | split: ">Vorankündigungen<" | first -%}{%- assign neu = c | split: ">Neu aufgelegt<" -%}
+  {%- assign l1 = neu[0] | split: "<li>" -%}{%- assign l2 = "" | split: "" -%}{%- if neu.size > 1 -%}{%- assign l2 = neu[1] | split: "<li>" -%}{%- endif -%}
+  {%- capture z -%}{%- for x in l1 reversed -%}{%- unless forloop.last -%}{%- assign y = x | split: "<strong>" -%}{%- if y.size > 1 -%}{{ y[1] | split: "</strong>" | first }}@@{%- endif -%}{%- endunless -%}{%- endfor -%}{%- for x in l2 reversed -%}{%- unless forloop.last -%}{%- assign y = x | split: "<strong>" -%}{%- if y.size > 1 -%}{{ y[1] | split: "</strong>" | first }}@@{%- endif -%}{%- endunless -%}{%- endfor -%}{%- endcapture -%}
+  {%- assign nre = z | split: "@@" -%}{%- if nre.size > 0 -%}{%- assign nr = a -%}{%- break -%}{%- endif -%}
+{%- endfor -%}
+{%- if nr -%}{%- assign nrm = nr.title | split: " 20" | first -%}{%- assign nrw = nre.size | minus: 3 -%}{%- if nr.angeheftet == true -%}{%- assign nrz = "/neuerscheinungen/" -%}{%- else -%}{%- assign nrz = nr.url -%}{%- endif -%}{%- endif -%}

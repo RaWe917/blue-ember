@@ -31,7 +31,7 @@
   const dates = document.querySelectorAll('.date[data-tag]');
   dates.forEach(li => { const [y, m, d] = li.dataset.tag.split('-').map(Number); if (new Date(y, m - 1, d) < heute) li.remove(); });
   document.querySelectorAll('.monat').forEach(m => { if (!m.querySelector('.date')) m.remove(); });
-  // Albumvorstellungen: 14 Tage ab Erscheinen unter „Neue Alben“ (mit rotem NEU), danach unter „Alben“
+  // Albumvorstellungen: 14 Tage ab Erscheinen mit rotem NEU
   const frisch = s => { const [y, m, d] = s.split('-').map(Number); return (heute - new Date(y, m - 1, d)) < 14 * 864e5; };
   const erschienen = s => { const [y, m, d] = s.split('-').map(Number); return new Date(y, m - 1, d) <= heute; };
   document.querySelectorAll('.neu-frisch').forEach(n => { n.hidden = !(frisch(n.dataset.vo) && erschienen(n.dataset.vo)); });

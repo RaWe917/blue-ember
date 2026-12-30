@@ -17,17 +17,7 @@ title: Startseite
 {%- assign wl = site.artikel | where: "rubrik", "Wissenswertes" | where_exp: "a", "a.nicht_startseite != true" | sort: "date" | reverse -%}{%- assign ws = nil -%}
 {%- for a in wl -%}{%- assign u = a.url | prepend: "|" | append: "|" -%}{%- unless weg contains u -%}{%- assign ws = a -%}{%- break -%}{%- endunless -%}{%- endfor -%}
 {%- if ws -%}{%- assign weg = weg | append: ws.url | append: "|" -%}{%- endif -%}
-{%- comment -%} NEUERSCHEINUNGEN: Einträge aus der neuesten Monatsübersicht, die schon etwas Erschienenes enthält (jüngste zuerst) {%- endcomment -%}
-{%- assign nrl = site.artikel | where: "rubrik", "Neuerscheinung" | where: "angeheftet", true | sort: "date" | reverse -%}
-{%- if nrl.size < 2 -%}{%- assign nrl2 = site.artikel | where: "rubrik", "Neuerscheinung" | where_exp: "a", "a.angeheftet != true" | sort: "date" | reverse -%}{%- assign nrl = nrl | concat: nrl2 -%}{%- endif -%}
-{%- assign nr = nil -%}{%- assign nre = "" | split: "" -%}
-{%- for a in nrl -%}{%- unless a.title contains "Neuerscheinungen im" -%}{%- continue -%}{%- endunless -%}
-  {%- assign c = a.content -%}{%- unless c contains "<li>" -%}{%- assign c = c | markdownify -%}{%- endunless -%}
-  {%- assign c = c | split: ">Vorankündigungen<" | first -%}{%- assign neu = c | split: ">Neu aufgelegt<" -%}
-  {%- assign l1 = neu[0] | split: "<li>" -%}{%- assign l2 = "" | split: "" -%}{%- if neu.size > 1 -%}{%- assign l2 = neu[1] | split: "<li>" -%}{%- endif -%}
-  {%- capture z -%}{%- for x in l1 reversed -%}{%- unless forloop.last -%}{%- assign y = x | split: "<strong>" -%}{%- if y.size > 1 -%}{{ y[1] | split: "</strong>" | first }}@@{%- endif -%}{%- endunless -%}{%- endfor -%}{%- for x in l2 reversed -%}{%- unless forloop.last -%}{%- assign y = x | split: "<strong>" -%}{%- if y.size > 1 -%}{{ y[1] | split: "</strong>" | first }}@@{%- endif -%}{%- endunless -%}{%- endfor -%}{%- endcapture -%}
-  {%- assign nre = z | split: "@@" -%}{%- if nre.size > 0 -%}{%- assign nr = a -%}{%- break -%}{%- endif -%}
-{%- endfor -%}
+{%- include neuerscheinungen-daten.html -%}
 <section class="held">
   <div class="buehne" id="buehne">
     {%- for a in aml limit: 3 -%}{%- assign alb = false -%}{%- if a.kuenstler and a.kuenstler != "" -%}{%- assign alb = true -%}{%- endif -%}
@@ -49,9 +39,9 @@ title: Startseite
   <div class="neben">
     {% if nr %}<section class="rel">
       <b class="kk">{{ nr.title | remove: "Neuerscheinungen im " }}</b>
-      <h2><a href="{{ nr.url | relative_url }}">Neuerscheinungen</a></h2>
-      <ul>{% for x in nre limit: 4 %}{% assign y = x | split: " – " %}<li><strong>{{ y[0] }}</strong> <em>{{ y[1] | split: " (" | first }}</em></li>{% endfor %}</ul>
-      <a class="zu" href="{{ nr.url | relative_url }}">Alle Neuerscheinungen {% include pfeil-lang.html %}</a>
+      <h2><a href="{{ nrz | relative_url }}">Neuerscheinungen</a></h2>
+      <ul>{% for x in nre limit: 3 %}{% assign y = x | split: " – " %}<li><strong>{{ y[0] }}</strong> <em>{{ y[1] | split: " (" | first }}</em></li>{% endfor %}</ul>
+      <a class="zu" href="{{ nrz | relative_url }}">{% if nrw > 0 %}{{ nrw }} weitere ansehen{% else %}Zur Monatsübersicht{% endif %} {% include pfeil-lang.html %}</a>
     </section>{% endif %}
     {% if ws %}<article class="klein" data-platz4><a{% unless ws.bild and ws.bild != "" %} class="ohne"{% endunless %} href="{{ ws.url | relative_url }}">{% if ws.bild and ws.bild != "" %}<img src="{% include kartenbild.html bild=ws.bild %}" alt="">{% endif %}<span><b class="kk">{% include kicker.html e=ws %}</b><strong>{{ ws.title }}</strong><em>{{ ws.kurztext }}</em></span></a></article>{% endif %}
     {% if tipp %}<article class="klein" data-tipp="{{ tipp.date | date: '%Y-%m-%d' }}" hidden><a href="{{ tipp.url | relative_url }}"><img src="{% if tipp.cover and tipp.cover != '' %}{% include kartenbild.html bild=tipp.cover %}{% else %}{% include kartenbild.html bild='/assets/img/hoertipp-stempel.png' %}{% endif %}" alt=""><span><b class="kk">Hörtipp fürs Wochenende</b><strong>{{ tipp.kuenstler }}: {{ tipp.title }}</strong><em>{{ tipp.kurztext }}</em></span></a></article>{% endif %}

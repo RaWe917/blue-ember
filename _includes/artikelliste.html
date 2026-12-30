@@ -5,7 +5,8 @@
 {% if liste.size > 0 %}
 <ul class="zeilen{% if include.klasse %} {{ include.klasse }}{% endif %}">
   {%- if include.anzahl -%}{%- assign liste = liste | slice: 0, include.anzahl -%}{%- endif -%}
-  {% for e in liste %}{% include karte-artikel.html e=e %}{% endfor %}
+  {% unless include.rubrik %}{% include neuerscheinungen-block.html %}{% if nr %}<li class="zwi"><h2 class="gr">Alle Beiträge</h2></li>{% endif %}{% endunless %}
+  {% for e in liste %}{% if e.angeheftet == true and e.title contains "Neuerscheinungen im" %}{% continue %}{% endif %}{% include karte-artikel.html e=e %}{% endfor %}
 </ul>
 {% else %}
 <p>Noch keine Artikel.</p>

@@ -1,19 +1,15 @@
 ---
 layout: default
-title: Neue Alben – Alben
+title: Neuerscheinungen – Alben
 ---
-{%- assign liste = site.artikel | where: "rubrik", "Neuerscheinung" -%}
-{%- assign oben = liste | where: "angeheftet", true | sort: "date" | reverse -%}
-{%- assign rest = liste | where_exp: "a", "a.angeheftet != true" -%}
-{%- assign alben = site.artikel | where: "rubrik", "Album" | where_exp: "a", "a.wegweisend != true" -%}
-{%- assign rest = rest | concat: alben | sort: "date" | reverse -%}
+{%- comment -%} Zeigt den Text der angehefteten Monatsübersicht (ohne angeheftete die neueste), darunter die früheren Monate {%- endcomment -%}
+{%- assign liste = site.artikel | where: "rubrik", "Neuerscheinung" | where_exp: "a", "a.title contains 'Neuerscheinungen im'" | sort: "date" | reverse -%}
+{%- assign akt = liste | where: "angeheftet", true | first -%}{%- unless akt -%}{%- assign akt = liste | first -%}{%- endunless -%}
 <div class="ueb"><section class="uk mit-reitern"><div class="bw">
   <h1>{{ site.data.seiten.alben.titel }}</h1>
   {% include alben-reiter.html aktiv="neu" %}
 </div></section><div class="bw ui">
-  <ul class="zeilen">
-    {% for e in oben %}{% include karte-artikel.html e=e %}{% endfor %}
-    {% if oben.size > 0 %}<li class="zwi"><h2 class="gr">Albumvorstellungen</h2></li>{% endif %}
-    {% for e in rest %}{% if e.rubrik == "Album" %}{% include karte-artikel.html e=e wechsel="neu" %}{% else %}{% include karte-artikel.html e=e %}{% endif %}{% endfor %}
-  </ul>
+  {% if akt %}<h2 class="gr">{{ akt.title }}</h2>
+  {% assign c = akt.content %}{% unless c contains "<li>" %}{% assign c = c | markdownify %}{% endunless %}<div class="mu">{{ c }}</div>{% else %}<p>Noch keine Monatsübersicht.</p>{% endif %}
+  {% if liste.size > 1 %}<div class="mu"><h3>Frühere Monate</h3><ul>{% for e in liste %}{% if e.url != akt.url %}<li><a href="{{ e.url | relative_url }}">{{ e.title | remove: "Neuerscheinungen im " }}</a></li>{% endif %}{% endfor %}</ul></div>{% endif %}
 </div></div>

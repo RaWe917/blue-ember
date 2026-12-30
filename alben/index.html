@@ -12,8 +12,9 @@ title: Alben
   {% include alben-reiter.html aktiv="alle" %}
 </div></section><div class="bw ui">
   <ul class="zeilen">
-    {% for e in oben %}{% include karte-artikel.html e=e %}{% endfor %}
-    {% if oben.size > 0 %}<li class="zwi"><h2 class="gr">Albumvorstellungen</h2></li>{% endif %}
+    {% include neuerscheinungen-block.html %}
+    {% for e in oben %}{% unless e.title contains "Neuerscheinungen im" %}{% include karte-artikel.html e=e %}{% endunless %}{% endfor %}
+    {% if nr or oben.size > 0 %}<li class="zwi"><h2 class="gr">Albumvorstellungen</h2></li>{% endif %}
     {% for e in rest %}{% include karte-artikel.html e=e %}{% endfor %}
   </ul>
 </div></div>
