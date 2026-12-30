@@ -13,6 +13,7 @@ links:
   - titel: "Tourseite und Vorverkauf (kaistrauss.com)"
     url: https://www.kaistrauss.com/tour-2027/
 bild: /assets/img/kai-strauss-tour-2027.jpg
+bildnachweis: "Symbolbild: Blue Ember"
 kurztext: Am Donnerstag, 4. Februar 2027, spielen Kai Strauss & The Electric Blues Allstars in der Kulturfabrik Hangar 21 in Detmold.
 date: 2026-12-06
 ---

@@ -8,6 +8,7 @@ links:
   - titel: "Unsere Vorstellung: Don't Be A Stranger"
     url: /artikel/kai-strauss-dont-be-a-stranger/
 bild: /assets/img/kai-strauss-tour-2027.jpg
+bildnachweis: "Symbolbild: Blue Ember"
 kurztext: Mit seinem neuen Album „Don't Be A Stranger“ geht Kai Strauss 2027 auf Tour, auch in OWL.
 date: 2026-12-06
 ---

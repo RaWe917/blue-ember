@@ -16,7 +16,9 @@ links:
     url: https://bluesmatters.com/news/bywater-call-announce-new-single-and-expanded-2027-uk-tour/
 youtube: https://www.youtube.com/watch?v=UKRZU-OiIz0
 youtube_vorschau: /assets/img/bywater-call-video.jpg
-bild: /assets/img/bywater-call.jpg
+bild: /assets/img/bywater-call-broken-souvenirs-cover.jpg
+bild_seitlich: true
+bildnachweis: "Cover: Continental Record Services, mit freundlicher Genehmigung"
 kurztext: >-
   Die kanadische Roots-, Rock- und Soul-Band geht ab 27. Januar 2027 auf Tour
   durch Großbritannien.
