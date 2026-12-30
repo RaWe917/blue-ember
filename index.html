@@ -85,8 +85,8 @@ title: Startseite
   </ul></section>
     {%- comment -%} AUSGEWÄHLTE NEUERSCHEINUNGEN: Kurztext der neuesten Monatsliste und Knopf. WEITERE BEITRÄGE: nur Überschriften, was oben noch nicht steht; mit Berichten zu Neuerscheinungen, ohne Monatslisten {%- endcomment -%}
     <section class="weitere">{% if nr %}<h2 class="gr"><a href="{{ nrz | relative_url }}">Ausgewählte Neuerscheinungen</a></h2>
-      <div class="neuk"><b class="kk">{{ nr.title | remove: "Neuerscheinungen im " }}</b><p>{{ nr.kurztext }}</p><a class="kn" href="{{ nrz | relative_url }}">Zu den Neuerscheinungen</a></div>{% endif %}
-      <h2 class="gr">Weitere Beiträge</h2>
+      <div class="wt"><div class="neuk"><b class="kk">{{ nr.title | remove: "Neuerscheinungen im " }}</b><p>{{ nr.kurztext }}</p><a class="kn" href="{{ nrz | relative_url }}">Zu den Neuerscheinungen</a></div>{% endif %}
+      <h2 class="gr">Weitere Beiträge</h2>{% if nr %}</div>{% endif %}
       <ul>{%- assign wl2 = site.artikel | where_exp: "a", "a.rubrik != 'Hörtipp'" | where_exp: "a", "a.rubrik != 'Album'" | where_exp: "a", "a.nicht_startseite != true" | sort: "date" | reverse -%}{%- assign z = 0 -%}{%- for e in wl2 -%}{%- assign u = e.url | prepend: "|" | append: "|" -%}{%- if weg contains u or e.title contains "Neuerscheinungen im" -%}{%- continue -%}{%- endif -%}{%- assign z = z | plus: 1 -%}{%- if z > 5 -%}{%- break -%}{%- endif -%}
         <li><b class="kk">{% include kicker.html e=e %}</b><h3><a href="{{ e.url | relative_url }}">{% if e.kuenstler and e.kuenstler != "" %}{{ e.kuenstler }}: {{ e.title | split: " (" | first }}{% else %}{{ e.title }}{% endif %}</a></h3></li>{%- endfor -%}
       </ul></section>
