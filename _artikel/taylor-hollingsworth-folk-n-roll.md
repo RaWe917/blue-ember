@@ -19,6 +19,7 @@ kurztext: "Taylor Hollingsworth mischt Folk, Blues und Rock ’n’ Roll. Die zu
 date: 2026-12-30 13:00:00
 published: true
 angeheftet: false
+bild_oben: true
 bild_seitlich: false
 artikelbild_aus: false
 ---

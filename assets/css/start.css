@@ -22,6 +22,7 @@ h1 a:hover,h2 a:hover,h3 a:hover,.rezis h3 a:hover{text-decoration:underline;tex
 .fo-bild img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;object-position:50% 50%;padding:22px 24px}
 .quer .fo-bild{position:absolute;inset:0 0 0 max(210px,calc(50vw - 510px));margin:0}
 .quer .fo-bild img{object-fit:cover;object-position:50% 40%;padding:0}
+.quer.oben .fo-bild img{object-position:50% 0}
 .quer .fo-bild::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#212120 0,#212120d0 14%,#21212066 30%,#21212000 48%),linear-gradient(0deg,#212120d9 0,#21212080 18%,#21212000 42%)}
 .pkt{position:absolute;z-index:2;left:calc(max(40px,50vw - 680px) + 190px);bottom:29px;display:flex}
 .pkt button{width:28px;height:28px;padding:8px;border:0;background:none;cursor:pointer}
