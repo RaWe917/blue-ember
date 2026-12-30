@@ -63,8 +63,8 @@ title: Startseite
 <section class="bw beitraege" id="aktuelles">
   <h2 class="gr">{{ site.data.seiten.aktuelles.titel }}<a class="ne" href="{{ '/aktuelles/' | relative_url }}">Alle Beiträge {% include pfeil-lang.html %}</a></h2>
   <div class="drei">
-    {%- assign liste = site.artikel | where_exp: "a", "a.rubrik != 'Hörtipp'" | where_exp: "a", "a.angeheftet != true" | where_exp: "a", "a.nicht_startseite != true" | sort: "date" | reverse -%}{%- assign n = 0 -%}
-    {%- for e in liste -%}{%- assign u = e.url | prepend: "|" | append: "|" -%}{%- if weg contains u -%}{%- continue -%}{%- endif -%}{%- assign n = n | plus: 1 -%}{%- if n > 4 -%}{%- break -%}{%- endif -%}
+    {%- assign liste = site.artikel | where_exp: "a", "a.rubrik != 'Hörtipp'" | where_exp: "a", "a.rubrik != 'Album'" | where_exp: "a", "a.rubrik != 'Neuerscheinung'" | where_exp: "a", "a.angeheftet != true" | where_exp: "a", "a.nicht_startseite != true" | sort: "date" | reverse -%}{%- assign n = 0 -%}
+    {%- for e in liste -%}{%- assign u = e.url | prepend: "|" | append: "|" -%}{%- if weg contains u -%}{%- continue -%}{%- endif -%}{%- assign n = n | plus: 1 -%}{%- if n > 2 -%}{%- break -%}{%- endif -%}
     {%- assign alb = false -%}{%- if e.kuenstler and e.kuenstler != "" -%}{%- assign alb = true -%}{%- endif -%}{%- if e.kartenbild and e.kartenbild != "" -%}{%- assign eb = e.kartenbild -%}{%- else -%}{%- assign eb = e.bild -%}{%- endif -%}
     <article class="be b{{ n }}">
       {% if eb and eb != "" %}<a class="bi{% if alb or e.bild_seitlich or e.rubrik == "In eigener Sache" %} c{% endif %}" href="{{ e.url | relative_url }}" tabindex="-1" aria-hidden="true"><img src="{% include kartenbild.html bild=eb gross=true %}" alt="" loading="lazy"></a>{% endif %}
@@ -79,6 +79,11 @@ title: Startseite
       {% if fb.fotobericht_nachweis and fb.fotobericht_nachweis != "" %}<small>{{ fb.fotobericht_nachweis }}</small>{% endif %}
       <div><b class="kk">{% include kicker.html e=fb %}</b><h3><a href="{{ fb.url | relative_url }}">{{ fb.title }}</a></h3><p>{{ fb.kurztext }}</p><a class="ml" href="{{ fb.url | relative_url }}">Mehr lesen {% include pfeil-lang.html %}</a></div>
     </article>{% endif %}
+    {%- comment -%} REZENSIONEN: die vier neuesten Albumvorstellungen ohne den ersten Aufmacher und ohne noch nicht erschienene Alben. „Neueste Beiträge“ zeigt dafür keine Alben {%- endcomment -%}
+    <section class="rezis"><h2 class="gr">Neueste Rezensionen<a class="ne" href="{{ '/alben/' | relative_url }}">Alle Alben {% include pfeil-lang.html %}</a></h2>
+  <ul>{%- assign al1 = site.artikel | where: "rubrik", "Album" -%}{%- assign al = al1 | sort: "date" | reverse -%}{%- assign z = 0 -%}{%- for e in al -%}{%- if e.title contains "Neuerscheinungen im" -%}{%- continue -%}{%- endif -%}{%- assign v = e.vo | date: "%Y-%m-%d" -%}{%- if e.vo and v > heute0 -%}{%- continue -%}{%- endif -%}{%- assign u = e.url | prepend: "|" | append: "|" -%}{%- if weg contains u or z == 4 -%}{%- continue -%}{%- endif -%}{%- assign z = z | plus: 1 -%}
+    <li><a href="{{ e.url | relative_url }}" tabindex="-1" aria-hidden="true"><img src="{% include kartenbild.html bild=e.bild %}" alt="" loading="lazy"></a><div><b class="kk">{% include kicker.html e=e %}</b><h3><a href="{{ e.url | relative_url }}">{{ e.kuenstler }}: <em>{{ e.title }}</em></a></h3><p>{{ e.kurztext }}</p><a class="ml" href="{{ e.url | relative_url }}">Mehr lesen {% include pfeil-lang.html %}</a></div></li>{%- endfor -%}
+  </ul></section>
     <aside class="erl{% unless fb %} allein{% endunless %}" id="tkarte">
       <b class="kk">In Kürze</b>
       <h2>Blues erleben</h2>
@@ -90,9 +95,4 @@ title: Startseite
   </div>
 </section>
 
-<section class="streifen"><div class="bw alben">
-  <div class="al-links"><h2 class="gr">Alben</h2><nav class="awl" aria-label="Alben"><a href="{{ '/alben/' | relative_url }}">Alle</a><a href="{{ '/wegweisende-alben/' | relative_url }}">Wegweisend</a></nav></div>
-  <ul>{%- assign al = site.artikel | where: "rubrik", "Album" | sort: "date" | reverse -%}{%- assign z = 0 -%}{%- for e in al -%}{%- if e.bildnachweis contains "Pressefoto" or e.bildnachweis contains "Symbolbild" or z == 4 -%}{%- continue -%}{%- endif -%}{%- assign z = z | plus: 1 -%}
-    <li><a href="{{ e.url | relative_url }}"><img src="{% include kartenbild.html bild=e.bild gross=true %}" alt="Cover: {{ e.kuenstler | escape }} – {{ e.title | escape }}" loading="lazy"><strong>{{ e.kuenstler }}</strong><em>{{ e.title }}</em></a></li>{%- endfor -%}
-  </ul>
-</div></section>
+

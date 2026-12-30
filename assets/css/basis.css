@@ -25,9 +25,9 @@ img{display:block;max-width:100%}
 
 /* Auswahl (Reiter, Alben auf der Startseite): Eisblau mit oranger Linie wie im Menü, gewählt = kräftige Linie.
    Orange Flächen bleiben den direkten Knöpfen vorbehalten. --ein: Einzug der Überschriften */
-.reiter a,.awl a{color:var(--e);box-shadow:inset 0 -2px 0 var(--o)}
-.reiter a[aria-current],.reiter a:hover,.awl a:hover,.awl a:focus-visible{box-shadow:inset 0 -5px 0 var(--o)}
-.reiter a:hover,.awl a:hover{color:#fff}
+.reiter a{color:var(--e);box-shadow:inset 0 -2px 0 var(--o)}
+.reiter a[aria-current],.reiter a:hover{box-shadow:inset 0 -5px 0 var(--o)}
+.reiter a:hover{color:#fff}
 
 /* Suchfelder (Termine, Bluesszene) */
 .tfilter{display:grid;grid-template-columns:1.35fr 1fr 1.25fr;gap:14px 22px;align-items:start}
