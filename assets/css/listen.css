@@ -93,6 +93,10 @@ a{color:inherit;text-decoration:none}
 .bandliste img{width:100%;height:auto;aspect-ratio:3/2;object-fit:cover}
 .bandliste strong{font-size:27px;margin:3px 0 8px}
 .bandliste p{font-size:18px;line-height:1.45;color:#3b3b37}
+.neueste-band{margin-bottom:44px}
+.neueste-band .gr{font-size:34px;margin:0 0 24px}
+.neueste-band ul{grid-template-columns:minmax(0,820px)}
+.neueste-band li{grid-template-columns:300px 1fr}
 /* Blues vor Ort */
 .owl-termine{background:var(--n);color:var(--hellt);border-top:5px solid var(--o);padding:22px 30px 26px;margin-bottom:48px;display:grid;grid-template-columns:1fr auto;gap:16px 30px;align-items:center}
 .owl-termine .tkurz{display:none}
@@ -125,7 +129,7 @@ a{color:inherit;text-decoration:none}
 .partner p+p{margin-top:12px}
 
 @media (max-width:1200px){.card:not(.angeheftet){grid-template-columns:170px 1fr;gap:0 20px}.zeilen{gap:36px 32px}.card h3{font-size:24px}}
-@media (max-width:1000px){.bandliste ul,.owl-spalten{grid-template-columns:1fr}.owl-termine ul{grid-template-columns:1fr 1fr}.zeilen{grid-template-columns:1fr}.angeheftet{grid-column:1}}
+@media (max-width:1000px){.bandnamen ul{columns:2}.bandliste ul,.owl-spalten{grid-template-columns:1fr}.owl-termine ul{grid-template-columns:1fr 1fr}.zeilen{grid-template-columns:1fr}.angeheftet{grid-column:1}}
 @media (max-width:800px){
   .uk{padding:18px 0 16px}.uk .bw{display:block}.uk h1{font-size:min(42px,11.4vw)}
   .reiter{justify-self:auto;gap:4px 22px;margin:8px 0 12px}.reiter a{font-size:21px;padding:8px 0}

@@ -11,6 +11,19 @@ title: Bluesszene
 <div class="bw ui">
   {%- comment -%} Alle Bands aus _data/bands.yml, nur der Name; wer eine eigene Vorstellung hat (gleicher Name), wird fett verlinkt. Vorstellungen ohne Eintrag in der Liste stehen am Anfang. {%- endcomment -%}
   {%- assign namen = site.data.bands.bands | map: "name" %}
+  {%- comment -%} Oben die jüngste Bandvorstellung mit Bild, wechselt von selbst mit der nächsten {%- endcomment -%}
+  {%- assign neu = liste | first %}
+  {%- if neu %}
+  <section class="verzeichnis bandliste neueste-band">
+    <h2 class="gr">Neueste Vorstellung</h2>
+    <ul>
+      <li{% unless neu.bild %} class="ohne-bild"{% endunless %}>
+        {% if neu.bild %}<a class="bl-bild" href="{{ neu.url | relative_url }}" tabindex="-1" aria-hidden="true"><img src="{% include kartenbild.html bild=neu.bild %}" alt="" width="180" height="120"></a>{% endif %}
+        <div>{% if neu.stadt and neu.stadt != "" %}<span class="vz-stadt">{{ neu.stadt }}</span>{% endif %}<strong><a href="{{ neu.url | relative_url }}">{{ neu.title }}</a></strong>{% if neu.kurztext %}<p>{{ neu.kurztext }}</p>{% endif %}</div>
+      </li>
+    </ul>
+  </section>
+  {%- endif %}
   <section class="verzeichnis bandnamen">
     <p class="bn-einleitung">Bluesbands aus Nordrhein-Westfalen, eine kleine Auswahl unserer Redaktion.</p>
     <ul>
