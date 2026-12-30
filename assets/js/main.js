@@ -289,13 +289,14 @@
       tick.hidden = false;
       const inner = tick.querySelector('.tk-inner');
       if (sicht.length > 1) tick.classList.add('mehrere');
-      if (sicht.length > 1 && tick.classList.contains('bewegt') && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      if ((sicht.length > 1 || 'laufen' in sicht[0].dataset) && tick.classList.contains('bewegt') && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
         const kopie = inner.cloneNode(true); kopie.setAttribute('aria-hidden', 'true');
         kopie.querySelectorAll('a').forEach(a => a.tabIndex = -1);
         inner.parentNode.appendChild(kopie);
-        const dauer = Math.max(20, inner.scrollWidth / 40);
-        tick.style.setProperty('--dauer', dauer + 's');
+        if (sicht.length === 1) tick.classList.add('einzeln');
         tick.classList.add('laeuft');
+        const dauer = Math.max(20, inner.offsetWidth / 40);
+        tick.style.setProperty('--dauer', dauer + 's');
       }
     }
   }

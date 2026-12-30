@@ -24,5 +24,8 @@ kacheln:
     bild: /assets/img/blues-gitarre.jpg
     link: /wissenswertes/
 laufband_bewegt: true
-laufband: []
+laufband:
+  - text: "Wir wünschen euch allen ein frohes und gesundes neues Jahr 2027. Vielen Dank für eure Unterstützung!"
+    bis: 2027-01-01
+    laufen: true
 facebook: https://www.facebook.com/profile.php?id=61596246621389

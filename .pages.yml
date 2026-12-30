@@ -262,6 +262,7 @@ content:
           - { name: text, label: "Meldung (z. B. Vorankündigung: …)", type: string }
           - { name: link, label: "Link (optional, z. B. /artikel/…)", type: string }
           - { name: bis, label: "Anzeigen bis einschließlich", type: date }
+          - { name: laufen, label: "Auch allein durchlaufen lassen (sonst steht eine einzelne Meldung still)", type: boolean }
       - { name: facebook, label: Facebook-Adresse (leer = kein Symbol), type: string }
       - { name: instagram, label: Instagram-Adresse (leer = kein Symbol), type: string }
       - { name: youtube, label: YouTube-Kanal (leer = kein Symbol), type: string }

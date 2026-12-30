@@ -54,11 +54,11 @@ title: Startseite
 <div class="ticker{% if s.laufband_bewegt %} bewegt{% endif %}" id="ticker" hidden><div class="bw">
   <span class="tk-label">Aktuell</span>
   <div class="tk-track"><div class="tk-inner">
+    {%- for m in s.laufband -%}{%- if m.text and m.text != "" -%}
+    {% if m.link and m.link != "" %}<a class="tk-item" href="{% include link.html url=m.link %}"{% else %}<span class="tk-item"{% endif %}{% if m.bis %} data-bis="{{ m.bis | date: '%Y-%m-%d' }}"{% endif %}{% if m.laufen %} data-laufen{% endif %}>{{ m.text }}{% if m.link and m.link != "" %}</a>{% else %}</span>{% endif %}
+    {%- endif -%}{%- endfor -%}
     {%- assign tsort = site.termine | sort: "datum" -%}{%- for t in tsort -%}{%- assign tag = t.datum | date: "%Y-%m-%d" -%}{%- if tag >= heute0 -%}
     <a class="tk-item" data-heute="{{ tag }}" href="{{ '/termine/' | relative_url }}" hidden>Heute: {{ t.title }}{% if t.stadt and t.stadt != "" %}, {{ t.stadt }}{% endif %}{% if t.uhrzeit and t.uhrzeit != "" %}, {{ t.uhrzeit }}{% endif %}</a>
-    {%- endif -%}{%- endfor -%}
-    {%- for m in s.laufband -%}{%- if m.text and m.text != "" -%}
-    {% if m.link and m.link != "" %}<a class="tk-item" href="{% include link.html url=m.link %}"{% else %}<span class="tk-item"{% endif %}{% if m.bis %} data-bis="{{ m.bis | date: '%Y-%m-%d' }}"{% endif %}>{{ m.text }}{% if m.link and m.link != "" %}</a>{% else %}</span>{% endif %}
     {%- endif -%}{%- endfor -%}
   </div></div>
 </div></div>

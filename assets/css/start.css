@@ -65,6 +65,7 @@ a.tk-item:hover{color:var(--e)}
 .mehrere:not(.laeuft) .tk-item{white-space:nowrap}
 .laeuft .tk-inner{animation:tk var(--dauer,60s) linear infinite}
 .laeuft .tk-track:hover .tk-inner,.laeuft .tk-track:focus-within .tk-inner{animation-play-state:paused}
+.einzeln.laeuft .tk-inner{min-width:100%}
 @keyframes tk{to{transform:translateX(-100%)}}
 
 /* Neueste Beiträge */
