@@ -21,9 +21,9 @@ Hier geht es um die Menschen und Geschichten hinter der Musik: um Jahrestage und
 
 Den Blues zu entdecken heißt auch, ihn live zu erleben. Deshalb gibt es bei uns einen Terminkalender mit über 1.000 Konzerten und Veranstaltungen aus Deutschland und mehreren Nachbarländern.
 
-Da wir in Ostwestfalen-Lippe zu Hause sind, liegt ein Schwerpunkt unserer Konzerttipps auf unserer Region und ihrer Umgebung. Aus dieser Verbundenheit heraus gibt es auch die Rubrik „Blues vor Ort“.
+Zu Hause sind wir in Ostwestfalen-Lippe. Was sich hier in der Bluesszene tut, findet ihr in der Rubrik „Blues vor Ort“.
 
-Sehr gern nehmen wir auch Termine aus ganz Deutschland und den Nachbarländern auf, sofern sie einen erkennbaren Bezug zum Blues haben. Dazu gehören musikalische Grenzgänge in Richtung Soul oder Jazz.
+Fehlt ein Konzert? Wir nehmen Termine aus ganz Deutschland und den Nachbarländern gern auf, sofern sie einen erkennbaren Bezug zum Blues haben. Dazu gehören musikalische Grenzgänge in Richtung Soul oder Jazz.
 
 Schickt uns dafür am besten Ort, Datum und Uhrzeit der Veranstaltung und, wenn vorhanden, einen Link. Ihr erreicht uns per E-Mail unter [info@blue-ember.de](mailto:info@blue-ember.de) oder über den Link „Kontakt“ unten auf der Seite. Wir freuen uns über jede Nachricht. Bitte habt aber Verständnis dafür, dass die Aufnahme in die Terminliste eine redaktionelle Entscheidung bleibt.
 
