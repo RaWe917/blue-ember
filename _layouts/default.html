@@ -23,9 +23,9 @@
 <meta property="og:image:height" content="630">{% endif %}
 <meta name="twitter:card" content="summary_large_image">
 <link rel="alternate" type="application/rss+xml" title="{{ site.title }} – Online-Magazin für Blues" href="{{ '/feed.xml' | absolute_url }}">
-<link rel="icon" href="{{ '/favicon.ico' | relative_url }}?v=2" sizes="48x48">
-<link rel="icon" href="{{ '/favicon-192x192.png' | relative_url }}?v=2" type="image/png" sizes="192x192">
-<link rel="apple-touch-icon" href="{{ '/apple-touch-icon.png' | relative_url }}?v=2">
+<link rel="icon" href="{{ '/favicon.ico' | relative_url }}?v=3" sizes="48x48">
+<link rel="icon" href="{{ '/favicon-192x192.png' | relative_url }}?v=3" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="{{ '/apple-touch-icon.png' | relative_url }}?v=3">
 {%- comment -%} basis.css (Kopf, Fuß, Farben, Schriften) gilt überall, dazu je Seite: start, termine, artikel (Beiträge, Über uns, Rechtliches) oder listen (alle Übersichten) {%- endcomment -%}
 {%- assign stil = "listen" -%}{%- if page.url == "/" -%}{%- assign stil = "start" -%}{%- elsif page.url == "/termine/" -%}{%- assign stil = "termine" -%}{%- elsif page.collection == "artikel" or page.layout == "seite" -%}{%- assign stil = "artikel" -%}{%- endif -%}
 {%- assign cssv = site.time | date: '%s' %}

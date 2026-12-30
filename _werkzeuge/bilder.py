@@ -110,6 +110,8 @@ def karte_anlegen(pfad, name, ordner, breite):
     im = ImageOps.exif_transpose(Image.open(pfad))
     daten = webp_bytes(verkleinert(im, max_breite=breite), ist_grafik(name))
     if len(daten) > os.path.getsize(pfad) * 0.85:
+        if os.path.exists(ziel):
+            os.remove(ziel)  # veraltete Fassung, sonst zeigt die Seite weiter das alte Bild
         return  # Original ist schon klein genug
     with open(ziel, "wb") as f:
         f.write(daten)
