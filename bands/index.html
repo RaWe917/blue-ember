@@ -40,5 +40,15 @@ title: Bluesszene
     </ul>
     <p id="vf-leer" hidden>Keine Bands für diese Auswahl.</p>
   </section>
-  {% if liste.size == 0 %}<p>Noch keine Bandvorstellungen.</p>{% endif %}
+  {%- comment -%} Weitere Bands aus _data/bands.yml, nur der Name; wer eine eigene Vorstellung hat (gleicher Name), steht schon oben {%- endcomment -%}
+  {%- assign vorgestellt = liste | map: "title" -%}
+  {%- if site.data.bands.bands.size > 0 %}
+  <section class="verzeichnis bandnamen">
+    <h2 class="gr">Weitere Bands</h2>
+    <ul>
+      {%- for b in site.data.bands.bands %}{% unless vorgestellt contains b.name %}
+      <li><strong>{{ b.name }}</strong></li>{% endunless %}{% endfor %}
+    </ul>
+  </section>
+  {%- elsif liste.size == 0 %}<p>Noch keine Bandvorstellungen.</p>{% endif %}
 </div>

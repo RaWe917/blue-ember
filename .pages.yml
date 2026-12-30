@@ -191,6 +191,18 @@ content:
           - { name: link, label: "Homepage (nur für uns, erscheint nicht auf der Seite)", type: string }
           - { name: suche, label: "Suchwörter für die Terminliste (z. B. Kaiserkeller Detmold)", type: string }
 
+  - name: bands
+    label: Bands (Namensliste)
+    type: file
+    path: _data/bands.yml
+    fields:
+      - name: bands
+        label: "Bands (Seite Bluesszene, nur der Name; für eine eigene Seite einen Artikel mit gleichem Namen anlegen)"
+        type: object
+        list: true
+        fields:
+          - { name: name, label: Name, type: string, required: true }
+
   - name: partner
     label: Partner
     type: file

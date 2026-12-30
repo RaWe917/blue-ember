@@ -60,6 +60,9 @@ a{color:inherit;text-decoration:none}
 .vz-links a{display:block;padding:8px 0;text-decoration:underline;text-decoration-color:var(--o);text-underline-offset:4px}
 .vz-hinweis{max-width:860px;margin-top:34px;font-size:18px;color:var(--g)}
 .vz-hinweis a,.partner p a{color:var(--t);text-decoration:underline;text-decoration-color:var(--o);text-underline-offset:4px}
+.bandnamen ul{columns:3}
+.bandnamen li{display:block;padding:11px 0 12px}
+.bandnamen strong{font-size:20px}
 .bandliste ul{columns:auto;display:grid;grid-template-columns:1fr 1fr;gap:36px 48px}
 .bandliste li{grid-template-columns:230px 1fr;gap:0 26px;align-items:start;border:0;padding:0}
 .bandliste li.ohne-bild{grid-template-columns:1fr}
