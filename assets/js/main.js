@@ -239,7 +239,7 @@
       }
       const f = 84 / Math.max(...s.map(v => v / g), 1), st = bild.parentNode.style;
       st.setProperty('--ton', 'rgb(' + s.map(v => Math.round(v / g * f)) + ')');
-      st.setProperty('--hell', Math.min(1.2, 78 / Math.max(l, 1)).toFixed(2));
+      st.setProperty('--hell', Math.min(1, 95 / Math.max(l, 1)).toFixed(2));
     };
     if (bild.closest('.ton')) bild.loading = 'eager';
     if (bild.complete && bild.naturalWidth) messen(); else bild.addEventListener('load', messen);
