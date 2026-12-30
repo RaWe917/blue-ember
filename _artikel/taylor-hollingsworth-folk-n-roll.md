@@ -6,7 +6,7 @@ kuenstler: Taylor Hollingsworth
 title: Folk N’ Roll
 label: Dial Back Sound
 vo: 2026-08-21
-artikel_titel: "Folk ’n’ Roll aus Alabama"
+artikel_titel: "Folk N’ Roll aus Alabama"
 links:
   - titel: Taylor Hollingsworth – offizielle Website
     url: https://taylorhollingsworth.org
