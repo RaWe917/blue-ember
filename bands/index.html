@@ -6,49 +6,17 @@ title: Bluesszene
 {%- assign auswaerts = site.artikel | where: "rubrik", "Band" -%}
 {%- assign owl = site.artikel | where: "bandvorstellung", true | where_exp: "a", "a.rubrik != 'Band'" -%}
 {%- assign liste = auswaerts | concat: owl | sort: "date" | reverse -%}
-{%- capture filter -%}
-    {% if liste.size >= 10 %}
-    {%- assign laender = auswaerts | map: "bundesland" | compact | uniq | sort %}
-    <form class="tfilter" id="vfilter" data-wort="Bands" role="search" hidden>
-      <label class="tf-feld tf-such"><span>Suche</span><input type="search" id="vf-suche" placeholder="Name oder Ort"></label>
-      <label class="tf-feld"><span>Region</span><select id="vf-region">
-        <option value="alle">Alle Regionen</option>
-        <option value="owl">OWL</option>
-        <option disabled>──────────</option>
-        {%- for l in laender %}
-        <option value="{{ l | slugify }}">{{ l }}</option>
-        {%- endfor %}
-      </select></label>
-      <p class="tf-anzahl" id="vf-anzahl" aria-live="polite"></p>
-    </form>
-    {% endif %}
-{%- endcapture -%}
 {%- capture reiter -%}{% include bands-reiter.html aktiv="bands" %}{%- endcapture -%}
 {% include seitenkopf.html seite="bands" reiter=reiter %}
 <div class="bw ui">
-  {{ filter }}
-  {%- comment -%} Alle Bands gleich groß untereinander, die neueste oben; Suche und Region erst ab zehn Bands {%- endcomment -%}
-  <section class="verzeichnis bandliste">
-    <ul id="vliste">
-      {%- for e in liste %}
-      {%- assign bb = e.bild | default: "" %}
-      <li{% if bb == "" %} class="ohne-bild"{% endif %} data-region="{{ e.bundesland | slugify }}{% if e.bandvorstellung == true or site.data.owl.staedte contains e.stadt %} owl{% endif %}" data-suche="{{ e.title | append: ' ' | append: e.stadt | escape }}">
-        {% if bb != "" %}<a class="bl-bild" href="{{ e.url | relative_url }}" tabindex="-1" aria-hidden="true"><img src="{% include kartenbild.html bild=bb %}" alt="" loading="lazy" width="180" height="120"></a>{% endif %}
-        <div>{% if e.stadt and e.stadt != "" %}<span class="vz-stadt">{{ e.stadt }}</span>{% endif %}<strong><a href="{{ e.url | relative_url }}">{{ e.title }}</a></strong>{% if e.kurztext %}<p>{{ e.kurztext }}</p>{% endif %}</div>
-      </li>
-      {%- endfor %}
-    </ul>
-    <p id="vf-leer" hidden>Keine Bands für diese Auswahl.</p>
-  </section>
-  {%- comment -%} Weitere Bands aus _data/bands.yml, nur der Name; wer eine eigene Vorstellung hat (gleicher Name), steht schon oben {%- endcomment -%}
-  {%- assign vorgestellt = liste | map: "title" -%}
-  {%- if site.data.bands.bands.size > 0 %}
+  {%- comment -%} Alle Bands aus _data/bands.yml, nur der Name; wer eine eigene Vorstellung hat (gleicher Name), wird fett verlinkt. Vorstellungen ohne Eintrag in der Liste stehen am Anfang. {%- endcomment -%}
+  {%- assign namen = site.data.bands.bands | map: "name" %}
   <section class="verzeichnis bandnamen">
-    <h2 class="gr">Weitere Bands</h2>
     <ul>
-      {%- for b in site.data.bands.bands %}{% unless vorgestellt contains b.name %}
-      <li><strong>{{ b.name }}</strong></li>{% endunless %}{% endfor %}
+      {%- for e in liste %}{% unless namen contains e.title %}
+      <li class="mit-seite"><a href="{{ e.url | relative_url }}"><strong>{{ e.title }}</strong><span>Zur Vorstellung</span></a></li>{% endunless %}{% endfor %}
+      {%- for n in namen %}{% assign seite = liste | where: "title", n | first %}
+      {% if seite %}<li class="mit-seite"><a href="{{ seite.url | relative_url }}"><strong>{{ n }}</strong><span>Zur Vorstellung</span></a></li>{% else %}<li>{{ n }}</li>{% endif %}{% endfor %}
     </ul>
   </section>
-  {%- elsif liste.size == 0 %}<p>Noch keine Bandvorstellungen.</p>{% endif %}
 </div>
