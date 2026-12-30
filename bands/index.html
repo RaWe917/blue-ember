@@ -12,6 +12,7 @@ title: Bluesszene
   {%- comment -%} Alle Bands aus _data/bands.yml, nur der Name; wer eine eigene Vorstellung hat (gleicher Name), wird fett verlinkt. Vorstellungen ohne Eintrag in der Liste stehen am Anfang. {%- endcomment -%}
   {%- assign namen = site.data.bands.bands | map: "name" %}
   <section class="verzeichnis bandnamen">
+    <p class="bn-einleitung">Bluesbands aus Nordrhein-Westfalen, eine kleine Auswahl unserer Redaktion.</p>
     <ul>
       {%- for e in liste %}{% unless namen contains e.title %}
       <li class="mit-seite"><a href="{{ e.url | relative_url }}"><strong>{{ e.title }}</strong><span>Zur Vorstellung</span></a></li>{% endunless %}{% endfor %}
