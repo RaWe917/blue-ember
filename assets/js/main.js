@@ -225,6 +225,23 @@
     ta.textContent = n.toLocaleString('de-DE');
   });
 
+  // Aufmacher mit Cover, das nicht bearbeitet werden darf (BMG/Concord): nur ein Verlauf im mittleren Farbton des Covers statt des unscharfen Covers
+  document.querySelectorAll('.hg.ton img').forEach(bild => {
+    const ton = () => {
+      const c = document.createElement('canvas'); c.width = c.height = 24;
+      const x = c.getContext('2d'); x.drawImage(bild, 0, 0, 24, 24);
+      const d = x.getImageData(0, 0, 24, 24).data, s = [0, 0, 0]; let g = 0;
+      for (let i = 0; i < d.length; i += 4) {
+        const hell = Math.max(d[i], d[i + 1], d[i + 2]), w = hell > 40 ? hell - Math.min(d[i], d[i + 1], d[i + 2]) + 1 : 1;
+        g += w; for (let k = 0; k < 3; k++) s[k] += d[i + k] * w;
+      }
+      const f = 84 / Math.max(...s.map(v => v / g), 1);
+      bild.parentNode.style.setProperty('--ton', 'rgb(' + s.map(v => Math.round(v / g * f)) + ')');
+    };
+    bild.loading = 'eager';
+    if (bild.complete && bild.naturalWidth) ton(); else bild.addEventListener('load', ton);
+  });
+
   // Blues vor Ort: die nächsten Termine in OWL
   document.querySelectorAll('.owl-termine').forEach(box => {
     const n = +box.dataset.anzahl || 5;

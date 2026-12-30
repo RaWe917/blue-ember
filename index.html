@@ -21,6 +21,7 @@ title: Startseite
     {%- comment -%} Fotos füllen die Fläche, Albumcover stehen immer ganz und unbeschnitten {%- endcomment -%}
     {%- assign quer = true -%}{%- if alb or a.bild_seitlich -%}{%- unless a.bildnachweis contains "Foto" or a.bildnachweis contains "foto" -%}{%- assign quer = false -%}{%- endunless -%}{%- endif -%}{%- if forloop.first -%}{%- assign tg = "h1" -%}{%- else -%}{%- assign tg = "h2" -%}{%- endif -%}
     <article class="fo{% if quer %} quer{% endif %}"{% unless forloop.first %} hidden{% endunless %}>
+      {% unless quer or a.bild contains "albumgrafik-" %}<div class="hg{% if a.bildnachweis contains "BMG" or a.bildnachweis contains "Concord" %} ton{% endif %}" aria-hidden="true"><img src="{% include kartenbild.html bild=a.bild %}" alt=""{% unless forloop.first %} loading="lazy"{% endunless %}></div>{% endunless %}
       <a class="fo-bild" href="{{ a.url | relative_url }}" tabindex="-1" aria-hidden="true"><img src="{% if forloop.first %}{{ a.bild | relative_url }}{% else %}{% include kartenbild.html bild=a.bild gross=true %}{% endif %}" alt=""{% unless forloop.first %} loading="lazy"{% endunless %}></a>
       <div class="ht">
         <b class="kk">{% include kicker.html e=a %}</b>
