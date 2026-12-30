@@ -102,7 +102,7 @@ img{display:block;max-width:100%}
 @media (max-width:800px){
   .bw{padding:0 16px}
   :root{--ein:0px}
-  .gr{font-size:37px}
+  .gr{font-size:min(37px,10.4vw)}
   .ui .tfilter,.tfilter{display:block}.tf-feld{margin-bottom:16px}.tf-anzahl{margin-top:4px}
   .bf{padding:22px 0}
   .bf>.bw{grid-template-columns:auto auto;justify-content:space-between;gap:18px 16px}
