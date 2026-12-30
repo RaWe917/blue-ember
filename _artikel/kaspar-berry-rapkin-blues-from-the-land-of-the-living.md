@@ -16,6 +16,7 @@ bild: /assets/img/kaspar-rapkin-swampdogs-pressefoto.jpg
 bildnachweis: "Foto: Pressefoto Kaspar „Berry“ Rapkin & The Swampdogs"
 kurztext: "Eine gelungene Zusammenstellung eigener und traditioneller Songs, die eine eigene Note bekommen. Zudem findet hier das Cello seinen Weg in den Blues."
 date: 2026-12-23 11:00:00
+aufmacher: true
 published: true
 angeheftet: false
 bild_seitlich: false
