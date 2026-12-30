@@ -12,12 +12,8 @@ title: Startseite
 {%- comment -%} FOTOBERICHT: der neueste Beitrag mit Häkchen „Fotobericht“ und eigenem Hochformat-Foto {%- endcomment -%}
 {%- assign fbl = site.artikel | where: "fotobericht", true | where_exp: "a", "a.fotobericht_bild" | sort: "date" | reverse -%}{%- assign fb = fbl | first -%}
 {%- if fb -%}{%- assign weg = weg | append: fb.url | append: "|" -%}{%- endif -%}
-{%- comment -%} HÖRTIPP: neben dem Aufmacher, von seinem Datum 12 Uhr bis Montag 0 Uhr (main.js); sonst steht dort der neueste Beitrag aus „Wissenswertes“, der ein Bild hat {%- endcomment -%}
+{%- comment -%} HÖRTIPP: steht von seinem Datum 12 Uhr bis Montag 0 Uhr als Erstes unter „Weitere Beiträge“ (main.js) {%- endcomment -%}
 {%- assign tipp = site.artikel | where: "rubrik", "Hörtipp" | sort: "date" | last -%}
-{%- assign wl = site.artikel | where: "rubrik", "Wissenswertes" | where_exp: "a", "a.nicht_startseite != true" | sort: "date" | reverse -%}{%- assign ws = nil -%}
-{%- for a in wl -%}{%- assign u = a.url | prepend: "|" | append: "|" -%}{%- unless weg contains u -%}{%- if a.bild and a.bild != "" -%}{%- assign ws = a -%}{%- break -%}{%- endif -%}{%- endunless -%}{%- endfor -%}
-{%- unless ws -%}{%- for a in wl -%}{%- assign u = a.url | prepend: "|" | append: "|" -%}{%- unless weg contains u -%}{%- assign ws = a -%}{%- break -%}{%- endunless -%}{%- endfor -%}{%- endunless -%}
-{%- if ws -%}{%- assign weg = weg | append: ws.url | append: "|" -%}{%- endif -%}
 {%- include neuerscheinungen-daten.html -%}
 <section class="held">
   <div class="buehne" id="buehne">
@@ -41,10 +37,15 @@ title: Startseite
   {% if nr %}<div class="rel">
     <b class="kk">{{ nr.title | remove: "Neuerscheinungen im " }}</b>
     <h2><a href="{{ nrz | relative_url }}">Ausgewählte Neuerscheinungen</a></h2>
+    <p>Unsere Auswahl des Monats, jede Woche ergänzt.</p>
     <a class="kn" href="{{ nrz | relative_url }}">Zu den Neuerscheinungen</a>
   </div>{% endif %}
-    {% if ws %}<article class="klein" data-platz4><a{% unless ws.bild and ws.bild != "" %} class="ohne"{% endunless %} href="{{ ws.url | relative_url }}">{% if ws.bild and ws.bild != "" %}<img src="{% include kartenbild.html bild=ws.bild gross=true %}" alt="">{% endif %}<span><b class="kk">{% include kicker.html e=ws %}</b><strong>{{ ws.title }}</strong><em>{{ ws.kurztext }}</em></span></a></article>{% endif %}
-    {% if tipp %}<article class="klein" data-tipp="{{ tipp.date | date: '%Y-%m-%d' }}" hidden><a href="{{ tipp.url | relative_url }}"><img src="{% if tipp.cover and tipp.cover != '' %}{% include kartenbild.html bild=tipp.cover %}{% else %}{% include kartenbild.html bild='/assets/img/hoertipp-stempel.png' %}{% endif %}" alt=""><span><b class="kk">Hörtipp fürs Wochenende</b><strong>{{ tipp.kuenstler }}: {{ tipp.title }}</strong><em>{{ tipp.kurztext }}</em></span></a></article>{% endif %}
+  <div class="rel">
+    <b class="kk">{% include termin-anzahl.html nur_zahl=true %} Termine</b>
+    <h2><a href="{{ '/termine/' | relative_url }}">Blues live erleben</a></h2>
+    <p>Suche nach Künstler, Club, Ort oder Umkreis.</p>
+    <a class="kn" href="{{ '/termine/' | relative_url }}">Zum Terminkalender</a>
+  </div>
   </div>
 </section>
 
@@ -88,12 +89,12 @@ title: Startseite
   </ul></section>
     {%- comment -%} WEITERE BEITRÄGE: nur Überschriften, was oben noch nicht steht; mit Berichten zu Neuerscheinungen, ohne Monatslisten {%- endcomment -%}
     <section class="weitere"><h2 class="gr">Weitere Beiträge</h2>
-      <ul>{%- assign wl2 = site.artikel | where_exp: "a", "a.rubrik != 'Hörtipp'" | where_exp: "a", "a.rubrik != 'Album'" | where_exp: "a", "a.nicht_startseite != true" | sort: "date" | reverse -%}{%- assign z = 0 -%}{%- for e in wl2 -%}{%- assign u = e.url | prepend: "|" | append: "|" -%}{%- if weg contains u or e.title contains "Neuerscheinungen im" -%}{%- continue -%}{%- endif -%}{%- assign z = z | plus: 1 -%}{%- if z > 7 -%}{%- break -%}{%- endif -%}
+      <ul>{% if tipp %}<li data-tipp="{{ tipp.date | date: '%Y-%m-%d' }}" hidden><b class="kk">Hörtipp fürs Wochenende</b><h3><a href="{{ tipp.url | relative_url }}">{{ tipp.kuenstler }}: {{ tipp.title }}</a></h3></li>{% endif %}{%- assign wl2 = site.artikel | where_exp: "a", "a.rubrik != 'Hörtipp'" | where_exp: "a", "a.rubrik != 'Album'" | where_exp: "a", "a.nicht_startseite != true" | sort: "date" | reverse -%}{%- assign z = 0 -%}{%- for e in wl2 -%}{%- assign u = e.url | prepend: "|" | append: "|" -%}{%- if weg contains u or e.title contains "Neuerscheinungen im" -%}{%- continue -%}{%- endif -%}{%- assign z = z | plus: 1 -%}{%- if z > 7 -%}{%- break -%}{%- endif -%}
         <li><b class="kk">{% include kicker.html e=e %}</b><h3><a href="{{ e.url | relative_url }}">{% if e.kuenstler and e.kuenstler != "" %}{{ e.kuenstler }}: {{ e.title | split: " (" | first }}{% else %}{{ e.title }}{% endif %}</a></h3></li>{%- endfor -%}
       </ul></section>
     <aside class="erl{% unless fb %} allein{% endunless %}" id="tkarte">
       <b class="kk">In Kürze</b>
-      <h2>Blues erleben</h2>
+      <h2>Nächste Termine</h2>
       {%- for t in tsort -%}{%- assign tag = t.datum | date: "%Y-%m-%d" -%}{%- if tag >= heute0 -%}
       <a class="tnext" data-tag="{{ tag }}"{% if t.vorziehen %} data-vor="1"{% endif %} href="{{ '/termine/' | relative_url }}" hidden><span class="tdatum">{{ t.datum | date: "%d.%m.%Y" }}</span>{% if t.stadt and t.stadt != "" %}<span class="tstadt">{{ t.stadt }}</span>{% endif %}<span class="tname">{{ t.title }}</span>{% if t.ort and t.ort != "" %}<span class="tort">{{ t.ort }}{% if t.uhrzeit and t.uhrzeit != "" %} · {{ t.uhrzeit }}{% endif %}</span>{% endif %}</a>
       {%- endif -%}{%- endfor -%}

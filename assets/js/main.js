@@ -38,14 +38,13 @@
   document.querySelectorAll('[data-wechsel]').forEach(li => { li.hidden = (li.dataset.wechsel === 'neu') !== frisch(li.dataset.vo); });
   // Vorankündigungen: „DEMNÄCHST“ bis zum Erscheinungstag
   document.querySelectorAll('.bald').forEach(n => { const [y, m, d] = n.dataset.vo.split('-').map(Number); n.hidden = new Date(y, m - 1, d) <= heute; });
-  // Hörtipp: ab seinem Datum 12 Uhr bis zum folgenden Montag 0 Uhr neben dem Aufmacher, dafür den Beitrag aus „Wissenswertes“ ausblenden
+  // Hörtipp: ab seinem Datum 12 Uhr bis zum folgenden Montag 0 Uhr als Erstes unter „Weitere Beiträge“
   document.querySelectorAll('[data-tipp]').forEach(li => {
     const [y, m, d] = li.dataset.tipp.split('-').map(Number);
     const ab = new Date(y, m - 1, d, 12), bis = new Date(y, m - 1, d);
     do { bis.setDate(bis.getDate() + 1); } while (bis.getDay() !== 1);
     const jetzt = new Date(), an = jetzt >= ab && jetzt < bis;
     li.hidden = !an;
-    const p4 = document.querySelector('[data-platz4]'); if (p4) p4.hidden = an;
   });
   const ka = $('keinealben');
   if (ka) ka.hidden = !!document.querySelector('[data-wechsel]:not([hidden])');
@@ -220,12 +219,11 @@
   }
 
   // Startseite: Anzahl der Termine ohne die inzwischen vergangenen
-  const ta = $('termin-anzahl');
-  if (ta) {
+  document.querySelectorAll('.termin-anzahl').forEach(ta => {
     const d = new Date(), tag = [d.getFullYear(), String(d.getMonth() + 1).padStart(2, '0'), String(d.getDate()).padStart(2, '0')].join('-');
     const n = ta.dataset.n - ta.dataset.tage.split(' ').filter(t => t && t < tag).length;
     ta.textContent = n.toLocaleString('de-DE');
-  }
+  });
 
   // Blues vor Ort: die nächsten Termine in OWL
   document.querySelectorAll('.owl-termine').forEach(box => {
