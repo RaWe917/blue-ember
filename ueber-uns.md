@@ -19,7 +19,7 @@ Hier geht es um die Menschen und Geschichten hinter der Musik: um Jahrestage und
 
 ## Konzerte
 
-Den Blues zu entdecken heißt auch, ihn live zu erleben. Deshalb gibt es bei uns eine ausführliche Terminliste mit Konzerten und Veranstaltungen aus der Region und darüber hinaus.
+Den Blues zu entdecken heißt auch, ihn live zu erleben. Deshalb gibt es bei uns einen Terminkalender mit über 1.000 Konzerten und Veranstaltungen aus Deutschland und mehreren Nachbarländern.
 
 Da wir in Ostwestfalen-Lippe zu Hause sind, liegt ein Schwerpunkt unserer Konzerttipps auf unserer Region und ihrer Umgebung. Aus dieser Verbundenheit heraus gibt es auch die Rubrik „Blues vor Ort“.
 
