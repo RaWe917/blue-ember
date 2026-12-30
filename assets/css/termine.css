@@ -2,6 +2,7 @@
 h1,h2,h3,p{margin:0}
 a{color:inherit;text-decoration:none}
 ul{list-style:none;margin:0;padding:0}
+.tk h1,.t-umfang{padding-left:var(--ein)}
 .tk h1{font:700 50px/1 var(--f-a);letter-spacing:-.012em}
 .tk{background:var(--n2);color:var(--hellt);border-top:4px solid #f3f1ed;padding:34px 0 30px}
 
@@ -14,7 +15,7 @@ ul{list-style:none;margin:0;padding:0}
 .tspalten{display:grid;grid-template-columns:minmax(0,1fr) 390px;gap:0 38px;align-items:start}
 #dates ul,.monatsliste ul{display:block;margin:0}
 .monat:not([hidden])~.monat{margin-top:44px}
-.monat-kopf{display:flex;justify-content:space-between;align-items:baseline;font:700 38px/1 var(--f-a);padding-bottom:13px;border-bottom:1px solid #1a202c80;position:relative}
+.monat-kopf{display:flex;justify-content:space-between;align-items:baseline;font:700 38px/1 var(--f-a);padding:0 0 13px var(--ein);border-bottom:1px solid #1a202c80;position:relative}
 .monat-kopf::after{content:"";position:absolute;left:0;bottom:-2px;width:120px;height:4px;background:var(--o)}
 .mk-anz{font:500 18px/1 var(--f-s);color:var(--g)}
 .date{display:grid;grid-template-columns:190px 1fr;gap:26px;padding:20px 0 21px;border-bottom:1px solid #1d202526}
@@ -26,7 +27,7 @@ ul{list-style:none;margin:0;padding:0}
 .date p{font-size:18px}
 .date p+p{color:var(--g)}
 .date .more:hover{text-decoration:underline;text-underline-offset:4px}
-.date .more{display:inline-flex;align-items:center;gap:6px;margin-top:9px;font-weight:500}
+.date .more{color:#b54a12;display:inline-flex;align-items:center;gap:6px;margin-top:9px;font-weight:500}
 .date .more svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.7}
 .date .vorst{text-decoration:underline;text-decoration-color:var(--o);text-underline-offset:4px}
 .monatsliste{background:var(--n);color:#f3efe8;border-top:5px solid var(--o);padding:24px 28px 16px;position:sticky;top:16px}
@@ -34,7 +35,7 @@ ul{list-style:none;margin:0;padding:0}
 .monatsliste a{display:flex;justify-content:space-between;padding:11px 0;border-bottom:1px solid #ffffff26;font-size:18px}
 .monatsliste li:last-child a{border:0}
 .monatsliste small{color:#c9c9c7;font-size:17px}
-.monatsliste a[aria-current] span,.monatsliste a:hover span{color:var(--e);font-weight:500}
+.monatsliste a[aria-current] span,.monatsliste a:hover span{color:var(--e);font-weight:500;box-shadow:0 3px 0 var(--o)}
 @media(min-width:801px) and (max-width:1420px){.tspalten{grid-template-columns:minmax(0,1fr) 330px;gap:0 34px}}
 @media(max-width:800px){.tk{padding:24px 0 24px}
 .tk h1{font-size:42px}

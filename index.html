@@ -17,7 +17,7 @@ title: Startseite
 {%- assign wl = site.artikel | where: "rubrik", "Wissenswertes" | where_exp: "a", "a.nicht_startseite != true" | sort: "date" | reverse -%}{%- assign ws = nil -%}
 {%- for a in wl -%}{%- assign u = a.url | prepend: "|" | append: "|" -%}{%- unless weg contains u -%}{%- assign ws = a -%}{%- break -%}{%- endunless -%}{%- endfor -%}
 {%- if ws -%}{%- assign weg = weg | append: ws.url | append: "|" -%}{%- endif -%}
-{%- comment -%} NEW RELEASES: Einträge aus der neuesten Monatsübersicht, die schon etwas Erschienenes enthält (jüngste zuerst) {%- endcomment -%}
+{%- comment -%} NEUERSCHEINUNGEN: Einträge aus der neuesten Monatsübersicht, die schon etwas Erschienenes enthält (jüngste zuerst) {%- endcomment -%}
 {%- assign nrl = site.artikel | where: "rubrik", "Neuerscheinung" | where: "angeheftet", true | sort: "date" | reverse -%}
 {%- if nrl.size < 2 -%}{%- assign nrl2 = site.artikel | where: "rubrik", "Neuerscheinung" | where_exp: "a", "a.angeheftet != true" | sort: "date" | reverse -%}{%- assign nrl = nrl | concat: nrl2 -%}{%- endif -%}
 {%- assign nr = nil -%}{%- assign nre = "" | split: "" -%}
@@ -49,7 +49,7 @@ title: Startseite
   <div class="neben">
     {% if nr %}<section class="rel">
       <b class="kk">{{ nr.title | remove: "Neuerscheinungen im " }}</b>
-      <h2><a href="{{ nr.url | relative_url }}">New Releases</a></h2>
+      <h2><a href="{{ nr.url | relative_url }}">Neuerscheinungen</a></h2>
       <ul>{% for x in nre limit: 4 %}{% assign y = x | split: " – " %}<li><strong>{{ y[0] }}</strong> <em>{{ y[1] | split: " (" | first }}</em></li>{% endfor %}</ul>
       <a class="zu" href="{{ nr.url | relative_url }}">Alle Neuerscheinungen {% include pfeil-lang.html %}</a>
     </section>{% endif %}

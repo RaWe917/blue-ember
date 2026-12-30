@@ -33,7 +33,7 @@ h1 a:hover,h2 a:hover,h3 a:hover,.klein a:hover strong,.alben li a:hover strong{
 .rel li{padding:4px 0;border-top:1px solid #ffffff2b;font-size:18px;line-height:1.25;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .rel li strong{font:700 18.5px/1.25 var(--f-a)}
 .rel li em{font:italic 700 17px/1.25 var(--f-a);color:var(--hellg);margin-left:5px}
-.zu{display:inline-block;margin-top:7px;font-size:17px;font-weight:500}
+.zu{display:inline-block;margin-top:7px;font-size:19px;font-weight:700;color:#e8702c}
 .zu:hover,.ml:hover,.ne:hover{text-decoration:underline;text-underline-offset:4px}
 .klein{border-top:1px solid #ffffff59;padding-top:12px;flex:1}
 .klein a{display:grid;grid-template-columns:104px 1fr;gap:22px;align-items:start}
@@ -92,7 +92,8 @@ a.tk-item:hover{color:var(--e)}
 .erl h2{font:700 38px/1 var(--f-a);margin:7px 0 13px}
 .tnext{display:block;border-top:1px solid #ffffff33;padding:9px 0 10px;order:1}
 .tnext span{display:block}
-.tnext .tdatum{font:700 21px/1 var(--f-a);margin-bottom:5px}
+.tnext .tdatum,.tnext .tstadt{display:inline}
+.tnext .tdatum{font:700 21px/1.1 var(--f-a);margin-right:10px}
 .tnext .tstadt{font-weight:500;font-size:17px;line-height:1.2;color:var(--e)}
 .tnext .tname{font:700 21px/1.2 var(--f-a);margin:2px 0 3px}
 .tnext:hover .tname{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px}
@@ -105,11 +106,12 @@ a.tk-item:hover{color:var(--e)}
 .streifen{background:var(--n2);color:var(--hellt)}
 .alben{display:grid;grid-template-columns:max-content 1fr;padding-top:32px;padding-bottom:30px}
 .al-links{padding-right:44px}
+.awl{padding-left:var(--ein)}
 .alben .gr{color:inherit;border:0;padding-bottom:14px}
-.alben .gr::after{bottom:0;width:78px}
+.alben .gr::after{bottom:0;left:var(--ein);width:78px}
 .awl{margin-top:12px}
-.awl a{display:block;width:max-content;color:var(--o);font:700 27px/1.15 var(--f-a);padding:9px 0}
-.awl a:hover,.awl a:focus-visible{color:#fff;text-decoration:underline var(--o) 3px;text-underline-offset:6px}
+.awl a{display:block;width:max-content;font:700 27px/1.15 var(--f-a);padding:7px 0 6px}
+.awl a+a{margin-top:9px}
 .alben ul{position:relative;align-self:start;list-style:none;margin:0;padding:0 0 0 44px;display:grid;grid-template-columns:repeat(4,1fr);gap:28px}
 .alben ul::before{content:"";position:absolute;left:0;top:0;bottom:0;width:1px;background:linear-gradient(transparent,#ffffff80 22%,#ffffff80 78%,transparent)}
 .alben li{min-width:0}
@@ -174,7 +176,7 @@ a.tk-item:hover{color:var(--e)}
   .alben{display:block;padding-top:30px;padding-bottom:34px}
   .al-links{padding:0}
   .awl{display:flex;gap:26px;margin:8px 0 14px}
-  .awl a{font-size:24px;padding:10px 0}
+  .awl a{font-size:24px;padding:10px 0 7px}.awl a+a{margin:0}
   .alben ul{padding:0;grid-template-columns:1fr 1fr;gap:24px 16px}
   .alben ul::before{display:none}
 }

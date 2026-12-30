@@ -71,7 +71,7 @@ layout: default
 {%- elsif page.rubrik == "Region OWL" -%}{%- assign band = true -%}{%- assign rname = "Aus der Region" -%}{%- assign rlink = "/region-owl/#aus-der-region" -%}{%- assign krume = "Blues vor Ort" -%}{%- assign klink = "/region-owl/" -%}{%- assign zurueck = "Zurück zu Aus der Region" -%}
 {%- elsif page.rubrik == "Wissenswertes" -%}{%- assign rname = "Wissenswertes" -%}{%- assign rlink = "/wissenswertes/" -%}{%- assign zurueck = "Zurück zu Wissenswertes" -%}
 {%- elsif page.rubrik == "Anderes" -%}{%- assign rname = site.data.seiten.anderes.titel -%}{%- assign rlink = "/anderes/" -%}{%- assign zurueck = "Zurück zu " | append: rname -%}
-{%- elsif page.rubrik == "Neuerscheinung" -%}{%- assign rname = "New Releases" -%}{%- assign rlink = "/alben/" -%}{%- assign krume = "Alben" -%}{%- assign klink = "/alben/" -%}{%- assign zurueck = "Zurück zu Alben" -%}{%- assign bild = "" -%}
+{%- elsif page.rubrik == "Neuerscheinung" -%}{%- assign rname = "Neuerscheinungen" -%}{%- assign rlink = "/alben/" -%}{%- assign krume = "Alben" -%}{%- assign klink = "/alben/" -%}{%- assign zurueck = "Zurück zu Alben" -%}{%- assign bild = "" -%}
 {%- else -%}{%- assign rname = page.rubrik -%}{%- assign rlink = "/aktuelles/" -%}{%- assign zurueck = "Zurück zu den neuesten Beiträgen" -%}{%- endif -%}
 {%- assign mitbild = false -%}{%- if bild and bild != "" -%}{%- assign mitbild = true -%}{%- endif -%}
 <div class="albumseite{% unless mitbild %} ohne{% endunless %}"><section class="ak"><div class="bw">

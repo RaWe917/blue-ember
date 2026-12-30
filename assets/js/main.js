@@ -250,11 +250,9 @@
       // Am selben Tag: vorgezogene Termine zuerst (Feld „Auf der Startseite vorziehen“)
       .sort((a, b) => a.dataset.tag.localeCompare(b.dataset.tag) || (b.dataset.vor ? 1 : 0) - (a.dataset.vor ? 1 : 0)).slice(0, 3);
     const kb = tk.querySelector('.kb');
-    alle.forEach((el, i) => {
+    alle.forEach(el => {
       tk.insertBefore(el, kb);
       el.hidden = false;
-      // Gleicher Tag wie der Termin davor: Datum nicht wiederholen
-      if (i > 0 && el.dataset.tag === alle[i - 1].dataset.tag) el.querySelector('.tdatum').hidden = true;
     });
   }
 
