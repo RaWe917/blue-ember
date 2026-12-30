@@ -30,11 +30,10 @@ h1 a:hover,h2 a:hover,h3 a:hover,.rezis h3 a:hover{text-decoration:underline;tex
 .pkt button:hover::before{background:var(--e)}
 .pkt button[aria-current]::before{background:var(--hellt)}
 
-/* Spalte neben dem Aufmacher: zwei gleich große Hinweise (Neuerscheinungen, Terminkalender). Auf der Kante zum Foto liegt eine eisblaue Linie, die oben und unten ausläuft */
-.neben{position:relative;background:linear-gradient(180deg,#5a5a57 0,#484846 44%,#2e2e2d 62%,#212120 100%);min-width:0;display:flex;flex-direction:column}
+/* Spalte neben dem Aufmacher: zwei gleich große Hinweise (Neuerscheinungen, Terminkalender). Das Foto endet rechts mit harter Kante (Baffi 30.12.) */
+.neben{background:linear-gradient(180deg,#5a5a57 0,#484846 44%,#2e2e2d 62%,#212120 100%);min-width:0;display:flex;flex-direction:column}
 .rel{padding:18px max(40px,calc(50vw - 680px)) 20px 34px}
 .rel{position:relative;padding-top:14px;padding-bottom:16px;flex:1;display:flex;flex-direction:column;justify-content:center;align-items:flex-start}
-.neben::before{content:"";position:absolute;z-index:1;left:0;top:0;bottom:0;width:1px;background:linear-gradient(transparent,var(--e) 30%,var(--e) 70%,transparent)}
 /* dünne eisblaue Linie zwischen den beiden Beiträgen, läuft an beiden Enden aus */
 .rel::after{content:"";position:absolute;left:34px;right:max(40px,calc(50vw - 680px));bottom:0;height:1px;background:linear-gradient(90deg,transparent,var(--e) 22%,var(--e) 60%,transparent)}
 .rel:last-child::after{display:none}
@@ -138,7 +137,6 @@ a.tk-item:hover{color:var(--e)}
   .ht p:not(.kt)::before{height:5px;margin:18px 0 14px}
   .ht .kn{margin-top:22px;padding:13px 26px 12px;font-size:18px}
   .pkt{left:8px;bottom:16px}
-  .neben::before{left:16px;right:16px;top:0;bottom:auto;width:auto;height:1px;background:linear-gradient(90deg,transparent,var(--e) 22%,var(--e) 60%,transparent)}
   .rel{padding:22px 16px 24px}.rel::after{left:16px;right:16px}.rel h2{font-size:33px;margin:6px 0 8px}.rel p{font-size:19px;margin-bottom:16px}.rel .kn{align-self:stretch;text-align:center;padding:10px}
   .ticker .bw{gap:16px;font-size:17px;min-height:50px}
   .ticker:not(.laeuft) .bw{padding-top:12px;padding-bottom:12px}
