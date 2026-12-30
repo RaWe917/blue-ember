@@ -1,11 +1,13 @@
 # Bands auf der Seite Bluesszene, nur der Name. Diese Datei ist öffentlich einsehbar: keine Kontaktdaten oder Notizen eintragen.
 bands:
   - name: "Mister Blues"
+  - name: "Bad Temper Joe"
   - name: "Belly Roosters"
   - name: "Blues Kitchen Band"
-  - name: "Henrik Freischlader"
   - name: "Gregor Hilden"
+  - name: "Henrik Freischlader"
   - name: "Jumpin’ Five Blues Band"
+  - name: "Michael van Merwyk"
   - name: "PeeWee Bluesgang"
   - name: "Richie Arndt"
   - name: "Somebody Wrong Bluesband"
