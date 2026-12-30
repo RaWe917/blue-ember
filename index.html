@@ -66,6 +66,7 @@ title: Startseite
     {%- assign liste = site.artikel | where_exp: "a", "a.rubrik != 'Hörtipp'" | where_exp: "a", "a.rubrik != 'Album'" | where_exp: "a", "a.rubrik != 'Neuerscheinung'" | where_exp: "a", "a.angeheftet != true" | where_exp: "a", "a.nicht_startseite != true" | sort: "date" | reverse -%}{%- assign n = 0 -%}
     {%- for e in liste -%}{%- assign u = e.url | prepend: "|" | append: "|" -%}{%- if weg contains u -%}{%- continue -%}{%- endif -%}{%- assign n = n | plus: 1 -%}{%- if n > 2 -%}{%- break -%}{%- endif -%}
     {%- assign alb = false -%}{%- if e.kuenstler and e.kuenstler != "" -%}{%- assign alb = true -%}{%- endif -%}{%- if e.kartenbild and e.kartenbild != "" -%}{%- assign eb = e.kartenbild -%}{%- else -%}{%- assign eb = e.bild -%}{%- endif -%}
+    {%- assign weg = weg | append: e.url | append: "|" -%}
     <article class="be b{{ n }}">
       {% if eb and eb != "" %}<a class="bi{% if alb or e.bild_seitlich or e.rubrik == "In eigener Sache" %} c{% endif %}" href="{{ e.url | relative_url }}" tabindex="-1" aria-hidden="true"><img src="{% include kartenbild.html bild=eb gross=true %}" alt="" loading="lazy"></a>{% endif %}
       <b class="kk">{% include kicker.html e=e %}</b>
@@ -84,6 +85,11 @@ title: Startseite
   <ul>{%- assign al1 = site.artikel | where: "rubrik", "Album" -%}{%- assign al = al1 | sort: "date" | reverse -%}{%- assign z = 0 -%}{%- for e in al -%}{%- if e.title contains "Neuerscheinungen im" -%}{%- continue -%}{%- endif -%}{%- assign v = e.vo | date: "%Y-%m-%d" -%}{%- if e.vo and v > heute0 -%}{%- continue -%}{%- endif -%}{%- assign u = e.url | prepend: "|" | append: "|" -%}{%- if weg contains u or z == 4 -%}{%- continue -%}{%- endif -%}{%- assign z = z | plus: 1 -%}
     <li><a href="{{ e.url | relative_url }}" tabindex="-1" aria-hidden="true"><img src="{% include kartenbild.html bild=e.bild %}" alt="" loading="lazy"></a><div><b class="kk">{% include kicker.html e=e %}</b><h3><a href="{{ e.url | relative_url }}">{{ e.kuenstler }}: <em>{{ e.title }}</em></a></h3><p>{{ e.kurztext }}</p><a class="ml" href="{{ e.url | relative_url }}">Mehr lesen {% include pfeil-lang.html %}</a></div></li>{%- endfor -%}
   </ul></section>
+    {%- comment -%} WEITERE BEITRÄGE: nur Überschriften, was oben noch nicht steht; mit Berichten zu Neuerscheinungen, ohne Monatslisten {%- endcomment -%}
+    <section class="weitere"><h2 class="gr">Weitere Beiträge</h2>
+      <ul>{%- assign wl2 = site.artikel | where_exp: "a", "a.rubrik != 'Hörtipp'" | where_exp: "a", "a.rubrik != 'Album'" | where_exp: "a", "a.nicht_startseite != true" | sort: "date" | reverse -%}{%- assign z = 0 -%}{%- for e in wl2 -%}{%- assign u = e.url | prepend: "|" | append: "|" -%}{%- if weg contains u or e.title contains "Neuerscheinungen im" -%}{%- continue -%}{%- endif -%}{%- assign z = z | plus: 1 -%}{%- if z > 7 -%}{%- break -%}{%- endif -%}
+        <li><b class="kk">{% include kicker.html e=e %}</b><h3><a href="{{ e.url | relative_url }}">{% if e.kuenstler and e.kuenstler != "" %}{{ e.kuenstler }}: {{ e.title | split: " (" | first }}{% else %}{{ e.title }}{% endif %}</a></h3></li>{%- endfor -%}
+      </ul></section>
     <aside class="erl{% unless fb %} allein{% endunless %}" id="tkarte">
       <b class="kk">In Kürze</b>
       <h2>Blues erleben</h2>
