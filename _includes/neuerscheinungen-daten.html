@@ -10,3 +10,8 @@
   {%- assign nre = z | split: "@@" -%}{%- if nre.size > 0 -%}{%- assign nr = a -%}{%- break -%}{%- endif -%}
 {%- endfor -%}
 {%- if nr -%}{%- assign nrm = nr.title | split: " 20" | first -%}{%- assign nrw = nre.size | minus: 3 -%}{%- if nr.angeheftet == true -%}{%- assign nrz = "/neuerscheinungen/" -%}{%- else -%}{%- assign nrz = nr.url -%}{%- endif -%}{%- endif -%}
+{%- comment -%} dazu die drei Gruppen als "Überschrift##Interpret – Titel@@…": Vorankündigungen in Reihenfolge der Liste, sonst jüngste zuerst {%- endcomment -%}
+{%- assign nrg = "" | split: "" -%}
+{%- if nr -%}{%- assign c = nr.content -%}{%- unless c contains "<li>" -%}{%- assign c = c | markdownify -%}{%- endunless -%}{%- assign gr = c | split: "<h3" -%}
+{%- capture gz -%}{%- for g in gr offset: 1 -%}{%- assign gt = g | split: "</h3>" | first | split: ">" | last -%}{%- assign gl = g | split: "<li>" -%}{%- assign gn = gl.size | minus: 1 -%}{%- if gn > 0 -%}{{ gt }}##{%- if gt contains "Vorank" -%}{%- for x in gl offset: 1 limit: 2 -%}{{ x | split: "<strong>" | last | split: "</strong>" | first }}@@{%- endfor -%}{%- else -%}{%- assign go = gl.size | minus: 2 | at_least: 1 -%}{%- for x in gl reversed offset: go limit: 2 -%}{{ x | split: "<strong>" | last | split: "</strong>" | first }}@@{%- endfor -%}{%- endif -%}%%{%- endif -%}{%- endfor -%}{%- endcapture -%}
+{%- assign nrg = gz | split: "%%" -%}{%- endif -%}

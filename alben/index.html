@@ -2,19 +2,14 @@
 layout: default
 title: Alben
 ---
-{%- comment -%} Übersicht: alle Alben (Monatsübersicht oben, dann neue und ältere Albumvorstellungen, wegweisende Alben, Vorankündigungen) {%- endcomment -%}
+{%- comment -%} Übersicht: alle Albumvorstellungen (Rezensionen, Kurzvorstellungen, wegweisende Alben). Die Monatslisten stehen getrennt davon unter /neuerscheinungen/ {%- endcomment -%}
 {%- assign neu = site.artikel | where: "rubrik", "Neuerscheinung" -%}{%- assign alb = site.artikel | where: "rubrik", "Album" -%}
-{%- assign liste = neu | concat: alb -%}
-{%- assign oben = liste | where: "angeheftet", true | sort: "date" | reverse -%}
-{%- assign rest = liste | where_exp: "a", "a.angeheftet != true" | sort: "date" | reverse -%}
+{%- assign liste = neu | concat: alb | sort: "date" | reverse -%}
 <div class="ueb"><section class="uk mit-reitern"><div class="bw">
   <h1>{{ site.data.seiten.alben.titel }}</h1>
   {% include alben-reiter.html aktiv="alle" %}
 </div></section><div class="bw ui">
   <ul class="zeilen">
-    {% include neuerscheinungen-block.html %}
-    {% for e in oben %}{% unless e.title contains "Neuerscheinungen im" %}{% include karte-artikel.html e=e %}{% endunless %}{% endfor %}
-    {% if nr or oben.size > 0 %}<li class="zwi"><h2 class="gr">Albumvorstellungen</h2></li>{% endif %}
-    {% for e in rest %}{% include karte-artikel.html e=e %}{% endfor %}
+    {% for e in liste %}{% unless e.title contains "Neuerscheinungen im" %}{% include karte-artikel.html e=e %}{% endunless %}{% endfor %}
   </ul>
 </div></div>

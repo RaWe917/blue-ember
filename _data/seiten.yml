@@ -1,8 +1,9 @@
 alben:
   titel: Alben
-  hinweis_neu: Hier findest du ausgewählte Neuerscheinungen des Monats und Vorankündigungen.
-  hinweis_alben: Hier findest du alle unsere Albumvorstellungen und die Neuerscheinungen des Monats.
+  hinweis_alben: Hier findest du alle unsere Albumvorstellungen, von der kurzen Vorstellung bis zur Rezension.
   hinweis_wegweisend: Hier stellen wir in loser Folge Alben vor, die den Blues geprägt haben.
+neuerscheinungen:
+  untertitel: Neu erschienen, neu aufgelegt und angekündigt
 wissenswertes:
   titel: Wissenswertes
   untertitel: Alles rund um die Blue Note

@@ -1,7 +1,7 @@
 /* Startseite */
 h1,h2,h3,p{margin:0}
 a{color:inherit;text-decoration:none}
-h1 a:hover,h2 a:hover,h3 a:hover,.klein a:hover strong,.alben li a:hover strong{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px}
+h1 a:hover,h2 a:hover,h3 a:hover,.alben li a:hover strong{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px}
 .kk{display:block;font:500 15.5px/1.2 var(--f-s);letter-spacing:.08em;text-transform:uppercase;color:var(--e)}
 
 /* Aufmacher */
@@ -27,28 +27,19 @@ h1 a:hover,h2 a:hover,h3 a:hover,.klein a:hover strong,.alben li a:hover strong{
 
 /* Spalte neben dem Aufmacher */
 .neben{background:var(--n2);padding:16px max(34px,calc(50vw - 680px)) 14px 34px;min-width:0;display:flex;flex-direction:column}
-.rel{padding-bottom:12px}
-.rel h2{font:700 27px/1.14 var(--f-a);margin:3px 0 7px}
-.rel ul{list-style:none;margin:0;padding:0}
-.rel li{padding:4px 0;border-top:1px solid #ffffff2b;font-size:18px;line-height:1.25;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.rel li strong{font:700 18.5px/1.25 var(--f-a)}
-.rel li em{font:italic 700 17px/1.25 var(--f-a);color:var(--hellg);margin-left:5px}
-.zu{display:inline-block;margin-top:7px;font-size:19px;font-weight:700;color:#e8702c}
-.zu:hover{text-decoration:underline;text-underline-offset:4px}
+.rel h2{font:700 38px/1.05 var(--f-a);letter-spacing:-.012em;margin:5px 0 12px}
+.rel h3{font:500 15px/1.2 var(--f-s);letter-spacing:.06em;color:var(--e);border-top:1px solid #ffffff33;padding:9px 0 3px}
+.rel ul{list-style:none;margin:0;padding:0 0 8px}
+.rel li{font-size:18px;line-height:1.35;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.rel li strong{font:700 19px/1.35 var(--f-a)}
+.rel li em{font:italic 700 17px/1.35 var(--f-a);color:var(--hellg);margin-left:5px}
+.rel .kn{align-self:flex-start;margin-top:auto}
 /* „Mehr lesen“ und „Alle Beiträge“: dunkle Schrift mit dünner oranger Linie */
 .ml,.ne{text-decoration:underline var(--o) 1.5px;text-underline-offset:5px}
 .ml:hover,.ne:hover{text-decoration-thickness:3px}
 .ml .pf,.ne .pf{margin-left:10px}
-.klein{border-top:1px solid #ffffff59;padding-top:12px;flex:1}
-.klein a{display:grid;grid-template-columns:104px 1fr;gap:22px;align-items:start}
-.klein a.ohne{display:block}
-.klein img{width:104px;height:104px;object-fit:cover;object-position:50% 0}
-.klein strong{display:block;font:700 21px/1.14 var(--f-a);margin:4px 0}
-.klein em{display:block;font-style:normal;font-size:16.5px;line-height:1.3;color:var(--hellg)}
-
 /* Kacheln ohne Cover sind so grau wie der Grund: heller Rand */
 .fo-bild img[src*="albumgrafik-"]{box-sizing:border-box;margin:auto;padding:0;width:min(100cqw - 32px,100cqh - 52px);height:auto;aspect-ratio:1;border:2px solid var(--creme)}
-.klein img[src*="hoertipp-stempel"],.klein img[src*="albumgrafik-"]{border:1px solid var(--creme)}
 
 /* Laufband „Aktuell“: ein Hinweis steht still, ab zwei läuft es */
 .ticker{background:var(--n);color:#fff;margin-top:30px}
@@ -83,7 +74,7 @@ a.tk-item:hover{color:var(--e)}
 .be h3{font:700 28px/1.14 var(--f-a);margin:9px 0 8px}
 .be p{color:var(--g)}
 .ml{display:inline-flex;align-items:center;margin-top:auto;padding-top:14px;font-weight:500}
-.b3 .ml,.b4 .ml{padding-bottom:31px}
+.b3 .ml,.b4 .ml,.drei:has(.btipp:not([hidden])) .b2 .ml{padding-bottom:31px}
 .gross{position:relative;grid-area:1/3;min-height:440px;margin-bottom:-18px;overflow:hidden;background:#1b1b1a;color:#fff}
 .gross>img{position:absolute;left:0;top:-17%;width:100%;height:117%;object-fit:cover;object-position:50% 20%}
 .gross::after{content:"";position:absolute;inset:30% 0 0;background:linear-gradient(transparent,#1b1b1ae0 58%,#1b1b1af5)}
@@ -126,7 +117,6 @@ a.tk-item:hover{color:var(--e)}
 @media (min-width:801px) and (max-width:1420px){
   .buehne{min-height:372px}
   .ht{width:245px}.ht h1,.ht h2{font-size:36px}
-  .klein a{gap:18px}
   .rel li strong{font-size:17.5px}.rel li em{font-size:16px}
   .drei{grid-template-columns:1fr 1fr 340px;gap:50px 30px}
   .erl{padding:22px}
@@ -135,7 +125,6 @@ a.tk-item:hover{color:var(--e)}
   .held{grid-template-columns:58fr 42fr}
   .fo-bild{margin-left:10px}.ht{width:215px}.ht h1,.ht h2{font-size:31px}
   .neben{padding-left:22px;padding-right:22px}
-  .klein a{grid-template-columns:80px 1fr;gap:14px}.klein img{width:80px;height:80px}
   .drei{grid-template-columns:1fr 1fr 290px;gap:44px 24px}
   .be h3{font-size:25px}.gross h3{font-size:31px}.erl h2{font-size:33px}.erl{padding:20px 18px}.kb .kn{font-size:18px}
   .al-links{padding-right:26px}.alben ul{padding-left:26px;gap:20px}
@@ -157,12 +146,10 @@ a.tk-item:hover{color:var(--e)}
   .nw{position:static;display:block;padding:16px 16px 0;text-shadow:none}
   .pkt{left:8px;bottom:16px}
   .neben{padding:26px 16px 22px}
-  .rel{padding-bottom:22px}
-  .rel h2{font-size:32px;margin:6px 0 10px}
-  .rel li{white-space:normal;padding:8px 0}
-  .klein{padding-top:22px}
-  .klein a{gap:16px}
-  .klein strong{font-size:22px}.klein em{font-size:18px}
+  .rel h2{font-size:40px;margin:8px 0 14px}
+  .rel h3{padding:12px 0 4px}.rel ul{padding-bottom:12px}
+  .rel li{white-space:normal;padding:3px 0}
+  .rel .kn{align-self:stretch;text-align:center;margin-top:6px}
   .ticker .bw{gap:16px;font-size:17px;min-height:50px}
   .ticker:not(.laeuft) .bw{padding-top:12px;padding-bottom:12px}
   .ne{float:none;padding:12px 0 6px}
@@ -172,7 +159,7 @@ a.tk-item:hover{color:var(--e)}
   .drei{display:flex;flex-direction:column;gap:0}
   .be{order:2;margin-bottom:34px}
   .b3,.b4{order:4}
-  .b3 .ml,.b4 .ml{padding-bottom:0}
+  .b3 .ml,.b4 .ml,.drei:has(.btipp:not([hidden])) .b2 .ml{padding-bottom:0}
   .gross{order:1;margin:-4px -16px 34px;min-height:560px}
   .gross>div{left:16px;right:16px;bottom:22px}
   .erl{order:3;margin:0 -16px 36px;padding:22px 16px}
