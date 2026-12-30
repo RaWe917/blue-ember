@@ -6,7 +6,7 @@ kuenstler: Taylor Hollingsworth
 title: Folk N’ Roll
 label: Dial Back Sound
 vo: 2026-08-21
-artikel_titel: "Folk ’n’ Roll aus Alabama"
+artikel_titel: "Folk N’ Roll aus Alabama"
 links:
   - titel: Taylor Hollingsworth – offizielle Website
     url: https://taylorhollingsworth.org
@@ -37,7 +37,7 @@ Die zehn Eigenkompositionen setzen dabei unterschiedliche Schwerpunkte. Der Open
 
 Das Album vermittelt trotz der unterschiedlichen Stile insgesamt einen sehr geschlossenen Eindruck, der durch die sehr zurückhaltende Instrumentierung und die dadurch geschaffene Grundstimmung entsteht.
 
-Nicht unerwähnt bleiben sollte noch das durchaus beeindruckende Gitarrenspiel Hollingsworths: ganz gleich, ob als Solo oder begleitend.
+Hollingsworths präzises Gitarrenspiel steht in fast allen Arrangements im Zentrum, egal ob als Solo oder begleitend.
 
 Wer die Verbindung von Folk, Rock ’n’ Roll und Blues mit melodischem Gitarrenspiel und einer weit zurückgenommenen Instrumentierung mag, die sowohl den Texten als auch den einzelnen Instrumenten viel Raum gibt, wird dieses Album zu schätzen wissen.
 
