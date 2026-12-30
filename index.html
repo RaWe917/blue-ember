@@ -28,7 +28,7 @@ title: Startseite
       <div class="ht">
         <b class="kk">{% include kicker.html e=a %}</b>
         <{{ tg }}><a href="{{ a.url | relative_url }}">{% if a.artikel_titel and a.artikel_titel != "" %}{{ a.artikel_titel | remove: "Wegweisende Alben: " }}{% elsif alb %}{{ a.kuenstler }}{% else %}{{ a.title }}{% endif %}</a></{{ tg }}>
-        {% if alb %}<p><strong>{{ a.kuenstler }}</strong><em>{{ a.title }}</em></p>{% else %}<p>{{ a.kurztext }}</p>{% endif %}
+        {% if alb %}<p><strong>{{ a.kuenstler }}</strong><em>{{ a.title }}</em></p>{% if a.kurztext %}<p class="kt">{{ a.kurztext }}</p>{% endif %}{% else %}<p>{{ a.kurztext }}</p>{% endif %}
         <a class="kn" href="{{ a.url | relative_url }}">{% if alb %}Zur Rezension{% else %}Zum Beitrag{% endif %}</a>
       </div>
       {% if quer and a.bildnachweis and a.bildnachweis != "" %}<small class="nw">{{ a.bildnachweis }}</small>{% endif %}
@@ -39,10 +39,8 @@ title: Startseite
   <div class="neben">
   {% if nr %}<div class="rel">
     <b class="kk">{{ nr.title | remove: "Neuerscheinungen im " }}</b>
-    <h2><a href="{{ nrz | relative_url }}">Neuerscheinungen</a></h2>
-    {% for g in nrg %}{% assign t = g | split: "##" %}{% assign l = t[1] | split: "@@" %}<h3>{{ t[0] | replace: "Aktuelle Neuerscheinungen", "Aktuell" }}</h3>
-    <ul>{% for x in l %}{% assign y = x | split: " – " %}<li><strong>{{ y[0] }}</strong> <em>{{ y[1] | split: " (" | first }}</em></li>{% endfor %}</ul>
-    {% endfor %}<a class="kn" href="{{ nrz | relative_url }}">Zur ganzen Liste</a>
+    <h2><a href="{{ nrz | relative_url }}">Ausgewählte Neuerscheinungen des Monats</a></h2>
+    <a class="kn" href="{{ nrz | relative_url }}">Zur Liste</a>
   </div>{% endif %}
     {% if ws %}<article class="klein" data-platz4><a{% unless ws.bild and ws.bild != "" %} class="ohne"{% endunless %} href="{{ ws.url | relative_url }}">{% if ws.bild and ws.bild != "" %}<img src="{% include kartenbild.html bild=ws.bild %}" alt="">{% endif %}<span><b class="kk">{% include kicker.html e=ws %}</b><strong>{{ ws.title }}</strong><em>{{ ws.kurztext }}</em></span></a></article>{% endif %}
     {% if tipp %}<article class="klein" data-tipp="{{ tipp.date | date: '%Y-%m-%d' }}" hidden><a href="{{ tipp.url | relative_url }}"><img src="{% if tipp.cover and tipp.cover != '' %}{% include kartenbild.html bild=tipp.cover %}{% else %}{% include kartenbild.html bild='/assets/img/hoertipp-stempel.png' %}{% endif %}" alt=""><span><b class="kk">Hörtipp fürs Wochenende</b><strong>{{ tipp.kuenstler }}: {{ tipp.title }}</strong><em>{{ tipp.kurztext }}</em></span></a></article>{% endif %}
