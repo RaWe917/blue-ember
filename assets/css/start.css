@@ -80,7 +80,7 @@ a.tk-item:hover{color:var(--e)}
 .be{display:flex;flex-direction:column;align-items:flex-start;min-width:0}
 .bi{display:block;width:100%;flex:none;aspect-ratio:3/2;margin-bottom:16px;overflow:hidden}
 .bi img{width:100%;height:100%;object-fit:cover;object-position:50% 20%}
-.bi.c{background:#e3ded5;padding:22px}
+.bi.c{background:#e6dccb;padding:22px}
 .bi.c img{object-fit:contain;object-position:50% 50%}
 .be .kk{color:var(--ed)}
 .be h3{font:700 28px/1.14 var(--f-a);margin:9px 0 8px}
@@ -110,7 +110,7 @@ a.tk-item:hover{color:var(--e)}
 .kb .kn{display:block;text-align:center;padding:14px 10px 13px;white-space:nowrap}
 
 /* Alben */
-.streifen{background:var(--n2);color:var(--hellt)}
+.streifen{background:linear-gradient(180deg,#5a5a57 0,#484846 40%,#2e2e2d 75%,#212120 100%);color:var(--hellt)}
 .alben{display:grid;grid-template-columns:max-content 1fr;padding-top:32px;padding-bottom:30px}
 .al-links{padding-right:44px}
 .awl{padding-left:var(--ein)}
