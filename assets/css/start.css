@@ -23,7 +23,6 @@ h1 a:hover,h2 a:hover,h3 a:hover,.rezis h3 a:hover{text-decoration:underline;tex
 .quer .fo-bild{position:absolute;inset:0 0 0 max(210px,calc(50vw - 510px));margin:0}
 .quer .fo-bild img{object-fit:cover;object-position:50% 40%;padding:0}
 .quer .fo-bild::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#212120 0,#212120d0 14%,#21212066 30%,#21212000 48%),linear-gradient(0deg,#212120d9 0,#21212080 18%,#21212000 42%)}
-.nw{position:absolute;z-index:1;right:24px;bottom:12px;font-size:14px;color:#e8e3dacc;text-shadow:0 0 4px #000,0 1px 2px #000}
 .pkt{position:absolute;z-index:2;left:calc(max(40px,50vw - 680px) + 190px);bottom:29px;display:flex}
 .pkt button{width:28px;height:28px;padding:8px;border:0;background:none;cursor:pointer}
 .pkt button::before{content:"";display:block;width:12px;height:12px;border-radius:50%;background:#8d8d87}
@@ -111,7 +110,6 @@ a.tk-item:hover{color:var(--e)}
   .ht{width:230px}.quer .ht{width:260px}.ht h1,.ht h2{font-size:29px}.ht .kt{-webkit-line-clamp:3;font-size:16px}
   .quer .fo-bild{left:110px}
   .rel{padding-left:22px;padding-right:22px}.rel::after{left:22px;right:22px}.rel h2{font-size:27px}
-  .nw{max-width:calc(100% - 330px);text-align:right;line-height:1.2}
   .quer .fo-bild::after{background:linear-gradient(90deg,#212120 0,#212120d9 34%,#21212080 56%,#21212000 76%),linear-gradient(0deg,#212120d9 0,#21212000 40%)}
   .drei{grid-template-columns:1fr 1fr 290px;gap:44px 24px}
   .be h3{font-size:25px}.gross h3{font-size:31px}.erl h2{font-size:33px}.erl{padding:20px 18px}
@@ -126,7 +124,6 @@ a.tk-item:hover{color:var(--e)}
   .fo.quer:not([hidden]){display:flex;align-items:flex-end;min-height:min(138vw,600px);padding-bottom:58px}
   .quer .fo-bild{aspect-ratio:auto;inset:0}
   .fo-bild img[src*="albumgrafik-"]{width:min(100cqw - 32px,100cqh - 52px)}
-  .nw{right:16px;bottom:16px;font-size:13px;max-width:62%;text-align:right;line-height:1.2}
   .quer .fo-bild img{height:72%;object-position:50% 40%}
   .quer .fo-bild::after{background:linear-gradient(0deg,#212120 28%,#212120d9 45%,#21212073 62%,#21212000 84%)}
   .quer .ht{width:100%}

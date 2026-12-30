@@ -29,7 +29,6 @@ title: Startseite
         {% if alb %}<p><strong>{{ a.kuenstler }}</strong><em>{{ a.title }}</em></p>{% if a.kurztext %}<p class="kt">{{ a.kurztext }}</p>{% endif %}{% else %}<p>{{ a.kurztext }}</p>{% endif %}
         <a class="kn" href="{{ a.url | relative_url }}">{% if alb %}Zur Rezension{% else %}Zum Beitrag{% endif %}</a>
       </div>
-      {% if quer and a.bildnachweis and a.bildnachweis != "" %}<small class="nw">{{ a.bildnachweis }}</small>{% endif %}
     </article>
     {%- endfor -%}
     {% if aml.size > 1 %}<div class="pkt" role="group" aria-label="Aufmacher wählen">{% for a in aml limit: 3 %}<button type="button" aria-label="Aufmacher {{ forloop.index }}: {{ a.kuenstler | default: a.title | escape }}"{% if forloop.first %} aria-current="true"{% endif %}></button>{% endfor %}</div>{% endif %}
