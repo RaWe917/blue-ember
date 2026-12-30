@@ -38,7 +38,7 @@
   document.querySelectorAll('[data-wechsel]').forEach(li => { li.hidden = (li.dataset.wechsel === 'neu') !== frisch(li.dataset.vo); });
   // Vorankündigungen: „DEMNÄCHST“ bis zum Erscheinungstag
   document.querySelectorAll('.bald').forEach(n => { const [y, m, d] = n.dataset.vo.split('-').map(Number); n.hidden = new Date(y, m - 1, d) <= heute; });
-  // Hörtipp: ab seinem Datum 12 Uhr bis zum folgenden Montag 0 Uhr ganz vorn auf der Startseite, dafür vierte Karte ausblenden
+  // Hörtipp: ab seinem Datum 12 Uhr bis zum folgenden Montag 0 Uhr neben dem Aufmacher, dafür den Beitrag aus „Wissenswertes“ ausblenden
   document.querySelectorAll('[data-tipp]').forEach(li => {
     const [y, m, d] = li.dataset.tipp.split('-').map(Number);
     const ab = new Date(y, m - 1, d, 12), bis = new Date(y, m - 1, d);
