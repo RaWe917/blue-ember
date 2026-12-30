@@ -30,13 +30,11 @@ h1 a:hover,h2 a:hover,h3 a:hover,.rezis h3 a:hover{text-decoration:underline;tex
 .pkt button:hover::before{background:var(--e)}
 .pkt button[aria-current]::before{background:var(--hellt)}
 
-/* Spalte neben dem Aufmacher: zwei gleich große Hinweise (Neuerscheinungen, Terminkalender). Das Foto läuft rechts weich in ihr Grau aus */
-.neben,.fo::before,.quer::after{background:linear-gradient(180deg,#5a5a57 0,#484846 44%,#2e2e2d 62%,#212120 100%)}
-.fo::before,.quer::after{content:"";position:absolute;top:0;bottom:0;right:0;width:26%;-webkit-mask:linear-gradient(90deg,#0000,#0003 35%,#000a 70%,#000);mask:linear-gradient(90deg,#0000,#0003 35%,#000a 70%,#000);pointer-events:none}
-.quer::before{display:none}
-.neben{min-width:0;display:flex;flex-direction:column}
+/* Spalte neben dem Aufmacher: zwei gleich große Hinweise (Neuerscheinungen, Terminkalender). Auf der Kante zum Foto liegt eine eisblaue Linie, die oben und unten ausläuft */
+.neben{position:relative;background:linear-gradient(180deg,#5a5a57 0,#484846 44%,#2e2e2d 62%,#212120 100%);min-width:0;display:flex;flex-direction:column}
 .rel{padding:18px max(40px,calc(50vw - 680px)) 20px 34px}
 .rel{position:relative;padding-top:14px;padding-bottom:16px;flex:1;display:flex;flex-direction:column;justify-content:center;align-items:flex-start}
+.neben::before{content:"";position:absolute;z-index:1;left:0;top:0;bottom:0;width:1px;background:linear-gradient(transparent,var(--e) 30%,var(--e) 70%,transparent)}
 /* dünne eisblaue Linie zwischen den beiden Beiträgen, läuft an beiden Enden aus */
 .rel::after{content:"";position:absolute;left:34px;right:max(40px,calc(50vw - 680px));bottom:0;height:1px;background:linear-gradient(90deg,transparent,var(--e) 22%,var(--e) 60%,transparent)}
 .rel:last-child::after{display:none}
@@ -101,9 +99,6 @@ a.tk-item:hover{color:var(--e)}
 .tnext .tname{font:700 21px/1.2 var(--f-a);margin:2px 0 3px}
 .tnext:hover .tname{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px}
 .tnext .tort{font-size:17px;line-height:1.3;color:#c9c9c7}
-.kb{order:2;margin-top:auto;border-top:1px solid #ffffff33;padding-top:16px}
-.kb p{font-size:17px;line-height:1.35;margin-bottom:13px;color:var(--hellg)}
-.kb .kn{display:block;text-align:center;padding:14px 10px 13px;white-space:nowrap}
 
 /* Alben */
 
@@ -120,7 +115,7 @@ a.tk-item:hover{color:var(--e)}
   .nw{max-width:calc(100% - 330px);text-align:right;line-height:1.2}
   .quer .fo-bild::after{background:linear-gradient(90deg,#212120 0,#212120d9 34%,#21212080 56%,#21212000 76%),linear-gradient(0deg,#212120d9 0,#21212000 40%)}
   .drei{grid-template-columns:1fr 1fr 290px;gap:44px 24px}
-  .be h3{font-size:25px}.gross h3{font-size:31px}.erl h2{font-size:33px}.erl{padding:20px 18px}.kb .kn{font-size:18px}
+  .be h3{font-size:25px}.gross h3{font-size:31px}.erl h2{font-size:33px}.erl{padding:20px 18px}
 }
 @media (max-width:800px){
   .held{display:block}
@@ -143,8 +138,7 @@ a.tk-item:hover{color:var(--e)}
   .ht p:not(.kt)::before{height:5px;margin:18px 0 14px}
   .ht .kn{margin-top:22px;padding:13px 26px 12px;font-size:18px}
   .pkt{left:8px;bottom:16px}
-  .fo::before,.fo.quer::after{display:none}
-  .neben{background:linear-gradient(180deg,#212120 0,#3a3a38 34px,#50504d 80px,#575754 130px,#484846 50%,#2e2e2d 72%,#212120 100%)}
+  .neben::before{left:16px;right:16px;top:0;bottom:auto;width:auto;height:1px;background:linear-gradient(90deg,transparent,var(--e) 22%,var(--e) 60%,transparent)}
   .rel{padding:22px 16px 24px}.rel::after{left:16px;right:16px}.rel h2{font-size:33px;margin:6px 0 8px}.rel p{font-size:19px;margin-bottom:16px}.rel .kn{align-self:stretch;text-align:center;padding:10px}
   .ticker .bw{gap:16px;font-size:17px;min-height:50px}
   .ticker:not(.laeuft) .bw{padding-top:12px;padding-bottom:12px}
@@ -157,7 +151,6 @@ a.tk-item:hover{color:var(--e)}
   .gross{order:1;margin:-4px -16px 34px;min-height:560px}
   .gross>div{left:16px;right:16px;bottom:22px}
   .erl{order:3;margin:0 -16px 36px;padding:22px 16px}
-  .kb{margin-top:0}
 }
 
 /* Zweite Reihe: Rezensionen mit kleinem Cover, daneben weitere Beiträge nur mit Überschrift, rechts die Termine */

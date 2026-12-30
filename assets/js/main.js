@@ -241,15 +241,14 @@
     }));
   }
 
-  // Startseite: die nächsten fünf Termine unter „Blues erleben“
+  // Startseite: die nächsten fünf Termine unter „Nächste Termine“
   const tk = $('tkarte');
   if (tk) {
     const alle = [...tk.querySelectorAll('.tnext')].filter(el => { const [y, m, d] = el.dataset.tag.split('-').map(Number); return new Date(y, m - 1, d) >= heute; })
       // Am selben Tag: vorgezogene Termine zuerst (Feld „Auf der Startseite vorziehen“)
       .sort((a, b) => a.dataset.tag.localeCompare(b.dataset.tag) || (b.dataset.vor ? 1 : 0) - (a.dataset.vor ? 1 : 0)).slice(0, 5);
-    const kb = tk.querySelector('.kb');
     alle.forEach(el => {
-      tk.insertBefore(el, kb);
+      tk.appendChild(el);
       el.hidden = false;
     });
   }
