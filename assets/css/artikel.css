@@ -91,6 +91,9 @@ a{color:inherit}
 .kuenstler figcaption{font-size:14px;line-height:1.35;color:var(--g);margin-top:7px}
 .kuenstler-text{font-size:19px;line-height:1.5}
 .al-text .al-zurueck{display:flex;flex-wrap:wrap;gap:10px 30px;justify-content:space-between;border-top:1px solid #1d202540;padding-top:20px;margin:40px 0 0;font-weight:500;font-size:18px}
+/* Fehlerseite (404.html) */
+.wege{display:flex;flex-wrap:wrap;gap:12px 16px;margin:28px 0}
+.al-text .wege .kn{text-decoration:none}
 
 @media (min-width:801px) and (max-width:1200px){.albumseite{--c:240px;--l:280px}.ak h1{font-size:42px}}
 @media (max-width:800px){
