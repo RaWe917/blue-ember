@@ -197,3 +197,8 @@ a.tk-item:hover{color:var(--e)}
 @media (max-width:800px){.fo:not(.quer){padding-top:0}.fo:not(.quer) .fo-bild{aspect-ratio:1}.fo:not(.quer) .fo-bild img{padding:0}
 .hg::after{background:linear-gradient(0deg,#212120 0,#212120c8 40%,#21212080 70%)}.hg.ton{background:linear-gradient(0deg,#212120 10%,var(--ton,#4a4a48) 70%)}}
 @media (min-width:801px) and (max-width:1100px){.ht .kn{padding-left:16px;padding-right:16px}.pkt{left:200px}}
+/* Kopf: Verweise wie die Auswahl auf den Unterseiten, blau mit oranger Linie */
+.ht .kn,.rel .kn,.ht .kn:hover,.rel .kn:hover{background:none;color:var(--e);text-decoration:underline var(--o) 2px;text-underline-offset:7px;padding-left:0;padding-right:0;text-align:left}
+.ht .kn:hover,.rel .kn:hover{color:#fff}
+.fo .ht .kn{text-shadow:0 1px 3px #0009}
+@media (min-width:801px){.fo:not(.quer) .ht .kn{text-shadow:0 1px 3px #0009}}
