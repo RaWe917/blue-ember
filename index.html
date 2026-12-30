@@ -6,7 +6,8 @@ title: Startseite
 {%- comment -%} AUFMACHER: bis zu drei Beiträge zum Umschalten (Punkte). Zuerst Beiträge mit Häkchen „Aufmacher“ (die neuesten), dann die neuesten Albumvorstellungen {%- endcomment -%}
 {%- assign amh = site.artikel | where: "aufmacher", true | sort: "date" | reverse -%}
 {%- assign ama = site.artikel | where: "rubrik", "Album" | where_exp: "a", "a.aufmacher != true" | sort: "date" | reverse -%}
-{%- assign aml = amh | concat: ama -%}
+{%- comment -%} Alben ohne freigegebenes Cover (nur Textkachel) werden übersprungen, außer sie haben das Häkchen {%- endcomment -%}
+{%- assign aml = amh -%}{%- for a in ama -%}{%- unless a.bild contains "albumgrafik-" or a.bild == nil or a.bild == "" -%}{%- assign aml = aml | push: a -%}{%- endunless -%}{%- endfor -%}
 {%- comment -%} schon vergebene Beiträge, damit nichts doppelt erscheint {%- endcomment -%}
 {%- assign weg = "|" -%}{%- for a in aml limit: 1 -%}{%- assign weg = weg | append: a.url | append: "|" -%}{%- endfor -%}
 {%- comment -%} FOTOBERICHT: der neueste Beitrag mit Häkchen „Fotobericht“ und eigenem Hochformat-Foto {%- endcomment -%}
