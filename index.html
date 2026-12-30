@@ -40,7 +40,7 @@ title: Startseite
   {% if nr %}<div class="rel">
     <b class="kk">{{ nr.title | remove: "Neuerscheinungen im " }}</b>
     <h2><a href="{{ nrz | relative_url }}">Ausgewählte Neuerscheinungen des Monats</a></h2>
-    <a class="kn" href="{{ nrz | relative_url }}">Zur Liste</a>
+    <a class="kn" href="{{ nrz | relative_url }}">Zu den Neuerscheinungen</a>
   </div>{% endif %}
     {% if ws %}<article class="klein" data-platz4><a{% unless ws.bild and ws.bild != "" %} class="ohne"{% endunless %} href="{{ ws.url | relative_url }}">{% if ws.bild and ws.bild != "" %}<img src="{% include kartenbild.html bild=ws.bild %}" alt="">{% endif %}<span><b class="kk">{% include kicker.html e=ws %}</b><strong>{{ ws.title }}</strong><em>{{ ws.kurztext }}</em></span></a></article>{% endif %}
     {% if tipp %}<article class="klein" data-tipp="{{ tipp.date | date: '%Y-%m-%d' }}" hidden><a href="{{ tipp.url | relative_url }}"><img src="{% if tipp.cover and tipp.cover != '' %}{% include kartenbild.html bild=tipp.cover %}{% else %}{% include kartenbild.html bild='/assets/img/hoertipp-stempel.png' %}{% endif %}" alt=""><span><b class="kk">Hörtipp fürs Wochenende</b><strong>{{ tipp.kuenstler }}: {{ tipp.title }}</strong><em>{{ tipp.kurztext }}</em></span></a></article>{% endif %}

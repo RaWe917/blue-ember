@@ -37,7 +37,7 @@ h1 a:hover,h2 a:hover,h3 a:hover,.klein a:hover strong,.alben li a:hover strong{
 /* dünne eisblaue Linie zwischen den beiden Beiträgen, läuft an beiden Enden aus */
 .rel::after{content:"";position:absolute;left:34px;right:max(40px,calc(50vw - 680px));bottom:0;height:1px;background:linear-gradient(90deg,transparent,var(--e) 22%,var(--e) 60%,transparent)}
 .rel h2{font:700 34px/1.08 var(--f-a);letter-spacing:-.012em;margin:6px 0 16px}
-.rel .kn{margin-top:auto}
+.rel .kn{margin-top:auto;padding:7px 18px 6px}
 /* kleiner Beitrag darunter: neuester aus „Wissenswertes“, am Wochenende der Hörtipp */
 
 .klein a{display:grid;grid-template-columns:104px 1fr;gap:20px;align-items:center}
@@ -164,7 +164,7 @@ a.tk-item:hover{color:var(--e)}
   .ht p:not(.kt)::before{height:5px;margin:18px 0 14px}
   .ht .kn{margin-top:22px;padding:13px 26px 12px;font-size:18px}
   .pkt{left:8px;bottom:16px}
-  .rel{padding:24px 16px 26px}.rel::after{left:16px;right:16px}.rel h2{font-size:35px;margin:8px 0 18px}.rel .kn{align-self:stretch;text-align:center;padding:13px}
+  .rel{padding:24px 16px 26px}.rel::after{left:16px;right:16px}.rel h2{font-size:35px;margin:8px 0 18px}.rel .kn{align-self:stretch;text-align:center;padding:10px}
   .klein{padding:20px 16px 22px}.klein a{gap:16px}.klein strong{font-size:22px}.klein em{font-size:18px}
   .ticker .bw{gap:16px;font-size:17px;min-height:50px}
   .ticker:not(.laeuft) .bw{padding-top:12px;padding-bottom:12px}

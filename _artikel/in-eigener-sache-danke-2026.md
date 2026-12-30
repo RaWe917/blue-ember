@@ -3,7 +3,6 @@ rubrik: In eigener Sache
 bandvorstellung: false
 title: "Danke!"
 kurztext: Ein Dank an unsere Leser und Unterstützer und ein Tipp zum Reinhören zum Jahresende.
-bild: /assets/img/albumgrafik-danke-2026.png
 date: 2026-12-22 16:00:00
 published: true
 angeheftet: false
