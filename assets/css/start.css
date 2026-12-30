@@ -190,13 +190,14 @@ a.tk-item:hover{color:var(--e)}
 .ht .kt{margin-bottom:12px}
 @media (min-width:1421px){.fo:not(.quer) .ht{width:400px}}
 
-/* Aufmacher mit Cover: Cover in voller Höhe bis an die rechte Spalte (harte Kante), unter dem Text dasselbe Cover unscharf und abgedunkelt. .ton = Cover darf nicht bearbeitet werden (BMG/Concord): nur Verlauf in seinem Farbton (main.js) */
+/* Aufmacher mit Cover: Cover in voller Höhe bis an die rechte Spalte (harte Kante), unter dem Text dasselbe Cover leicht unscharf und abgedunkelt, helle Cover stärker (--hell aus main.js). .ton = Cover darf nicht bearbeitet werden (BMG/Concord): nur Verlauf in seinem Farbton (main.js) */
 .hg{position:absolute;inset:0;overflow:hidden;pointer-events:none}
-.hg img{position:absolute;inset:-12%;max-width:none;width:124%;height:124%;object-fit:cover;filter:blur(14px) saturate(1.1)}
-.hg::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#212120e6 0,#212120b8 38%,#21212066 62%)}
+.hg img{position:absolute;inset:-4%;max-width:none;width:108%;height:108%;object-fit:cover;object-position:50% 100%;filter:brightness(var(--hell,.5)) blur(5px) saturate(1.1)}
+.hg::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#212120c0 0,#21212088 60%,#21212040 100%)}
+@media (min-width:1101px){.hg{right:calc(max(368px,21vw) - 20px)}}
 .hg.ton img{display:none}
-.hg.ton{background:linear-gradient(90deg,#212120 10%,var(--ton,#4a4a48) 62%)}.hg.ton::after{display:none}
+.hg.ton{background:linear-gradient(90deg,#212120 10%,var(--ton,#4a4a48) 100%)}.hg.ton::after{display:none}
 @media (min-width:801px){.fo:not(.quer) .fo-bild img{padding:0;object-position:100% 50%}.fo:not(.quer) .ht{text-shadow:0 1px 3px #0009}.fo:not(.quer) .ht .kn{text-shadow:none}}
 @media (max-width:800px){.fo:not(.quer){padding-top:0}.fo:not(.quer) .fo-bild{aspect-ratio:1}.fo:not(.quer) .fo-bild img{padding:0}
-.hg::after{background:linear-gradient(0deg,#212120 0,#212120c8 40%,#21212080 70%)}.hg.ton{background:linear-gradient(0deg,#212120 10%,var(--ton,#4a4a48) 70%)}}
+.hg{top:calc(100vw - 8px)}.hg::after{background:linear-gradient(0deg,#212120 0,#212120a0 45%,#21212070 100%)}.hg.ton{background:linear-gradient(0deg,#212120 10%,var(--ton,#4a4a48) 100%)}}
 @media (min-width:801px) and (max-width:1100px){.ht .kn{padding-left:16px;padding-right:16px}.pkt{left:200px}}

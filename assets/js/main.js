@@ -225,21 +225,24 @@
     ta.textContent = n.toLocaleString('de-DE');
   });
 
-  // Aufmacher mit Cover, das nicht bearbeitet werden darf (BMG/Concord): nur ein Verlauf im mittleren Farbton des Covers statt des unscharfen Covers
-  document.querySelectorAll('.hg.ton img').forEach(bild => {
-    const ton = () => {
+  // Aufmacher mit Cover: Hintergrund unter dem Text aus dem Cover. Helle Cover werden stärker abgedunkelt, damit der Text immer lesbar bleibt (--hell).
+  // Darf das Cover nicht bearbeitet werden (.ton: BMG/Concord), gibt es nur einen Verlauf in seinem mittleren Farbton (--ton)
+  document.querySelectorAll('.hg img').forEach(bild => {
+    const messen = () => {
       const c = document.createElement('canvas'); c.width = c.height = 24;
       const x = c.getContext('2d'); x.drawImage(bild, 0, 0, 24, 24);
-      const d = x.getImageData(0, 0, 24, 24).data, s = [0, 0, 0]; let g = 0;
+      const d = x.getImageData(0, 0, 24, 24).data, s = [0, 0, 0]; let g = 0, l = 0;
       for (let i = 0; i < d.length; i += 4) {
         const hell = Math.max(d[i], d[i + 1], d[i + 2]), w = hell > 40 ? hell - Math.min(d[i], d[i + 1], d[i + 2]) + 1 : 1;
+        l += (.3 * d[i] + .59 * d[i + 1] + .11 * d[i + 2]) / 576;
         g += w; for (let k = 0; k < 3; k++) s[k] += d[i + k] * w;
       }
-      const f = 84 / Math.max(...s.map(v => v / g), 1);
-      bild.parentNode.style.setProperty('--ton', 'rgb(' + s.map(v => Math.round(v / g * f)) + ')');
+      const f = 84 / Math.max(...s.map(v => v / g), 1), st = bild.parentNode.style;
+      st.setProperty('--ton', 'rgb(' + s.map(v => Math.round(v / g * f)) + ')');
+      st.setProperty('--hell', Math.min(1.2, 78 / Math.max(l, 1)).toFixed(2));
     };
-    bild.loading = 'eager';
-    if (bild.complete && bild.naturalWidth) ton(); else bild.addEventListener('load', ton);
+    if (bild.closest('.ton')) bild.loading = 'eager';
+    if (bild.complete && bild.naturalWidth) messen(); else bild.addEventListener('load', messen);
   });
 
   // Blues vor Ort: die nächsten Termine in OWL
