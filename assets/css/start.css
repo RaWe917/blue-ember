@@ -205,3 +205,5 @@ a.tk-item:hover{color:var(--e)}
 .fo .ht .kn{text-shadow:0 1px 3px #0009}
 @media (min-width:801px){.fo:not(.quer) .ht .kn{text-shadow:0 1px 3px #0009}}
 .rel h2 .zus{display:inline-block}
+/* Kleine Zeile als Satzanfang vor der Terminzahl: normale Schreibweise statt Versalien */
+.kk.satz{text-transform:none;letter-spacing:.01em;font-size:1.06rem}
