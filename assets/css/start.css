@@ -207,4 +207,3 @@ a.tk-item:hover{color:var(--e)}
 .rel h2 .zus{display:inline-block}
 /* Kleine Zeile als Satzanfang vor der Terminzahl: normale Schreibweise statt Versalien */
 .kk.satz{text-transform:none;letter-spacing:.01em;font-size:1.06rem}
-.kk.satz .kalwort{text-transform:uppercase;letter-spacing:.08em;font-size:.94em}
