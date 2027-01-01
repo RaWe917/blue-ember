@@ -9,7 +9,6 @@ angeheftet: false
 ---
 Unsere Auswahl aktueller Blues-Veröffentlichungen. Die Liste wird jeden Freitag ergänzt.
 
-<span class="neu">NEU</span>: in dieser Woche hinzugekommen
 
 ### Aktuelle Neuerscheinungen
 
@@ -24,9 +23,3 @@ Unsere Auswahl aktueller Blues-Veröffentlichungen. Die Liste wird jeden Freitag
 - **Alastair Greene – Trouble at Your Door (Deluxe Remaster)** (VÖ 09.12.2026) – Neuauflage (Original 2014)
 - **John Lee Hooker – Plays & Sings the Blues** (Chess/Acoustic Sounds Series, VÖ 11.12.2026) – Neuauflage auf Vinyl (Original 1961): rein analog gemastert, 180 g
 - **Stevie Ray Vaughan & Double Trouble – Live Alive** (Music On Vinyl, VÖ 11.12.2026) – Neuauflage auf Vinyl (Original 1986): Doppel-LP, 180 g, orange, 2.500 nummerierte Exemplare
-
-### Vorankündigungen
-
-- **Ry Cooder – Paradise and Lunch** (Analogue Productions, VÖ voraussichtlich 31.12.2026) – Neuauflage auf Vinyl (Original 1974): Doppel-LP, 180 g, 45 rpm, vom originalen Masterband
-- **Benny Turner – My Brother's Blues: From Texas to Chicago** (Nola Blue Records, VÖ 15.01.2027) – erweiterte, neu abgemischte Neuauflage (Original 2017)
-- **B.B. King & Eric Clapton – Riding with the King** (Mobile Fidelity, VÖ voraussichtlich Januar 2027) – Neuauflage auf Vinyl (Original 2000) – [zur Vorankündigung](/artikel/bb-king-eric-clapton-riding-with-the-king/)
