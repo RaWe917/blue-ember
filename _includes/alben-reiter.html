@@ -3,5 +3,6 @@
 {% if hinweis != "" and hinweis %}<p class="reiter-hinweis">{{ hinweis }}</p>{% endif %}
 <div class="reiter" role="navigation" aria-label="Alben filtern">
   <a href="{{ '/alben/' | relative_url }}"{% if include.aktiv == "alle" %} aria-current="page"{% endif %}>Alle Alben</a>
+  <a href="{{ '/kurz-vorgestellt/' | relative_url }}"{% if include.aktiv == "kurz" %} aria-current="page"{% endif %}>Kurz vorgestellt</a>
   <a href="{{ '/wegweisende-alben/' | relative_url }}"{% if include.aktiv == "weg" %} aria-current="page"{% endif %}>Wegweisende Alben</a>
 </div>
