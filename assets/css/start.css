@@ -257,3 +257,6 @@ a.tk-item:hover{color:var(--e)}
   @keyframes vr{from{opacity:.25;transform:translateX(40px)}}
   @keyframes vl{from{opacity:.25;transform:translateX(-40px)}}
 }
+
+/* Handy: Link unter den nächsten Terminen */
+.alle-t{order:2;align-self:flex-start;margin-top:10px;padding-top:12px;font-weight:500;font-size:18px;color:var(--e);text-decoration:underline;text-decoration-color:var(--o);text-underline-offset:5px}

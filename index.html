@@ -101,6 +101,7 @@ title: Startseite
       {%- for t in tsort -%}{%- assign tag = t.datum | date: "%Y-%m-%d" -%}{%- if tag >= heute0 -%}
       <a class="tnext" data-tag="{{ tag }}"{% if t.vorziehen %} data-vor="1"{% endif %} href="{{ '/termine/' | relative_url }}" hidden><span class="tdatum">{{ t.datum | date: "%d.%m.%Y" }}</span>{% if t.stadt and t.stadt != "" %}<span class="tstadt">{{ t.stadt }}</span>{% endif %}<span class="tname">{{ t.title }}</span>{% if t.ort and t.ort != "" %}<span class="tort">{{ t.ort }}{% if t.uhrzeit and t.uhrzeit != "" %} · {{ t.uhrzeit }}{% endif %}</span>{% endif %}</a>
       {%- endif -%}{%- endfor -%}
+      <a class="alle-t nur-handy" href="{{ '/termine/' | relative_url }}">Alle Termine</a>
     </aside>
   </div>
 </section>
