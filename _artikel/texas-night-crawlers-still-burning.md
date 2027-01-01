@@ -9,6 +9,7 @@ artikel_titel: "Abwechslungsreiches Debüt aus San Antonio"
 links:
   - titel: The Texas Night Crawlers bei Facebook
     url: https://www.facebook.com/profile.php?id=100089714363177
+youtube: https://www.youtube.com/watch?v=PKvjTfKJ18c
 bild: /assets/img/texas-night-crawlers-still-burning-cover.jpg
 bildnachweis: "Cover: The Texas Night Crawlers, mit freundlicher Genehmigung"
 kurztext: "Elf eigene Songs zwischen Southern Rock, Soul und Americana: das erste Album der Band aus San Antonio, Texas."
