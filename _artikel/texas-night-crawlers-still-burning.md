@@ -33,4 +33,6 @@ Doug Johnson wird in diesem Jahr in die Iowa Blues Hall of Fame aufgenommen.
 
 Eine Rezension folgt im Laufe des Januars.
 
-**Unser Anspieltipp:** „Black Opium“, die Single vom 18. Dezember. Neben dem intensiven Saxofon ist hier eine besondere Seite der Band zu hören: die Verbindung des Blues mit lateinamerikanischen Einflüssen.
+**Unser Anspieltipp: „Black Opium“**
+
+Neben dem intensiven Saxofon ist hier eine besondere Seite der Band zu hören: die Verbindung des Blues mit lateinamerikanischen Einflüssen.
