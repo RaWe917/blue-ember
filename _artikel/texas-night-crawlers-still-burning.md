@@ -20,10 +20,10 @@ Das neue Jahr beginnt schwungvoll. Direkt am Neujahrstag haben die Texas Night C
 
 Die Texas Night Crawlers sind:
 
-- Eric Whittington (Leadgesang, Mundharmonika, Songwriting)
-- David Noriega (Gitarre, Gesang, Songwriting)
+- Eric Whittington (Lead Vocals, Harmonica, Songwriting)
+- David Noriega (Guitar, Vocals, Songwriting)
 - Doug Johnson (Keyboards, Songwriting)
-- Rob Banda (Bass, Gesang)
+- Rob Banda (Bass, Vocals)
 
 Doug Johnson wird in diesem Jahr in die Iowa Blues Hall of Fame aufgenommen.
 
