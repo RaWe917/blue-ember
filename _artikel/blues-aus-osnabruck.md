@@ -1,5 +1,6 @@
 ---
 rubrik: Album
+kurz: true
 kuenstler: Jimmy Reiter
 title: Caught Up In The Blues
 label: Timezone Records
