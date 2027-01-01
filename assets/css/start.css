@@ -259,4 +259,5 @@ a.tk-item:hover{color:var(--e)}
 }
 
 /* Handy: Link unter den nächsten Terminen */
-.alle-t{order:2;align-self:flex-start;margin-top:10px;padding-top:12px;font-weight:500;font-size:18px;color:var(--e);text-decoration:underline;text-decoration-color:var(--o);text-underline-offset:5px}
+.alle-t{order:2;align-self:flex-start;margin-top:10px;padding-top:12px;font:700 23px/1.2 var(--f-a);color:var(--hellt);text-decoration:none}
+.alle-t u{color:var(--e);text-decoration-color:var(--o);text-decoration-thickness:2px;text-underline-offset:5px}
