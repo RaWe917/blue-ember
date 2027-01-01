@@ -33,7 +33,8 @@ Bei Americana Highways vermisst man noch jenen einen Song, der eine Band unverwe
 
 **Fazit:** Ein starkes Debüt mit einer musikalischen Vielfalt, die uns absolut überzeugt hat. Und so bleibt nur noch eine letzte Frage zu beantworten:
 
-**Unsere Hörempfehlung:**  
-„The Mountain“ – der kraftvolle Opener begeistert sofort, weckt Interesse und lädt dazu ein, sich auf die musikalische Reise der Band einzulassen.
+**Unsere Hörempfehlung: „The Mountain“**
+
+Der kraftvolle Opener begeistert sofort, weckt Interesse und lädt dazu ein, sich auf die musikalische Reise der Band einzulassen.
 
 Das Album ist bei Horton Records auf LP, CD und als Download erschienen. Die physische Ausgabe ist im deutschen Handel derzeit nur eingeschränkt verfügbar.

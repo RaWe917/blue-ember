@@ -47,7 +47,6 @@ Sucht man unbedingt das Haar in der Suppe, könnte man anführen, dass trotz unt
 
 Abschließend fällt es uns leicht, die entscheidende Frage zu beantworten:
 
-**Unser Anspieltipp:**
-„Every Step of the Way“
+**Unser Anspieltipp: „Every Step of the Way“**
 
 Jeder Mensch ist immer das Ergebnis seines bisherigen Lebens. Einschneidende Momente, Verluste, Fehler und glückliche Entscheidungen prägen uns und machen uns zu dem, was wir sind. Jeder Schritt im Leben hinterlässt seine Spuren: „Every Step of the Way“.

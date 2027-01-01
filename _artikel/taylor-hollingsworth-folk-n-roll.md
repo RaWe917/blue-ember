@@ -41,4 +41,6 @@ Hollingsworths präzises Gitarrenspiel steht in fast allen Arrangements im Zentr
 
 Wer die Verbindung von Folk, Rock ’n’ Roll und Blues mit melodischem Gitarrenspiel und einer weit zurückgenommenen Instrumentierung mag, die sowohl den Texten als auch den einzelnen Instrumenten viel Raum gibt, wird dieses Album zu schätzen wissen.
 
-**Unser Anspieltipp:** „Sunday Driver“. Ein nachdenklicher Song, der zudem die Qualitäten des Albums vereint.
+**Unser Anspieltipp: „Sunday Driver“**
+
+Ein nachdenklicher Song, der zudem die Qualitäten des Albums vereint.

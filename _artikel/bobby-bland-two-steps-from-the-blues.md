@@ -72,7 +72,9 @@ Um dieses Album zu genießen, muss man nicht die Geschichte des Blues kennen. Ma
 
 Kein revolutionärer Umbruch, sondern ein deutlicher Schritt: Bland verbindet auf „Two Steps from the Blues“ Blues, Gospel und Soul zu einer damals noch wenig etablierten Spielart des Blues. Dass es anders klang, hörte man schon damals. Ein Kritiker spottete, das Publikum griff zu. Wie weit dieser Schritt führen würde, zeigte sich aber erst im Rückblick.
 
-**Unser Anspieltipp:** „I Pity the Fool“ – das wohl bekannteste Stück des Albums. Die Intensität, die „squalls“ und die sich immer weiter steigernde Emotionalität machen es zu einem Paradebeispiel für „Two Steps from the Blues“.
+**Unser Anspieltipp: „I Pity the Fool“**
+
+Das wohl bekannteste Stück des Albums. Die Intensität, die „squalls“ und die sich immer weiter steigernde Emotionalität machen es zu einem Paradebeispiel für „Two Steps from the Blues“.
 
 **Quellen**
 

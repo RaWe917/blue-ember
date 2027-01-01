@@ -36,4 +36,6 @@ Auch die eigenen Songs gehen in verschiedene Richtungen. In „Pearly Gates“ t
 
 Uns gefällt die Mischung aus Eigenkompositionen und neu interpretiertem traditionellem Blues, ebenso wie die eher ungewohnte Besetzung mit Cello.
 
-**Unser Anspieltipp:** „The Notion“. Viel Gitarre, viel Druck, ganz in der Tradition des Bluesrocks der 1970er-Jahre.
+**Unser Anspieltipp: „The Notion“**
+
+Viel Gitarre, viel Druck, ganz in der Tradition des Bluesrocks der 1970er-Jahre.

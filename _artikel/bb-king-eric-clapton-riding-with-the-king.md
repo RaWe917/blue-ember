@@ -32,9 +32,9 @@ Sie wurde ein großer Erfolg: Platz drei der US-Albumcharts, Doppelplatin und 20
 
 Mobile Fidelity bringt das Album auf zwei LPs mit 180 Gramm, nummeriert und mit Gatefold, dazu „Rollin’ and Tumblin’“ und Willie Dixons „Let Me Love You Baby“. Die beiden Zugaben gab es allerdings schon 2020 auf der Jubiläumsausgabe, die ebenfalls als Doppel-LP mit 180 Gramm erschien. Wer die Platte noch nicht auf Vinyl besitzt, bekommt eine sorgfältige Ausgabe. Wer die Jubiläumsausgabe von 2020 im Regal hat, braucht sie nicht, wenn ihm nicht eine nummerierte Ausgabe wichtig ist.   
 
-**Hörempfehlung**
+**Hörempfehlung: „Three O’Clock Blues“**
 
-Zum Hineinhören empfehlen wir „Three O’Clock Blues“. Mit 8:37 Minuten ist es das längste Stück des Albums – und wohl auch das geschichtsträchtigste.
+Mit 8:37 Minuten ist es das längste Stück des Albums – und wohl auch das geschichtsträchtigste.
 
 Der Song markiert einen entscheidenden Wendepunkt in B. B. Kings Karriere. Ursprünglich stammt er von Lowell Fulson, der ihn 1946 aufnahm und 1948 veröffentlichte. B. B. Kings Version wurde 1951/52 zu seinem ersten Nummer-eins-Hit in den amerikanischen R&amp;B-Charts. Damit begann sein Aufstieg zu einer der prägenden Persönlichkeiten des Blues.
 
