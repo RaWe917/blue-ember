@@ -13,7 +13,7 @@ youtube: https://www.youtube.com/watch?v=PKvjTfKJ18c
 bild: /assets/img/texas-night-crawlers-still-burning-cover.jpg
 bildnachweis: "Cover: The Texas Night Crawlers, mit freundlicher Genehmigung"
 kurztext: "Elf eigene Songs zwischen Southern Rock, Soul und Americana: das erste Album der Band aus San Antonio, Texas."
-date: 2027-01-01 17:00:00
+date: 2027-01-02 10:00:00
 published: true
 ---
 Das neue Jahr beginnt schwungvoll. Direkt am Neujahrstag haben die Texas Night Crawlers ihr Debütalbum „Still Burning“ veröffentlicht. Alle elf Songs sind Eigenkompositionen. Ihren Musikstil beschreibt die Band als Mischung aus Southern Rock, Soul und Americana. Dazu kommen lateinamerikanische Rhythmen.
