@@ -1,5 +1,6 @@
 ---
 rubrik: Album
+kurz: true
 kuenstler: Bywater Call
 title: Broken Souvenirs
 label: Bywater Call Records
