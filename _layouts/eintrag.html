@@ -75,6 +75,8 @@ layout: default
 {%- elsif page.rubrik == "Neuerscheinung" -%}{%- assign rname = "Neuerscheinungen" -%}{%- assign rlink = "/neuerscheinungen/" -%}{%- assign krume = "Alben" -%}{%- assign klink = "/alben/" -%}{%- assign zurueck = "Zurück zu Alben" -%}{%- assign bild = "" -%}
 {%- else -%}{%- assign rname = page.rubrik -%}{%- assign rlink = "/aktuelles/" -%}{%- assign zurueck = "Zurück zu den neuesten Beiträgen" -%}{%- endif -%}
 {%- assign mitbild = false -%}{%- if bild and bild != "" -%}{%- assign mitbild = true -%}{%- endif -%}
+{%- comment -%} Bandvorstellungen: Foto groß über dem Text statt klein im Kopf {%- endcomment -%}
+{%- assign grossfoto = false -%}{%- if mitbild and page.bandvorstellung == true or mitbild and page.rubrik == "Band" -%}{%- assign grossfoto = true -%}{%- assign mitbild = false -%}{%- endif -%}
 <div class="albumseite{% unless mitbild %} ohne{% endunless %}"><section class="ak"><div class="bw">
   <p class="brot">{% if krume != "" %}<a href="{{ klink | relative_url }}">{{ krume }}</a> / <a href="{{ rlink | relative_url }}">{{ rname }}</a>{% elsif rlink == "/aktuelles/" %}<a href="{{ rlink | relative_url }}">{{ site.data.seiten.aktuelles.titel }}</a>{% else %}<a href="{{ rlink | relative_url }}">{{ rname }}</a>{% endif %}</p>
   <header class="al-kopf">
@@ -90,6 +92,7 @@ layout: default
   </div></section>
   <div class="bw a-inhalt">
   <article class="al-text">
+    {% if grossfoto %}<figure class="band-foto"><img src="{{ bild | relative_url }}" alt="{{ page.title | escape }}">{% if nachweis and nachweis != "" %}<figcaption>{{ nachweis }}</figcaption>{% endif %}</figure>{% endif %}
     {% if band and page.kurztext and page.kurztext != "" %}<p class="lead">{{ page.kurztext }}</p>{% endif %}
     {% if page.termin_zeit and page.termin_zeit != "" %}
     <div class="termin-kasten">
