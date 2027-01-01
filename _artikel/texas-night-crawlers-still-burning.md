@@ -18,6 +18,15 @@ published: true
 ---
 Das neue Jahr beginnt schwungvoll. Direkt am Neujahrstag haben die Texas Night Crawlers ihr Debütalbum „Still Burning“ veröffentlicht. Alle elf Songs sind Eigenkompositionen. Ihren Musikstil beschreibt die Band als Mischung aus Southern Rock, Soul und Americana. Dazu kommen lateinamerikanische Rhythmen.
 
+Die Texas Night Crawlers sind:
+
+- Eric Whittington (Leadgesang, Mundharmonika, Songwriting)
+- David Noriega (Gitarre, Gesang, Songwriting)
+- Doug Johnson (Keyboards, Songwriting)
+- Rob Banda (Bass, Gesang)
+
+Doug Johnson wird in diesem Jahr in die Iowa Blues Hall of Fame aufgenommen.
+
 „Chasing the Wind“ und „Black Opium“ sind bereits Ende letzten Jahres als Singles erschienen.
 
 Eine Rezension folgt im Laufe des Januars.
