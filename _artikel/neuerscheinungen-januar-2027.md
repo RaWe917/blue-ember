@@ -13,7 +13,7 @@ Unsere Auswahl aktueller Blues-Veröffentlichungen. Die Liste wird jeden Freitag
 
 ### Aktuelle Neuerscheinungen
 
-- <span class="neu">NEU</span> **The Texas Night Crawlers – Still Burning** (Eigenveröffentlichung, VÖ 01.01.2027) – Debütalbum der Band aus San Antonio, Bluesrock mit Southern Rock und Americana
+- <span class="neu">NEU</span> **The Texas Night Crawlers – Still Burning** (Eigenveröffentlichung, VÖ 01.01.2027) – Debütalbum der Band aus San Antonio, Bluesrock mit Southern Rock und Americana – [zur Kurzvorstellung](/artikel/texas-night-crawlers-still-burning/)
 
 ### Vorankündigungen
 
