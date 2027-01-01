@@ -254,11 +254,30 @@
   // Startseite: Punkte im Aufmacher schalten zwischen den Beiträgen um (kein automatischer Wechsel)
   const buehne = $('buehne');
   if (buehne) {
-    const punkte = [...buehne.querySelectorAll('.pkt button')], folien = [...buehne.querySelectorAll('.fo')];
-    punkte.forEach((p, i) => p.addEventListener('click', () => {
-      folien.forEach((f, j) => { f.hidden = j !== i; });
-      punkte.forEach((q, j) => { if (j === i) q.setAttribute('aria-current', 'true'); else q.removeAttribute('aria-current'); });
-    }));
+    const punkte = [...buehne.querySelectorAll('.pu')], folien = [...buehne.querySelectorAll('.fo')];
+    let aktiv = 0;
+    const zeige = (i, r) => {
+      aktiv = (i + folien.length) % folien.length;
+      folien.forEach((f, j) => { f.hidden = j !== aktiv; f.classList.remove('von-rechts', 'von-links'); });
+      folien[aktiv].classList.add(r < 0 ? 'von-links' : 'von-rechts');
+      punkte.forEach((q, j) => { if (j === aktiv) q.setAttribute('aria-current', 'true'); else q.removeAttribute('aria-current'); });
+    };
+    punkte.forEach((p, i) => p.addEventListener('click', () => { if (i !== aktiv) zeige(i, i - aktiv); }));
+    buehne.querySelectorAll('.pfl').forEach(p => p.addEventListener('click', () => zeige(aktiv + Number(p.dataset.schritt), Number(p.dataset.schritt))));
+    // Am Handy: Aufmacher mit dem Finger wechseln, senkrechtes Scrollen bleibt möglich
+    if (folien.length > 1) {
+      let x0 = null, y0 = 0;
+      buehne.addEventListener('touchstart', e => {
+        x0 = e.touches.length === 1 ? e.touches[0].clientX : null; y0 = e.touches[0].clientY;
+        buehne.querySelectorAll('img[loading]').forEach(b => { b.loading = 'eager'; });
+      }, { passive: true });
+      buehne.addEventListener('touchend', e => {
+        if (x0 === null) return;
+        const dx = e.changedTouches[0].clientX - x0, dy = e.changedTouches[0].clientY - y0;
+        x0 = null;
+        if (Math.abs(dx) > 40 && Math.abs(dx) > Math.abs(dy) * 1.5) zeige(aktiv + (dx < 0 ? 1 : -1), dx < 0 ? 1 : -1);
+      }, { passive: true });
+    }
   }
 
   // Startseite: die nächsten fünf Termine unter „Nächste Termine“

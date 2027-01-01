@@ -25,10 +25,10 @@ h1 a:hover,h2 a:hover,h3 a:hover,.rezis h3 a:hover{text-decoration:underline;tex
 .quer.oben .fo-bild img{object-position:50% 0}
 .quer .fo-bild::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#212120 0,#212120d0 14%,#21212066 30%,#21212000 48%),linear-gradient(0deg,#212120d9 0,#21212080 18%,#21212000 42%)}
 .pkt{position:absolute;z-index:2;left:calc(max(40px,50vw - 680px) + 190px);bottom:29px;display:flex}
-.pkt button{width:28px;height:28px;padding:8px;border:0;background:none;cursor:pointer}
-.pkt button::before{content:"";display:block;width:12px;height:12px;border-radius:50%;background:#8d8d87}
-.pkt button:hover::before{background:var(--e)}
-.pkt button[aria-current]::before{background:var(--hellt)}
+.pkt .pu{width:28px;height:28px;padding:8px;border:0;background:none;cursor:pointer}
+.pkt .pu::before{content:"";display:block;width:12px;height:12px;border-radius:50%;background:#8d8d87}
+.pkt .pu:hover::before{background:var(--e)}
+.pkt .pu[aria-current]::before{background:var(--hellt)}
 
 /* Spalte neben dem Aufmacher: zwei gleich große Hinweise (Neuerscheinungen, Terminkalender). Das Foto endet rechts mit harter Kante (Baffi 30.12.) */
 .neben{background:linear-gradient(180deg,#5a5a57 0,#484846 44%,#2e2e2d 62%,#212120 100%);min-width:0;display:flex;flex-direction:column}
@@ -242,4 +242,17 @@ a.tk-item:hover{color:var(--e)}
   .quer .fo-bild img{height:100%;object-position:50% 60%}
   .quer .fo-bild::after{background:linear-gradient(90deg,#212120 0,#212120b0 18%,#21212000 50%),linear-gradient(0deg,#212120d9 0,#21212000 36%)}
   .fo:not(.quer) .fo-bild{width:min(46%,300px)}
+}
+/* Aufmacher wechseln: am PC Pfeile neben den Punkten, am Handy wischen (main.js) */
+.pkt{align-items:center;margin-left:-30px}
+.pkt .pfl{width:32px;height:32px;padding:0;border:0;background:none;cursor:pointer;color:var(--hellt);display:grid;place-items:center}
+.pkt .pfl:hover{color:var(--e)}
+.pfl svg{width:10px;height:17px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round;filter:drop-shadow(0 1px 2px #0009)}
+.buehne{touch-action:pan-y pinch-zoom}
+@media (max-width:800px){.pkt{margin-left:0}.pkt .pfl{display:none}}
+@media (prefers-reduced-motion:no-preference){
+  .buehne{overflow:hidden}
+  .von-rechts{animation:vr .28s ease-out}.von-links{animation:vl .28s ease-out}
+  @keyframes vr{from{opacity:.25;transform:translateX(40px)}}
+  @keyframes vl{from{opacity:.25;transform:translateX(-40px)}}
 }

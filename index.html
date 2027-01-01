@@ -32,7 +32,7 @@ title: Startseite
       </div>
     </article>
     {%- endfor -%}
-    {% if aml.size > 1 %}<div class="pkt" role="group" aria-label="Aufmacher wählen">{% for a in aml limit: 3 %}<button type="button" aria-label="Aufmacher {{ forloop.index }}: {{ a.kuenstler | default: a.title | escape }}"{% if forloop.first %} aria-current="true"{% endif %}></button>{% endfor %}</div>{% endif %}
+    {% if aml.size > 1 %}<div class="pkt" role="group" aria-label="Aufmacher wählen"><button type="button" class="pfl" data-schritt="-1" aria-label="Voriger Aufmacher"><svg viewBox="0 0 12 20" aria-hidden="true"><path d="M10 2 2 10l8 8"/></svg></button>{% for a in aml limit: 3 %}<button type="button" class="pu" aria-label="Aufmacher {{ forloop.index }}: {{ a.kuenstler | default: a.title | escape }}"{% if forloop.first %} aria-current="true"{% endif %}></button>{% endfor %}<button type="button" class="pfl" data-schritt="1" aria-label="Nächster Aufmacher"><svg viewBox="0 0 12 20" aria-hidden="true"><path d="m2 2 8 8-8 8"/></svg></button></div>{% endif %}
   </div>
   <div class="neben">
   {% if nr %}<div class="rel">
