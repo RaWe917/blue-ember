@@ -25,6 +25,8 @@ Die Texas Night Crawlers sind:
 - Doug Johnson (Keyboards, Songwriting)
 - Rob Banda (Bass, Vocals)
 
+Auf dem Album werden sie von Saxofon, Schlagzeug und Percussion unterstützt.
+
 Doug Johnson wird in diesem Jahr in die Iowa Blues Hall of Fame aufgenommen.
 
 „Chasing the Wind“ und „Black Opium“ sind bereits Ende letzten Jahres als Singles erschienen.
