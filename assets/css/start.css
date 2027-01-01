@@ -238,6 +238,8 @@ a.tk-item:hover{color:var(--e)}
 @media (min-width:801px){.nur-handy{display:none}}
 @media (min-width:501px) and (max-width:800px){
   .fo,.fo.quer:not([hidden]),.fo:not(.quer){min-height:400px}
-  .quer .fo-bild img{height:100%;object-position:50% 40%}
+  .quer .fo-bild{inset:0 0 0 24%}
+  .quer .fo-bild img{height:100%;object-position:50% 60%}
+  .quer .fo-bild::after{background:linear-gradient(90deg,#212120 0,#212120b0 18%,#21212000 50%),linear-gradient(0deg,#212120d9 0,#21212000 36%)}
   .fo:not(.quer) .fo-bild{width:min(46%,300px)}
 }
