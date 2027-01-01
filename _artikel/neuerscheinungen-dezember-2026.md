@@ -12,7 +12,7 @@ Unsere Auswahl aktueller Blues-Veröffentlichungen. Die Liste wird jeden Freitag
 
 ### Aktuelle Neuerscheinungen
 
-- **Jimmy Reiter – Caught Up In The Blues** (Timezone Records, VÖ 04.12.2026) – [zur Kurzrezension](/artikel/blues-aus-osnabruck/)
+- **Jimmy Reiter – Caught Up In The Blues** (Timezone Records, VÖ 04.12.2026) – [zur Kurzvorstellung](/artikel/blues-aus-osnabruck/)
 - **Bad Temper Joe – The Acoustic Blues Guitar Revue Vol. II (Original Songs of Bad Temper Joe)** (Timezone Records, VÖ 18.12.2026) – [zum Bericht](/artikel/bad-temper-joe-acoustic-blues-guitar-revue-2/)
 - **Gabe Stillman – What's Happenin' Now!** (Gulf Coast Records, VÖ 18.12.2026) – sechs Songs seines Albums vom März, im August in Nashville live im Studio neu eingespielt
 
