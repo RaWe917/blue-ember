@@ -79,6 +79,7 @@ content:
       - { name: fotobericht_bild, label: "Foto für den Fotobericht (Hochformat, echtes Foto, kein Cover)", type: image }
       - { name: fotobericht_nachweis, label: "Nachweis zum Foto (z. B. „Name · Foto: Fotograf“)", type: string }
       - { name: artikelbild_aus, label: "Bild im Beitrag nicht zeigen (nur auf der Karte)", type: boolean }
+      - { name: ohne_kleinbild, label: "Kein kleines Bild auf der Startseite unter „Weitere Beiträge“ (nur die Überschrift)", type: boolean }
       - { name: kartenbild, label: "Eigenes Bild für die Karte (quadratisch; leer = Artikelbild)", type: image }
 
   - name: termine
