@@ -137,3 +137,8 @@ a{color:inherit}
   .kuenstler figure{max-width:320px}
   .naechste li{display:block}
 }
+
+/* Bandvorstellungen: großes Foto über dem Text */
+.band-foto{margin:0 0 26px}
+.band-foto img{display:block;width:100%;height:auto;border:1px solid #0002;box-shadow:0 6px 22px #0003}
+.band-foto figcaption{margin-top:6px;font-size:14px;line-height:1.35;color:#6b6a66}
