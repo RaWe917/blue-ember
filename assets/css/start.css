@@ -163,6 +163,7 @@ a.tk-item:hover{color:var(--e)}
 .rezis p{font-size:17px;line-height:1.33;color:var(--g)}
 .rezis .ml{display:none}
 .weitere li{padding:17px 0;border-bottom:1px solid #21212030}
+.weitere li.mb{display:grid;grid-template-columns:1fr 76px;gap:16px;align-content:start}.weitere li.mb a[tabindex]{order:2}.weitere li img{display:block;width:76px;height:76px;object-fit:cover}
 .weitere li[hidden]{display:none}
 .weitere h3{font:700 21px/1.2 var(--f-a);margin:4px 0 0}
 .weitere h3 a:hover{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px}
