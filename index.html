@@ -29,7 +29,7 @@ title: Startseite
         <b class="kk">{% include kicker.html e=a %}</b>
         <{{ tg }}><a href="{{ a.url | relative_url }}">{% if a.artikel_titel and a.artikel_titel != "" %}{{ a.artikel_titel | remove: "Wegweisende Alben: " }}{% elsif alb %}{{ a.kuenstler }}{% else %}{{ a.title }}{% endif %}</a></{{ tg }}>
         {% if alb %}<p><strong>{{ a.kuenstler }}</strong><em>{{ a.title }}</em></p>{% if a.kurztext %}<p class="kt">{{ a.kurztext }}</p>{% endif %}{% else %}<p>{{ a.kurztext }}</p>{% endif %}
-        <a class="kn" href="{{ a.url | relative_url }}">{% if alb %}Zur Rezension{% else %}Zum Beitrag{% endif %}</a>
+        <a class="kn" href="{{ a.url | relative_url }}">{% if alb and a.kurz != true %}Zur Rezension{% else %}Zum Beitrag{% endif %}</a>
       </div>
     </article>
     {%- endfor -%}

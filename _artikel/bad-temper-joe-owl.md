@@ -3,7 +3,7 @@ rubrik: Region OWL
 title: "Bad Temper Joe in Bielefeld und Detmold"
 artikel_titel: Zwei Heimspiele im Januar und Februar 2027
 links:
-  - titel: "Unsere Vorankündigung: The Acoustic Blues Guitar Revue Vol. II"
+  - titel: "Kurz vorgestellt: The Acoustic Blues Guitar Revue Vol. II"
     url: /artikel/bad-temper-joe-acoustic-blues-guitar-revue-2/
   - titel: "Alle Termine von Bad Temper Joe (badtemperjoe.com)"
     url: https://www.badtemperjoe.com/tour/

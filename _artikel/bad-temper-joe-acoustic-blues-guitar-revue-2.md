@@ -1,5 +1,6 @@
 ---
-rubrik: Neuerscheinung
+rubrik: Album
+kurz: true
 kuenstler: Bad Temper Joe
 title: The Acoustic Blues Guitar Revue Vol. II (Original Songs of Bad Temper Joe)
 label: Timezone Records
