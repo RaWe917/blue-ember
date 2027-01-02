@@ -326,3 +326,9 @@ a.tk-item:hover{color:var(--e)}
 @media (min-width:1200px){.held{grid-template-columns:calc(50% + 70.5px) minmax(0,1fr)}}
 /* Kurzbeschreibungen im Blocksatz; mehr Trennstellen, damit in den schmalen Spalten keine Löcher entstehen (Baffi 02.01.2027) */
 .be p,.rezis p,.gross p{text-align:justify;-webkit-hyphens:auto;hyphens:auto;hyphenate-limit-chars:6 3 3}
+/* Handy, Aufmacher mit Cover: Text beginnt oben auf Höhe des Covers, Link bleibt unten bei den Punkten (Baffi 02.01.2027) */
+@media (max-width:800px){
+  .fo:not(.quer):not([hidden]){align-items:stretch}
+  .fo:not(.quer) .ht{padding-top:16px}.fo:not(.quer) .ht .kk{line-height:1}
+  .fo:not(.quer) .ht .kn{margin-top:auto}
+}
