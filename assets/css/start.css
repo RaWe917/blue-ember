@@ -291,3 +291,8 @@ a.tk-item:hover{color:var(--e)}
 }
 @media (min-width:1101px) and (max-width:1420px){.drei{grid-template-columns:1fr 1fr 320px;gap:30px 28px}.rel h2{font-size:25px}.rezis .gr,.weitere .gr{font-size:24px}}
 @media (min-width:801px) and (max-width:1100px){.ht h1,.ht h2{font-size:27px}.rel h2{font-size:23px}.erl{padding:16px}.drei{gap:30px 22px}}
+
+/* Lange Wörter im Aufmacher neben einem Cover trennen, damit sie nicht ins Cover laufen */
+@media (max-width:1100px){.fo:not(.quer) .ht h1,.fo:not(.quer) .ht h2{hyphens:auto;hyphenate-limit-chars:12 5 5}}
+@media (max-width:500px){.fo:not(.quer) .ht h1,.fo:not(.quer) .ht h2{font-size:26px}}
+@media (min-width:801px) and (max-width:1100px){.pkt .pu{width:22px;padding:8px 5px}.pkt .pfl{width:24px}}
