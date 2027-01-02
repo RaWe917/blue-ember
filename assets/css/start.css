@@ -277,10 +277,10 @@ a.tk-item:hover{color:var(--e)}
   .gr{font-size:35px;padding-bottom:12px}
   .ne{font-size:17px;padding-top:15px}
   .drei{gap:32px 36px;margin-top:20px}
-  .bi{aspect-ratio:16/9;margin-bottom:11px}
+  .bi{margin-bottom:11px}
   .be h3{font-size:23px;margin:6px 0 5px}
   .be p,.ml,.gross p{font-size:16.5px;line-height:1.4}.ml{padding-top:9px}
-  .gross{min-height:360px;margin-bottom:0}.gross h3{font-size:29px;margin:6px 0 7px}
+  .gross{min-height:450px;margin-bottom:0}.gross h3{font-size:29px;margin:6px 0 7px}
   .erl{padding:16px 22px}.erl h2{font-size:30px;margin:5px 0 9px}
   .tnext{padding:7px 0 8px}.tnext .tdatum,.tnext .tname{font-size:18.5px}.tnext .tname{margin:1px 0 2px}.tnext .tstadt,.tnext .tort{font-size:15.5px}
   .rezis .gr,.weitere .gr{font-size:27px}.rezis .ne{font-size:16px;padding-top:9px}
