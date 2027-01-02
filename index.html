@@ -67,6 +67,7 @@ title: Startseite
 <section class="bw beitraege" id="aktuelles">
   <h2 class="gr">{{ site.data.seiten.aktuelles.titel }}<a class="ne" href="{{ '/aktuelles/' | relative_url }}">Alle Beiträge {% include pfeil-lang.html %}</a></h2>
   <div class="drei">
+    <div class="zwei">
     {%- assign liste = site.artikel | where_exp: "a", "a.rubrik != 'Hörtipp'" | where_exp: "a", "a.rubrik != 'Album'" | where_exp: "a", "a.rubrik != 'Neuerscheinung'" | where_exp: "a", "a.angeheftet != true" | where_exp: "a", "a.nicht_startseite != true" | sort: "date" | reverse -%}{%- assign n = 0 -%}
     {%- for e in liste -%}{%- assign u = e.url | prepend: "|" | append: "|" -%}{%- if weg contains u -%}{%- continue -%}{%- endif -%}{%- assign n = n | plus: 1 -%}{%- if n > 2 -%}{%- break -%}{%- endif -%}
     {%- assign alb = false -%}{%- if e.kuenstler and e.kuenstler != "" -%}{%- assign alb = true -%}{%- endif -%}{%- if e.kartenbild and e.kartenbild != "" -%}{%- assign eb = e.kartenbild -%}{%- else -%}{%- assign eb = e.bild -%}{%- endif -%}
@@ -75,10 +76,14 @@ title: Startseite
       {% if eb and eb != "" %}<a class="bi{% if alb or e.bild_seitlich or e.rubrik == "In eigener Sache" %} c{% endif %}" href="{{ e.url | relative_url }}" tabindex="-1" aria-hidden="true"><img src="{% include kartenbild.html bild=eb gross=true %}" alt="" loading="lazy"></a>{% endif %}
       <b class="kk">{% include kicker.html e=e %}</b>
       <h3><a href="{{ e.url | relative_url }}">{% if alb %}{{ e.kuenstler }}: {% endif %}{{ e.title }}</a></h3>
-      {% if e.kurztext %}<p>{{ e.kurztext }}</p>{% endif %}
+      {%- comment -%} Dazu am PC der Anfang des Artikels; steht der Kurztext dort fast gleich, entfällt er am PC {%- endcomment -%}
+      {%- assign anf = e.content -%}{%- unless anf contains "<p>" -%}{%- assign anf = anf | markdownify -%}{%- endunless -%}
+      {%- assign anf = anf | strip_html | normalize_whitespace | truncatewords: 60, " …" -%}{%- assign kt1 = e.kurztext | slice: 0, 25 %}
+      {% if e.kurztext %}<p{% if anf contains kt1 %} class="doppelt"{% endif %}>{{ e.kurztext }}</p>{% endif %}
+      <p class="anfang">{{ anf }}</p>
       <a class="ml" href="{{ e.url | relative_url }}">Mehr lesen {% include pfeil-lang.html %}</a>
     </article>
-    {%- endfor -%}
+    {%- endfor -%}</div>
     {% if fb %}<article class="gross">
       <img src="{{ fb.fotobericht_bild | relative_url }}" alt="">
       {% if fb.fotobericht_nachweis and fb.fotobericht_nachweis != "" %}<small>{{ fb.fotobericht_nachweis }}</small>{% endif %}

@@ -198,3 +198,5 @@ a{color:inherit}
   .albumseite .al-text .al-zurueck{margin-top:26px;padding-top:14px;font-size:17px}
 }
 @media (min-width:801px) and (max-width:1200px){.albumseite{--c:200px;--l:232px}}
+/* am PC: Foto kleiner rechts neben dem Text (Baffi 02.01.2027) */
+@media (min-width:801px){.band-foto{float:right;width:340px;margin:4px 0 18px 28px}.al-text .al-h,.al-text .naechste,.al-text .anspiel{clear:both}}
