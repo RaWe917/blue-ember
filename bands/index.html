@@ -27,6 +27,8 @@ title: Bluesszene
   <hr class="auslauf">
   {%- endif %}
   <section class="verzeichnis bandnamen">
+    <div class="bn-einladung"><h2>Eure Band auf Blue Ember</h2>
+    <p>Ihr findet euch bereits in unserer Übersicht oder möchtet aufgenommen werden? Wir geben euch gerne die Möglichkeit, euch und eure Musik unseren Lesern vorzustellen. Das ist kostenlos. Schreibt uns: <a href="mailto:info@blue-ember.de">info@blue-ember.de</a></p></div>
     <ul>
       {%- for e in liste %}{% unless namen contains e.title %}
       <li class="mit-seite"><a href="{{ e.url | relative_url }}"><strong>{{ e.title }}</strong><span>Zur Vorstellung</span></a></li>{% endunless %}{% endfor %}
