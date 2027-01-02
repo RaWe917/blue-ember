@@ -300,6 +300,7 @@
     const items = [...tick.querySelectorAll('.tk-item')];
     items.forEach(el => {
       if (el.dataset.heute) el.hidden = el.dataset.heute !== h;
+      else if (el.dataset.wtag) el.hidden = +el.dataset.wtag !== heute.getDay();
       else if (el.dataset.bis && el.dataset.bis < h) el.remove();
     });
     const sicht = items.filter(el => el.isConnected && !el.hidden);

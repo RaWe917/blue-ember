@@ -58,6 +58,11 @@ title: Startseite
     {%- for m in s.laufband -%}{%- if m.text and m.text != "" -%}
     {% if m.link and m.link != "" %}<a class="tk-item" href="{% include link.html url=m.link %}"{% else %}<span class="tk-item"{% endif %}{% if m.bis %} data-bis="{{ m.bis | date: '%Y-%m-%d' }}"{% endif %}{% if m.laufen %} data-laufen{% endif %}>{{ m.text }}{% if m.link and m.link != "" %}</a>{% else %}</span>{% endif %}
     {%- endif -%}{%- endfor -%}
+    {%- comment -%} Sendungen des Radiopartners: ein Eintrag je Wochentag, main.js zeigt nur den von heute {%- endcomment -%}
+    {%- assign rtage = "Sonntag,Montag,Dienstag,Mittwoch,Donnerstag,Freitag,Samstag" | split: "," -%}
+    {%- for rt in rtage -%}{%- assign rs = site.data.radio.sendungen | where: "tag", rt -%}{%- if rs.size > 0 %}
+    <a class="tk-item" data-wtag="{{ forloop.index0 }}" href="{{ site.data.radio.link }}" rel="noopener" hidden>Heute bei {{ site.data.radio.sender | escape }}: {% for r in rs %}{{ r.uhr }} {{ r.name }}{% unless forloop.last %}, {% endunless %}{% endfor %}</a>
+    {%- endif -%}{%- endfor -%}
     {%- assign tsort = site.termine | sort: "datum" -%}{%- for t in tsort -%}{%- assign tag = t.datum | date: "%Y-%m-%d" -%}{%- if tag >= heute0 -%}
     <a class="tk-item" data-heute="{{ tag }}" href="{{ '/termine/' | relative_url }}" hidden>Heute: {{ t.title }}{% if t.stadt and t.stadt != "" %}, {{ t.stadt }}{% endif %}{% if t.uhrzeit and t.uhrzeit != "" %}, {{ t.uhrzeit }}{% endif %}</a>
     {%- endif -%}{%- endfor -%}

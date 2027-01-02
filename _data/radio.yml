@@ -1,0 +1,12 @@
+# Sendungen unseres Partners Radio Blues&Rock Garage im Laufband „Aktuell“. Pflege über Pages CMS („Radio“).
+# Jede Sendung erscheint jede Woche von selbst am eingetragenen Wochentag. Leere Liste = kein Eintrag im Laufband.
+sender: "Radio Blues&Rock Garage"
+link: https://laut.fm/bluesundrockgarage
+sendungen:
+  - { tag: Mittwoch, uhr: "20 Uhr", name: "Volker’s Juke Joint" }
+  - { tag: Donnerstag, uhr: "18 Uhr", name: "Michaels Blues Box" }
+  - { tag: Samstag, uhr: "18 Uhr", name: "Michaels Blues Box" }
+  - { tag: Samstag, uhr: "20 Uhr", name: "Volker’s Juke Joint" }
+  - { tag: Sonntag, uhr: "12 Uhr", name: "Volker’s Juke Joint" }
+  - { tag: Sonntag, uhr: "14 Uhr", name: "Michaels Blues Box" }
+  - { tag: Sonntag, uhr: "20 Uhr", name: "Volker’s Juke Joint" }

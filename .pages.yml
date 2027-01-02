@@ -229,6 +229,22 @@ content:
           - { name: facebook, label: "Facebook-Seite oder -Gruppe (https://…, leer = kein Link)", type: string }
           - { name: owl, label: "Aus OWL (erscheint zusätzlich auf der Seite Region OWL unter „Partner in OWL“)", type: boolean }
 
+  - name: radio
+    label: Radio
+    type: file
+    path: _data/radio.yml
+    fields:
+      - { name: sender, label: Name des Senders, type: string }
+      - { name: link, label: "Link zum Reinhören (https://…)", type: string }
+      - name: sendungen
+        label: "Sendungen im Laufband (erscheinen jede Woche von selbst am richtigen Tag)"
+        type: object
+        list: true
+        fields:
+          - { name: tag, label: Wochentag, type: select, options: { values: [Montag, Dienstag, Mittwoch, Donnerstag, Freitag, Samstag, Sonntag] } }
+          - { name: uhr, label: "Uhrzeit, z. B. 20 Uhr", type: string }
+          - { name: name, label: Name der Sendung, type: string }
+
   - name: startseite
     label: Startseite
     type: file
