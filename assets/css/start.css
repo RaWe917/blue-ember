@@ -321,3 +321,6 @@ a.tk-item:hover{color:var(--e)}
 @media (min-width:1101px){.held{grid-template-columns:54fr 46fr}.rel{padding-left:44px}.rel::after{left:44px}.rel h2{font-size:28px}.rel p{font-size:16.5px}}
 @media (min-width:801px) and (max-width:1100px){.held{grid-template-columns:56fr 44fr}}
 @media (min-width:1101px) and (max-width:1260px){.rel h2{font-size:24px}.rel{padding-left:32px}.rel::after{left:32px}}
+/* Kante zwischen Cover und Rubriken genau unter dem Strich links von „Blues vor Ort“ (Baffi 02.01.2027) */
+@media (min-width:801px){.held{grid-template-columns:calc(50% + 59px) minmax(0,1fr)}}
+@media (min-width:1200px){.held{grid-template-columns:calc(50% + 70.5px) minmax(0,1fr)}}
