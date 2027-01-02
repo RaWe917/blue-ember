@@ -197,4 +197,6 @@ a{color:inherit}
 @media (min-width:801px){.albumseite.bandseite{--c:360px;--l:396px}}
 @media (min-width:801px) and (max-width:1200px){.albumseite.bandseite{--c:290px;--l:322px}}
 /* Lange Artikeltexte am PC im Blocksatz mit Silbentrennung; kurze Namen bleiben ganz (Baffi 02.01.2027) */
-@media (min-width:801px){.al-text p:not(.lead):not(.al-zurueck){text-align:justify;hyphens:auto;hyphenate-limit-chars:9 4 4}}
+@media (min-width:801px){.al-text p:not(.lead):not(.al-zurueck){text-align:justify;-webkit-hyphens:auto;hyphens:auto;hyphenate-limit-chars:9 4 4}}
+/* auch am Handy, dort mit mehr Trennstellen gegen Lücken */
+@media (max-width:800px){.al-text p:not(.lead):not(.al-zurueck){text-align:justify;-webkit-hyphens:auto;hyphens:auto;hyphenate-limit-chars:6 3 3}}

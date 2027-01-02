@@ -324,5 +324,5 @@ a.tk-item:hover{color:var(--e)}
 /* Kante zwischen Cover und Rubriken genau unter dem Strich links von „Blues vor Ort“ (Baffi 02.01.2027) */
 @media (min-width:801px){.held{grid-template-columns:calc(50% + 59px) minmax(0,1fr)}}
 @media (min-width:1200px){.held{grid-template-columns:calc(50% + 70.5px) minmax(0,1fr)}}
-/* Kurzbeschreibungen am PC im Blocksatz; mehr Trennstellen, damit in den schmalen Spalten keine Löcher entstehen (Baffi 02.01.2027) */
-@media (min-width:801px){.be p,.rezis p,.gross p{text-align:justify;hyphens:auto;hyphenate-limit-chars:6 3 3}}
+/* Kurzbeschreibungen im Blocksatz; mehr Trennstellen, damit in den schmalen Spalten keine Löcher entstehen (Baffi 02.01.2027) */
+.be p,.rezis p,.gross p{text-align:justify;-webkit-hyphens:auto;hyphens:auto;hyphenate-limit-chars:6 3 3}
