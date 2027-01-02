@@ -303,3 +303,16 @@ a.tk-item:hover{color:var(--e)}
 @media (max-width:1100px){.fo:not(.quer) .ht h1,.fo:not(.quer) .ht h2{hyphens:auto;hyphenate-limit-chars:12 5 5}}
 @media (max-width:500px){.fo:not(.quer) .ht h1,.fo:not(.quer) .ht h2{font-size:26px}}
 @media (min-width:801px) and (max-width:1100px){.pkt .pu{width:22px;padding:8px 5px}.pkt .pfl{width:24px}}
+/* Aufmacher am PC flacher, damit die Überschriften der neuesten Beiträge früher zu sehen sind (Baffi 02.01.2027) */
+@media (min-width:801px){
+  .buehne{min-height:max(272px,15.5vw)}
+  .ht{padding:14px 0}.ht h1,.ht h2{font-size:30px;margin-top:4px}
+  .ht .kt{-webkit-line-clamp:2;margin-top:4px}
+  .ht p:not(.kt)::before{margin:7px 0 6px}
+  .pkt{bottom:16px}
+  .rel{padding-top:8px;padding-bottom:9px}.rel h2{font-size:25px;margin:2px 0 3px}.rel p{margin-bottom:4px}
+  .ticker{margin-top:14px}.ticker .bw{min-height:38px}
+  .ticker:not([hidden])+.beitraege{padding-top:10px}
+  .vorn .bi{aspect-ratio:3/2}
+}
+@media (min-width:801px) and (max-width:1100px){.ht h1,.ht h2{font-size:25px}.ht .kt{-webkit-line-clamp:1}.rel h2{font-size:21px}.rel p{font-size:15px}}
