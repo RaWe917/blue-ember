@@ -210,7 +210,7 @@ a{color:inherit;text-decoration:none}
   .verzeichnis:not(.bandnamen):not(.bandliste) li{padding:8px 0 9px}
   .verzeichnis:not(.bandnamen):not(.bandliste) strong{font-size:20px}
   .vz-links{font-size:16.5px}.vz-links a{padding:4px 0}
-  .ui .tfilter{margin-bottom:14px}
+  .ui .tfilter{grid-template-columns:minmax(0,400px) minmax(0,230px);justify-content:start;gap:12px 20px;margin-bottom:14px}
   /* Blues vor Ort */
   .owl-termine{padding:15px 24px 18px;margin-bottom:30px;gap:11px 26px}
   .tlabel{font-size:26px}
