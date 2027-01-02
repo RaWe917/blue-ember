@@ -4,7 +4,8 @@ title: Veranstalter
 ---
 {%- comment -%} Rubrik „Veranstalter“: Clubs, Vereine und Festivals stellen sich vor, nach Stadt sortiert {%- endcomment -%}
 {%- assign liste = site.artikel | where: "rubrik", "Veranstalter" | sort: "stadt" -%}
-{%- assign alle = site.data.veranstalter.veranstalter | sort: "stadt" -%}
+{%- comment -%} Nur Einträge mit Häkchen „Auf der Seite zeigen“ (Baffi 02.01.2027: 10 bis 15 statt aller). Suche und Region erst ab 20 {%- endcomment -%}
+{%- assign alle = site.data.veranstalter.veranstalter | where: "zeigen", true | sort: "stadt" -%}
 {%- capture filter -%}
     {%- assign laender = alle | map: "bundesland" | compact | uniq | sort %}
     <form class="tfilter" id="vfilter" role="search" hidden>
@@ -23,7 +24,7 @@ title: Veranstalter
 {%- capture reiter -%}{% include bands-reiter.html aktiv="veranstalter" %}{%- endcapture -%}
 {% include seitenkopf.html seite="bands" reiter=reiter %}
 <div class="bw ui">
-  {{ filter }}
+  {% if alle.size >= 20 %}{{ filter }}{% endif %}
   {% if liste.size > 0 %}
   <ul class="zeilen">
     {% for e in liste %}{% include karte-artikel.html e=e ganz=true %}{% endfor %}

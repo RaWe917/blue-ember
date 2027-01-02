@@ -151,6 +151,7 @@ content:
         fields:
           - { name: titel, label: Überschrift, type: string }
           - { name: untertitel, label: Unterzeile (leer = keine), type: string }
+          - { name: hinweis, label: "Hinweis darunter (leer = keiner)", type: string }
       - name: anderes
         label: "Über den Blues hinaus (Rubrik Anderes, auch Startseite)"
         type: object
@@ -196,6 +197,7 @@ content:
               values: [Baden-Württemberg, Bayern, Berlin, Brandenburg, Bremen, Hamburg, Hessen, Mecklenburg-Vorpommern, Niedersachsen, Nordrhein-Westfalen, Rheinland-Pfalz, Saarland, Sachsen, Sachsen-Anhalt, Schleswig-Holstein, Thüringen]
           - { name: link, label: "Homepage (nur für uns, erscheint nicht auf der Seite)", type: string }
           - { name: suche, label: "Suchwörter für die Terminliste (z. B. Kaiserkeller Detmold)", type: string }
+          - { name: zeigen, label: "Auf der Seite zeigen (ohne Häkchen bleibt der Eintrag nur gespeichert)", type: boolean }
 
   - name: bands
     label: Bands (Namensliste)

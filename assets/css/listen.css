@@ -229,3 +229,7 @@ a{color:inherit;text-decoration:none}
   .partner h3{font-size:25px;margin-bottom:6px}
   .partner p{font-size:17px;line-height:1.45}.partner p+p{margin-top:8px}
 }
+/* Zusatz im Kopf, z. B. „Die Liste ist noch nicht vollständig“ (Bluesszene) */
+.reiter-hinweis small{display:block;font-size:17px;line-height:1.35;margin-top:3px;color:var(--e)}
+@media (min-width:1101px){.mit-reitern .reiter-hinweis:has(small){text-align:center}}
+@media (max-width:800px){.reiter-hinweis small{font-size:16px}}

@@ -19,6 +19,7 @@ veranstalter:
     bundesland: "Baden-Württemberg"
     link: "https://www.blues-club-baden-baden.de"
     suche: "Blues Club Baden-Baden"
+    zeigen: true
   - name: "Musiktheater Rex"
     stadt: "Bensheim"
     bundesland: "Hessen"
@@ -34,6 +35,7 @@ veranstalter:
     bundesland: "Berlin"
     link: "https://www.yorckschloesschen.de/"
     suche: "Yorckschlösschen"
+    zeigen: true
   - name: "Fournos by TerzoMondo"
     stadt: "Berlin"
     bundesland: "Berlin"
@@ -44,16 +46,19 @@ veranstalter:
     bundesland: "Nordrhein-Westfalen"
     link: "https://www.bielefelder-jazzclub.de/"
     suche: "Jazzclub Bielefeld"
+    zeigen: true
   - name: "Extra Blues Bar"
     stadt: "Bielefeld"
     bundesland: "Nordrhein-Westfalen"
     link: "https://extrablues.wordpress.com/"
     suche: "Extra Blues Bielefeld"
+    zeigen: true
   - name: "Harmonie"
     stadt: "Bonn"
     bundesland: "Nordrhein-Westfalen"
     link: "https://www.harmonie-bonn.de/"
     suche: "Harmonie Bonn"
+    zeigen: true
   - name: "Barnaby’s Blues Bar"
     stadt: "Braunschweig"
     bundesland: "Niedersachsen"
@@ -64,6 +69,7 @@ veranstalter:
     bundesland: "Bremen"
     link: "https://www.meisenfrei.de/"
     suche: "Meisenfrei"
+    zeigen: true
   - name: "Winter Blues Festival"
     stadt: "Bremerhaven"
     bundesland: "Bremen"
@@ -89,11 +95,13 @@ veranstalter:
     bundesland: "Nordrhein-Westfalen"
     link: "https://www.kaiserkeller-detmold.com/"
     suche: "Kaiserkeller Detmold"
+    zeigen: true
   - name: "Schloss Dieskau"
     stadt: "Dieskau"
     bundesland: "Sachsen-Anhalt"
     link: "https://schloss-dieskau.de"
     suche: "Schloss Dieskau"
+    zeigen: true
   - name: "Vinylcafé Schwarzes Gold"
     stadt: "Dorsten"
     bundesland: "Nordrhein-Westfalen"
@@ -104,6 +112,7 @@ veranstalter:
     bundesland: "Nordrhein-Westfalen"
     link: "https://www.musiktheater-piano.de/"
     suche: "Musiktheater Piano"
+    zeigen: true
   - name: "Bluesfest Eutin"
     stadt: "Eutin"
     bundesland: "Schleswig-Holstein"
@@ -194,6 +203,7 @@ veranstalter:
     bundesland: "Niedersachsen"
     link: "https://bluesgarage.de/"
     suche: "Blues Garage Isernhagen"
+    zeigen: true
   - name: "Gerd’s Juke Joint"
     stadt: "Joldelund"
     bundesland: "Schleswig-Holstein"
@@ -204,6 +214,7 @@ veranstalter:
     bundesland: "Hessen"
     link: "https://www.theaterstuebchen.de/"
     suche: "Theaterstübchen"
+    zeigen: true
   - name: "Internationales Kieler Blues Festival"
     stadt: "Kiel"
     bundesland: "Schleswig-Holstein"
@@ -219,6 +230,7 @@ veranstalter:
     bundesland: "Rheinland-Pfalz"
     link: "https://www.lahnsteiner-musikszene.de/bluesfestival"
     suche: "Lahnsteiner Bluesfestival"
+    zeigen: true
   - name: "Blues, Schmus & Apfelmus"
     stadt: "Laubach"
     bundesland: "Hessen"
@@ -244,6 +256,7 @@ veranstalter:
     bundesland: "Nordrhein-Westfalen"
     link: "https://www.jazz-minden.de/"
     suche: "Jazz Club Minden"
+    zeigen: true
   - name: "Hot Jazz Club"
     stadt: "Münster"
     bundesland: "Nordrhein-Westfalen"
@@ -274,6 +287,7 @@ veranstalter:
     bundesland: "Bayern"
     link: "https://www.vischersbluesjam.de/"
     suche: "Vischers"
+    zeigen: true
   - name: "Blue Note"
     stadt: "Osnabrück"
     bundesland: "Niedersachsen"
@@ -344,6 +358,7 @@ veranstalter:
     bundesland: "Nordrhein-Westfalen"
     link: "https://www.lindenbrauerei.de/"
     suche: "Lindenbrauerei"
+    zeigen: true
   - name: "Muddy’s Club"
     stadt: "Weinheim"
     bundesland: "Baden-Württemberg"

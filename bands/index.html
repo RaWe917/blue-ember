@@ -33,6 +33,5 @@ title: Bluesszene
       {%- for n in namen %}{% assign seite = liste | where: "title", n | first %}
       {% if seite %}<li class="mit-seite"><a href="{{ seite.url | relative_url }}"><strong>{{ n }}</strong><span>Zur Vorstellung</span></a></li>{% else %}<li>{{ n }}</li>{% endif %}{% endfor %}
     </ul>
-    <p class="bn-hinweis">Die Liste wird fortlaufend ergänzt.</p>
   </section>
 </div>
