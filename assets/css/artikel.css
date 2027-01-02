@@ -139,11 +139,6 @@ a{color:inherit}
   .naechste li{display:block}
 }
 
-/* Bandvorstellungen: großes Foto über dem Text */
-.band-foto{margin:0 0 26px}
-.band-foto img{display:block;width:100%;height:auto;border:1px solid #0002;box-shadow:0 6px 22px #0003}
-.band-foto figcaption{margin-top:6px;font-size:14px;line-height:1.35;color:#6b6a66}
-
 /* Alle Einzelseiten am PC kompakt (Baffi 02.01.2027), am Handy unverändert */
 @media (min-width:801px){
   .albumseite{--c:230px;--l:266px}
@@ -198,5 +193,6 @@ a{color:inherit}
   .albumseite .al-text .al-zurueck{margin-top:26px;padding-top:14px;font-size:17px}
 }
 @media (min-width:801px) and (max-width:1200px){.albumseite{--c:200px;--l:232px}}
-/* am PC: Foto kleiner rechts neben dem Text (Baffi 02.01.2027) */
-@media (min-width:801px){.band-foto{float:right;width:340px;margin:4px 0 18px 28px}.al-text .al-h,.al-text .naechste,.al-text .anspiel{clear:both}}
+/* Bandvorstellungen: Querformatfoto im Kopf, ragt auf den hellen Grund (Baffi 02.01.2027) */
+@media (min-width:801px){.albumseite.bandseite{--c:360px;--l:396px}}
+@media (min-width:801px) and (max-width:1200px){.albumseite.bandseite{--c:290px;--l:322px}}
