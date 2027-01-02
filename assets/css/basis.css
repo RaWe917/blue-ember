@@ -115,3 +115,9 @@ img{display:block;max-width:100%}
   .bf-nw{text-align:left;margin:-4px 0 0;font-size:16px}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+/* Am PC kompakter (Baffi 02.01.2027); Logo bleibt */
+@media (min-width:801px){
+.bf{padding:12px 0}.bf-menu{font-size:16px}.bf-partner img{height:50px}.bf-partner .bf-pt{font-size:13.5px}.bf-nw{font-size:14px}
+.tfilter input,.tfilter select{height:44px;font-size:16.5px}.tf-feld>span,.tf-feld>label{font-size:13.5px;margin-bottom:6px}.tf-anzahl{font-size:19px}.tf-umk-info{font-size:15px}
+.kn{font-size:17px;padding:12px 18px 11px}
+}

@@ -261,3 +261,33 @@ a.tk-item:hover{color:var(--e)}
 /* Handy: Link unter den nächsten Terminen */
 .alle-t{order:2;align-self:flex-start;margin-top:10px;padding-top:12px;font:700 23px/1.2 var(--f-a);color:var(--hellt);text-decoration:none}
 .alle-t u{color:var(--e);text-decoration-color:var(--o);text-decoration-thickness:2px;text-underline-offset:5px}
+/* Am PC kompakter (Baffi 02.01.2027) */
+@media (min-width:801px){
+  .buehne{min-height:max(336px,19vw)}
+  .kk{font-size:14px}
+  .ht{padding:18px 0}
+  .ht h1,.ht h2{font-size:32px;margin-top:5px}
+  .ht p{font-size:16.5px}.ht .kt{font-size:16px;margin-top:6px}
+  .ht p:not(.kt)::before{width:66px;height:3px;margin:9px 0 8px}
+  .ht .kn{font-size:15.5px}.pkt{bottom:22px}
+  .rel h2{font-size:27px}.rel p{font-size:16px;margin-bottom:8px}.rel .kn{font-size:17px}
+  .ticker{margin-top:20px}.ticker .bw{min-height:42px;font-size:16.5px}.tk-label{font-size:14px}
+  .ticker:not([hidden])+.beitraege{padding-top:16px}
+  .beitraege{padding-top:24px;padding-bottom:40px}
+  .gr{font-size:35px;padding-bottom:12px}
+  .ne{font-size:17px;padding-top:15px}
+  .drei{gap:32px 36px;margin-top:20px}
+  .bi{aspect-ratio:16/9;margin-bottom:11px}
+  .be h3{font-size:23px;margin:6px 0 5px}
+  .be p,.ml,.gross p{font-size:16.5px;line-height:1.4}.ml{padding-top:9px}
+  .gross{min-height:360px;margin-bottom:0}.gross h3{font-size:29px;margin:6px 0 7px}
+  .erl{padding:16px 22px}.erl h2{font-size:30px;margin:5px 0 9px}
+  .tnext{padding:7px 0 8px}.tnext .tdatum,.tnext .tname{font-size:18.5px}.tnext .tname{margin:1px 0 2px}.tnext .tstadt,.tnext .tort{font-size:15.5px}
+  .rezis .gr,.weitere .gr{font-size:27px}.rezis .ne{font-size:16px;padding-top:9px}
+  .rezis li{grid-template-columns:96px 1fr;gap:16px;padding:14px 0}.rezis li img{width:96px;height:96px}
+  .rezis .kk,.weitere .kk{font-size:13px}
+  .rezis h3{font-size:19.5px;margin:3px 0}.rezis p{font-size:15.5px}
+  .weitere li{padding:11px 0}.weitere h3{font-size:18.5px;margin-top:2px}
+}
+@media (min-width:1101px) and (max-width:1420px){.drei{grid-template-columns:1fr 1fr 320px;gap:30px 28px}.rel h2{font-size:25px}.rezis .gr,.weitere .gr{font-size:24px}}
+@media (min-width:801px) and (max-width:1100px){.ht h1,.ht h2{font-size:27px}.rel h2{font-size:23px}.erl{padding:16px}.drei{gap:30px 22px}}

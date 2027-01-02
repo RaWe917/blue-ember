@@ -53,3 +53,24 @@ ul{list-style:none;margin:0;padding:0}
 .date .more svg{width:19px}
 @media(min-width:801px){.tf-umk-info{position:absolute;top:100%;margin-top:14px}}
 @media(min-width:801px) and (max-width:1000px){.tspalten{grid-template-columns:minmax(0,1fr) 250px;gap:0 24px}.monatsliste{padding:20px 18px 12px}.monatsliste h2{font-size:26px}.date{grid-template-columns:150px 1fr;gap:18px}}
+/* Am PC kompakter (Baffi 02.01.2027) */
+@media(min-width:801px){
+.tk{padding:18px 0 20px}
+.tk h1{font-size:38px}
+.t-umfang{font-size:17.5px;margin:6px 0 16px}
+.tk .tf-umk-info{margin-top:10px}
+.tinhalt{padding-top:18px;padding-bottom:40px}
+.t-gewaehr{font-size:15.5px;margin-bottom:20px}.t-gewaehr p+p{margin-top:3px}
+.monat:not([hidden])~.monat{margin-top:30px}
+.monat-kopf{font-size:30px;padding-bottom:10px}
+.mk-anz{font-size:16.5px}
+.date{padding:12px 0 13px;grid-template-columns:170px 1fr;gap:22px}
+.date time{font-size:19px}.date time>*{font-size:15.5px}.date time .stadt{font-size:16.5px;margin-top:2px}
+.date h3{font-size:22px;margin-bottom:3px}
+.date p{font-size:16.5px;line-height:1.4}
+.date .more{font-size:16.5px;margin-top:5px}
+.monatsliste{padding:16px 22px 10px}
+.monatsliste h2{font-size:26px;padding-bottom:11px}
+.monatsliste a{font-size:16.5px;padding:7px 0}.monatsliste small{font-size:15.5px}
+}
+@media(min-width:1421px){.tspalten{grid-template-columns:minmax(0,1fr) 340px}}
